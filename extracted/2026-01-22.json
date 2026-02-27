@@ -1,0 +1,117 @@
+{
+  "transcript_id": "2026-01-22",
+  "transcript_date": "2026-01-22",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_01_22 09_35 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260122-F01",
+      "category": "pricing_issue",
+      "subcategory": "electrical quote received but total utility cost unknown",
+      "description": "A contractor (Amal) provided a $6,500 quote for electrical work at the Augustine site. However, no quotes existed yet for sewer, water, foundation, or craning, creating an incomplete picture of total site prep cost.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:21:57",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260122-F02",
+      "category": "pain_point",
+      "subcategory": "electrical-only quote scope mismatch with client expectation",
+      "description": "Robert France warned that presenting only an electrical quote to Augustine could mislead him about the total cost of all necessary site utilities (sewer, water, etc.), creating a risk of a worse client experience later when other costs emerge.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:23:59",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260122-F03",
+      "category": "engineering_dependency",
+      "subcategory": "contract threshold for electrical work at $10,000",
+      "description": "Augustine's contract contained a clause that the project could be refunded if the required electrical trenching exceeded $10,000. This was the primary contractual constraint driving the urgency around the electrical quote.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:23:59",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260122-F04",
+      "category": "proposed_fix",
+      "subcategory": "communicate bundled utility estimate to client",
+      "description": "The team agreed to communicate an estimate of $12,000-$13,000 for all utilities to Augustine — highlighting the $6,500 electrical quote as well below the $10,000 concern — in order to secure his remaining payment and move the project forward.",
+      "verbatim_quote": "",
+      "speaker": "Multiple",
+      "timestamp": "00:34:44",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260122-F05",
+      "category": "proposed_fix",
+      "subcategory": "use general contractors for all site prep",
+      "description": "Robert France strongly advocated for using general contractors (GCs) rather than multiple specialty contractors, arguing GCs can sub out work they cannot do, reducing coordination complexity, delay risk, and often cost.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:35:38",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260122-F06",
+      "category": "pain_point",
+      "subcategory": "scope of contractor quotes limited to electrical only",
+      "description": "The team's contractor outreach had been limited to electrical contractors, leaving sewer, water, foundation, and craning unquoted. Robert France stressed that future quotes must cover all site prep items to avoid further fragmented information.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:31:08",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260122-F07",
+      "category": "permitting_uncertainty",
+      "subcategory": "New York state housing department approval required",
+      "description": "For Augustine's project, the next step after the site prep phase involves architectural approvals dependent on the New York state housing department, creating a regulatory dependency that could delay the overall timeline.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:46:21",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260122-F08",
+      "category": "proposed_fix",
+      "subcategory": "timeline padding for regulatory delays",
+      "description": "Robert France advised quoting six to seven months for project timeline instead of six, to account for potential delays from regulatory bodies like New York state and to manage client expectations proactively.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:47:16",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260122-F09",
+      "category": "pain_point",
+      "subcategory": "lack of US brand legitimacy slowing sales",
+      "description": "Andrew Bushnell and Robert France identified that because Nestron is not a US-based company, customers fear a lack of legal protection and the absence of US-originated testimonials and content makes closing deals harder and slower.",
+      "verbatim_quote": "",
+      "speaker": "Multiple",
+      "timestamp": "00:09:56",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

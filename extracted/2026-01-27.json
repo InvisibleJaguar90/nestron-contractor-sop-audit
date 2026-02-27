@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-01-27",
+  "transcript_date": "2026-01-27",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_01_27 09_27 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260127-F01",
+      "category": "pain_point",
+      "subcategory": "product quality issue — unit window and blind malfunction",
+      "description": "Reference customer Joe reported a worsening window issue: the blind motor was malfunctioning, and now the blinds themselves had become misaligned or fallen off. The team diagnosed this as likely a wiring issue on a specific panel rather than a motor failure.",
+      "verbatim_quote": "it seems like the window issue has been going on for a while and now that the window issue, there's two stages of it now. um both broken motor or not working motor and now the blinds are uh not aligned or have fallen off.",
+      "speaker": "Robert France",
+      "timestamp": "00:03:29",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260127-F02",
+      "category": "pain_point",
+      "subcategory": "product quality issue — exterior panel color fading",
+      "description": "Reference customer Joe reported that exterior panels on his unit were beginning to fade, particularly on sides facing the most direct sunlight. The team attributed this to Houston's combination of heat and humidity.",
+      "verbatim_quote": "On the outside panels, the the the the the the ones that are facing the worst weather and the most direct sunlight.",
+      "speaker": "Robert France",
+      "timestamp": "00:06:18",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260127-F03",
+      "category": "proposed_fix",
+      "subcategory": "ship replacement window for client self-installation",
+      "description": "Choco Toh proposed resolving Joe's window issue by shipping him a complete replacement window (with blind assembly integrated) and providing installation guidance, as a faster alternative to dispatching a technician.",
+      "verbatim_quote": "we'll send him a window for replacement like the entire window with the blind inside and we will guide him on how to remove the current window and how to install the new one with the wires connected",
+      "speaker": "Choco Toh",
+      "timestamp": "00:03:29",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260127-F04",
+      "category": "knowledge_gap",
+      "subcategory": "window technical specifications unavailable to sales team",
+      "description": "A potential client (Tim) asked a specific question about the brand or specifications of the windows. The team did not have a ready answer, since Nestron manufactures its own windows with no third-party brand label, and lacked a prepared spec sheet for this inquiry.",
+      "verbatim_quote": "we are not using any particular brand since like uh you can think of it as we are the manufacturer ourself. So there's not a brand label to it. It's restaurant brand. If there's a brand I'm not sure how yeah how how to reply that to him.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:09:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260127-F05",
+      "category": "pain_point",
+      "subcategory": "shipping delays caused by tariff instability",
+      "description": "Choco Toh reported that shipping for a client in San Marcos, Texas (Cube 2 unit) was being held up because shipping agents could not provide pricing due to instability from Trump-era tariff changes, preventing a delivery timeline from being confirmed.",
+      "verbatim_quote": "we are actually working on handing that unit to him right now. We are waiting for our shipping agents actually to come back to us with what's the recent prices with Trump being crazy. Um that's why like the shipping agents couldn't get back to us yet because it's so unstable",
+      "speaker": "Choco Toh",
+      "timestamp": "00:21:00",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260127-F06",
+      "category": "pain_point",
+      "subcategory": "commission urgency driving pressure to close Augustine",
+      "description": "Choco Toh explicitly framed the urgency around Augustine's remaining payment in terms of the month-end commission cycle — if payment was not received by end of January, the commission payout would shift to March.",
+      "verbatim_quote": "if we can get him to move forward and start the payment, it would be like I I would say the best case for us so that next month we get the first commission payout for all of us because if it drags into February only he makes the payment then it will be a March thing that we get the commission.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:08:16",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260127-F07",
+      "category": "pain_point",
+      "subcategory": "sales team lacks first-hand unit experience for credibility",
+      "description": "Robert France noted that having physically been in the Morongo show unit significantly improved his ability to speak with confidence about the product to clients and references. This highlighted a systemic gap when team members lack direct product experience.",
+      "verbatim_quote": "I've been in a unit, I think it wouldn't have because when you started talking about blinds, I was like, 'Oh, yeah.' You know, like, 'Oh, those blinds and I said the motors and and like when you press the button.' And so, just knowing those things really helped today with with Joe and and clients",
+      "speaker": "Robert France",
+      "timestamp": "00:12:53",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nestron Site Prep Coordination Audit — 2026</title>
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #2c3e50;
+      background: #fff;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 40px;
+    }
+
+    /* ── Typography ───────────────────────────────────────────── */
+    h1 { font-size: 26px; font-weight: 700; color: #1a3a5c; letter-spacing: -0.3px; }
+    h2 { font-size: 18px; font-weight: 700; color: #1a3a5c; margin: 40px 0 14px;
+         padding-bottom: 8px; border-bottom: 2px solid #1a3a5c; }
+    h3 { font-size: 14px; font-weight: 700; color: #1a3a5c; margin: 24px 0 8px; }
+    h4 { font-size: 13px; font-weight: 600; color: #34495e; margin: 16px 0 6px; }
+    p  { margin-bottom: 10px; }
+    ul, ol { margin: 8px 0 10px 20px; }
+    li { margin-bottom: 4px; }
+    strong { color: #1a3a5c; }
+
+    /* ── Cover / Header ───────────────────────────────────────── */
+    .cover {
+      border-left: 5px solid #1a3a5c;
+      padding: 24px 28px;
+      margin-bottom: 36px;
+      background: #f4f8fd;
+    }
+    .cover h1 { margin-bottom: 6px; }
+    .cover .subtitle {
+      font-size: 13px;
+      color: #5d7a8a;
+      margin-top: 4px;
+    }
+    .cover .meta {
+      margin-top: 14px;
+      font-size: 12px;
+      color: #7f8c8d;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .cover .meta span strong { color: #2c3e50; }
+
+    /* ── Stat Boxes ───────────────────────────────────────────── */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin: 24px 0 32px;
+    }
+    .stat-box {
+      background: #f4f8fd;
+      border: 1px solid #d4e3f0;
+      border-top: 3px solid #1a3a5c;
+      padding: 14px 12px;
+      text-align: center;
+    }
+    .stat-box .num {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a3a5c;
+      display: block;
+      line-height: 1.2;
+    }
+    .stat-box .label {
+      font-size: 11px;
+      color: #7f8c8d;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 4px;
+      display: block;
+    }
+
+    /* ── Top 5 List ───────────────────────────────────────────── */
+    .top5 { margin: 0 0 24px; padding: 0; list-style: none; }
+    .top5 li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid #ecf0f1;
+    }
+    .top5 li:last-child { border-bottom: none; }
+    .top5 .rank {
+      font-size: 18px;
+      font-weight: 700;
+      color: #bdc3c7;
+      min-width: 22px;
+      text-align: right;
+      padding-top: 1px;
+    }
+    .top5 .content strong { display: block; font-size: 13px; color: #1a3a5c; margin-bottom: 2px; }
+    .top5 .content span  { font-size: 12px; color: #5d7a8a; }
+
+    /* ── Immediate Actions ────────────────────────────────────── */
+    .actions {
+      background: #fff8e1;
+      border: 1px solid #f0c040;
+      border-left: 4px solid #e67e22;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .actions h3 { margin-top: 0; color: #b7640a; }
+    .actions ol { margin-left: 18px; }
+    .actions li { margin-bottom: 8px; font-size: 13px; }
+
+    /* ── Tables ───────────────────────────────────────────────── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 16px 0 24px;
+    }
+    thead th {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 9px 12px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    tbody tr:nth-child(even) { background: #f8f9fa; }
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #e8ecef;
+      vertical-align: top;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+
+    /* ── Frequency Badges ─────────────────────────────────────── */
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-high   { background: #fdecea; color: #c0392b; border: 1px solid #e8b4b0; }
+    .badge-medium { background: #fef5e7; color: #d35400; border: 1px solid #f0c898; }
+    .badge-low    { background: #eafaf1; color: #1e8449; border: 1px solid #a9dfbf; }
+    .badge-info   { background: #eaf4fb; color: #1a5276; border: 1px solid #a9cfe8; }
+
+    /* ── Bar Chart ────────────────────────────────────────────── */
+    .bar-chart { margin: 16px 0 28px; }
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 7px;
+      font-size: 12px;
+    }
+    .bar-label {
+      width: 240px;
+      min-width: 240px;
+      color: #2c3e50;
+      text-align: right;
+      padding-right: 4px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .bar-track {
+      flex: 1;
+      background: #ecf0f1;
+      height: 18px;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 2px;
+      transition: width 0.3s;
+    }
+    .bar-fill-high   { background: #c0392b; }
+    .bar-fill-medium { background: #e67e22; }
+    .bar-fill-low    { background: #27ae60; }
+    .bar-pct {
+      width: 48px;
+      min-width: 48px;
+      font-weight: 600;
+      color: #5d7a8a;
+    }
+
+    /* ── Callout Boxes ────────────────────────────────────────── */
+    .callout {
+      border-left: 4px solid #1a3a5c;
+      background: #f4f8fd;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 13px;
+    }
+    .callout.warning {
+      border-color: #c0392b;
+      background: #fdecea;
+    }
+    .callout.note {
+      border-color: #27ae60;
+      background: #eafaf1;
+    }
+    .callout h4 { margin-top: 0; color: inherit; }
+
+    /* ── Causal Chain ─────────────────────────────────────────── */
+    .chain {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0;
+      font-size: 12px;
+    }
+    .chain-step {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 3px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .chain-arrow {
+      color: #bdc3c7;
+      font-size: 14px;
+    }
+
+    /* ── Checklist ────────────────────────────────────────────── */
+    .checklist {
+      list-style: none;
+      margin: 8px 0 16px;
+      padding: 0;
+    }
+    .checklist li {
+      padding: 5px 0 5px 24px;
+      position: relative;
+      font-size: 13px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 0;
+      color: #bdc3c7;
+    }
+
+    /* ── Checklist Group ──────────────────────────────────────── */
+    .checklist-group {
+      background: #f8f9fa;
+      border: 1px solid #e0e6ed;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+    .checklist-group h4 {
+      margin-top: 0;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #5d7a8a;
+    }
+
+    /* ── Verbatim Quote ───────────────────────────────────────── */
+    blockquote {
+      border-left: 3px solid #bdc3c7;
+      margin: 10px 0;
+      padding: 8px 14px;
+      color: #5d7a8a;
+      font-style: italic;
+      font-size: 13px;
+    }
+
+    /* ── Confirmed Fact ───────────────────────────────────────── */
+    .fact {
+      display: flex;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid #ecf0f1;
+      font-size: 13px;
+    }
+    .fact:last-child { border-bottom: none; }
+    .fact-num {
+      font-size: 20px;
+      font-weight: 700;
+      color: #d5e3ed;
+      min-width: 24px;
+      text-align: right;
+    }
+    .fact-text strong { display: block; margin-bottom: 3px; color: #1a3a5c; }
+
+    /* ── Section Divider ──────────────────────────────────────── */
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #aab4be;
+      font-weight: 600;
+      margin-top: 48px;
+    }
+
+    /* ── Two-column ───────────────────────────────────────────── */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 16px 0;
+    }
+
+    /* ── Footer ───────────────────────────────────────────────── */
+    .footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid #ecf0f1;
+      font-size: 11px;
+      color: #aab4be;
+    }
+
+    /* ── Break-inside rules (screen + print) ─────────────────── */
+    .callout, .actions, .stat-grid, .checklist-group, .fact,
+    .two-col, .bar-chart, .chain, .cover {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    h2, h3 { break-after: avoid; page-break-after: avoid; }
+    tr      { break-inside: avoid; page-break-inside: avoid; }
+
+    /* ── Print Styles ─────────────────────────────────────────── */
+    @media print {
+      @page { margin: 18mm 20mm; }
+      body { padding: 0; font-size: 12px; max-width: 100%; }
+      h2 { page-break-after: avoid; margin-top: 0; }
+      .section-label { break-before: page; page-break-before: always; padding-top: 8px; }
+      .cover { break-after: page; page-break-after: always; }
+      .stat-grid { grid-template-columns: repeat(5, 1fr); }
+      .two-col { grid-template-columns: 1fr 1fr; }
+      .bar-label { width: 180px; min-width: 180px; }
+      a { color: inherit; text-decoration: none; }
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ COVER ══════════════════════════════════════════════════════ -->
+  <div class="cover">
+    <div class="subtitle">INTERNAL AUDIT REPORT — CONFIDENTIAL</div>
+    <h1>Nestron Site Prep Coordination Audit</h1>
+    <div class="subtitle">Systemic Failures, Knowledge Gaps, and Recommended Fixes</div>
+    <div class="meta">
+      <span><strong>Date:</strong> February 26, 2026</span>
+      <span><strong>Corpus:</strong> 41 meeting transcripts, Nov 2025 – Feb 2026</span>
+      <span><strong>Methodology:</strong> Structured extraction → aggregation → synthesis</span>
+      <span><strong>Prepared by:</strong> Nestron Internal</span>
+    </div>
+  </div>
+
+  <!-- ══ EXECUTIVE SUMMARY ══════════════════════════════════════════ -->
+  <h2>Executive Summary</h2>
+
+  <div class="stat-grid">
+    <div class="stat-box">
+      <span class="num">41</span>
+      <span class="label">Transcripts Analyzed</span>
+    </div>
+    <div class="stat-box">
+      <span class="num">317</span>
+      <span class="label">Structured Findings</span>
+    </div>
+    <div class="stat-box">
+      <span class="num">12</span>
+      <span class="label">Systemic Clusters</span>
+    </div>
+    <div class="stat-box">
+      <span class="num">63%</span>
+      <span class="label">Transcripts Hit by Top Issue</span>
+    </div>
+    <div class="stat-box">
+      <span class="num">3 mo</span>
+      <span class="label">Data Range (Nov–Feb)</span>
+    </div>
+  </div>
+
+  <p>
+    This report consolidates findings from a structured audit of 41 internal meeting transcripts recorded between November 2025 and February 2026. The audit identified recurring operational failures in Nestron's site prep coordination process — specifically, the gaps between what is promised to clients, what contractors need to quote, and what the team is able to deliver.
+  </p>
+  <p>
+    The Augustine project is the primary case study. His site prep arc — spanning pricing shock, scope confusion, electrical-only contractor outreach, and structural deadlock between quotes and plans — contains virtually every systemic failure in concentrated form. These are not Augustine-specific problems. They are process failures that will recur with every new client in a new jurisdiction.
+  </p>
+
+  <h3>Top 5 Recurring Failures</h3>
+  <ul class="top5">
+    <li>
+      <span class="rank">1</span>
+      <div class="content">
+        <strong>Permitting / county requirements unknown at time of sale</strong>
+        <span>72 findings across 26 transcripts (63%). No pre-sale screen existed for county zoning, minimum sq ft, or structural requirements.</span>
+      </div>
+    </li>
+    <li>
+      <span class="rank">2</span>
+      <div class="content">
+        <strong>Site prep quotes dramatically higher than client expectation</strong>
+        <span>67 findings, 26 transcripts (63%). Rob quoted $5–10K; Augustine's first real quote came in at $44K — a gap the team called "the other 30 grand."</span>
+      </div>
+    </li>
+    <li>
+      <span class="rank">3</span>
+      <div class="content">
+        <strong>Engineering specs missing before contractor engagement</strong>
+        <span>41 findings, 20 transcripts (49%). Amp service size, foundation specs, and structural drawings were not available when contractors were first contacted.</span>
+      </div>
+    </li>
+    <li>
+      <span class="rank">4</span>
+      <div class="content">
+        <strong>Sewer and utility extension scope unknown</strong>
+        <span>37 findings, 18 transcripts (44%). Utility run distances were not collected before estimates were given. Augustine's $4K utility quote was issued before anyone confirmed his 250–300 ft run distance.</span>
+      </div>
+    </li>
+    <li>
+      <span class="rank">5</span>
+      <div class="content">
+        <strong>Base price communicated without all-in context</strong>
+        <span>34 findings, 17 transcripts (41%). Clients received base price emails and interpreted them as total cost. The gap — often $30K+ — surfaced later and caused friction or near-abandonment.</span>
+      </div>
+    </li>
+  </ul>
+
+  <div class="actions">
+    <h3>3 Immediate Actions (Data-Derived)</h3>
+    <ol>
+      <li><strong>Retire the $5–10K site prep estimate.</strong> Replace it with regional range estimates derived from real contractor quotes. Never give a utility extension estimate without first confirming run distance.</li>
+      <li><strong>Implement a client intake form before any site prep discussion.</strong> Required fields: county, zoning, septic vs. municipal sewer, utility run distance, flood history, planned attachments. No estimate until this is complete.</li>
+      <li><strong>Define "site prep" in writing and align the team.</strong> Scope = electrical + sewer + water + foundation + crane + permitting. Contact all required trades simultaneously, not sequentially.</li>
+    </ol>
+  </div>
+
+
+  <!-- ══ SECTION 1: SYSTEMIC FAILURES ══════════════════════════════ -->
+  <div class="section-label">Section 1</div>
+  <h2>Systemic Failure Rankings</h2>
+
+  <p>Ranked by <strong>transcript breadth</strong> — the number of distinct meetings where each failure appeared. This measures how persistent and pervasive each issue was, independent of how often it was discussed in any single meeting.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Failure</th>
+        <th>Findings</th>
+        <th>Transcripts</th>
+        <th>% of Corpus</th>
+        <th>Frequency</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Permitting / county requirements unknown at sale</td>
+        <td>72</td>
+        <td>26 of 41</td>
+        <td>63%</td>
+        <td><span class="badge badge-high">High</span></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Site prep quotes far higher than client expectation</td>
+        <td>67</td>
+        <td>26 of 41</td>
+        <td>63%</td>
+        <td><span class="badge badge-high">High</span></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Engineering specs missing before contractor engagement</td>
+        <td>41</td>
+        <td>20 of 41</td>
+        <td>49%</td>
+        <td><span class="badge badge-high">High</span></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Sewer / utility extension scope and cost unknown</td>
+        <td>37</td>
+        <td>18 of 41</td>
+        <td>44%</td>
+        <td><span class="badge badge-medium">Medium</span></td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Base price communicated without all-in cost context</td>
+        <td>34</td>
+        <td>17 of 41</td>
+        <td>41%</td>
+        <td><span class="badge badge-medium">Medium</span></td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Deposit-to-production process unclear to clients and team</td>
+        <td>28</td>
+        <td>16 of 41</td>
+        <td>39%</td>
+        <td><span class="badge badge-medium">Medium</span></td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Team entered contractor calls without required information</td>
+        <td>23</td>
+        <td>14 of 41</td>
+        <td>34%</td>
+        <td><span class="badge badge-medium">Medium</span></td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>No regional contractor network — sourcing from scratch each time</td>
+        <td>18</td>
+        <td>12 of 41</td>
+        <td>29%</td>
+        <td><span class="badge badge-low">Lower</span></td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>No reference client system for closing hesitant buyers</td>
+        <td>21</td>
+        <td>11 of 41</td>
+        <td>27%</td>
+        <td><span class="badge badge-low">Lower</span></td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>Site prep scope undefined (electrical only vs. all utilities)</td>
+        <td>9</td>
+        <td>4 of 41</td>
+        <td>10%</td>
+        <td><span class="badge badge-low">Lower</span></td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>Chicken-and-egg: quotes need plans; plans need deposit</td>
+        <td>5</td>
+        <td>5 of 41</td>
+        <td>12%</td>
+        <td><span class="badge badge-low">Lower</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Transcript Breadth — Visual</h3>
+  <p style="font-size:12px; color:#7f8c8d; margin-bottom:12px;">Bar width = % of 41 total transcripts where the failure appeared.</p>
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-label">Permitting unknown</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-high" style="width:100%"></div></div>
+      <div class="bar-pct">63%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Quotes too high</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-high" style="width:100%"></div></div>
+      <div class="bar-pct">63%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Specs missing</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-high" style="width:78%"></div></div>
+      <div class="bar-pct">49%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Utility scope unknown</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-medium" style="width:70%"></div></div>
+      <div class="bar-pct">44%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Base vs. all-in gap</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-medium" style="width:65%"></div></div>
+      <div class="bar-pct">41%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Deposit process unclear</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-medium" style="width:62%"></div></div>
+      <div class="bar-pct">39%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Team unprepared for contractor calls</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-medium" style="width:54%"></div></div>
+      <div class="bar-pct">34%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">No contractor network</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-low" style="width:46%"></div></div>
+      <div class="bar-pct">29%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">No reference client system</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-low" style="width:43%"></div></div>
+      <div class="bar-pct">27%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Chicken-and-egg deadlock</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-low" style="width:19%"></div></div>
+      <div class="bar-pct">12%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Site prep scope undefined</div>
+      <div class="bar-track"><div class="bar-fill bar-fill-low" style="width:16%"></div></div>
+      <div class="bar-pct">10%</div>
+    </div>
+  </div>
+
+  <h3>Two Causal Chains</h3>
+  <p>The 11 failures are not independent. They cluster into two distinct chains:</p>
+
+  <h4>Chain A — Preparation &amp; Information Failures</h4>
+  <div class="chain">
+    <span class="chain-step">No permitting data</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">No engineering specs</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Incomplete contractor brief</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">"You're not ready"</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Project stalls</span>
+  </div>
+
+  <h4>Chain B — Pricing &amp; Scope Failures</h4>
+  <div class="chain">
+    <span class="chain-step">Scope undefined</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Distances unknown</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Estimates guessed</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Base price email sent</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">All-in shock</span>
+    <span class="chain-arrow">→</span>
+    <span class="chain-step">Client considers walking</span>
+  </div>
+
+  <div class="callout note" style="margin-top:18px;">
+    <h4>Note on Failures 8, 9, and 11</h4>
+    Failures 8 (no contractor network) and 9 (no reference system) are <strong>capacity gaps</strong>, not process failures. A checklist will not fix them — they require proactive investment. Failure 11 (chicken-and-egg) is <strong>structurally embedded</strong> in the deposit model and requires a process redesign, not just better preparation.
+  </div>
+
+
+  <!-- ══ SECTION 2: KNOWLEDGE GAPS ═════════════════════════════════ -->
+  <div class="section-label">Section 2</div>
+  <h2>Most Frequent Knowledge Gaps</h2>
+
+  <p>
+    43 formal knowledge_gap findings were recorded across 30 transcripts. The true gap count is higher — many gaps surface as pain points (things that went wrong) or engineering dependencies (prerequisites that turned out to be unknown). All three categories are synthesized below.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Knowledge Gap</th>
+        <th>Category</th>
+        <th>When Discovered</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>County permitting requirements for unit configuration</td>
+        <td><span class="badge badge-high">permitting_uncertainty</span></td>
+        <td>Reactively — mid client conversation</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Actual utility run distances for cost estimation</td>
+        <td><span class="badge badge-medium">knowledge_gap</span></td>
+        <td>After estimates already given to client</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Site utility configuration (septic vs. municipal sewer)</td>
+        <td><span class="badge badge-medium">knowledge_gap</span></td>
+        <td>When contractor asked; sometimes never confirmed</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Electrical service size (amps) required before contractor engagement</td>
+        <td><span class="badge badge-high">engineering_dependency</span></td>
+        <td>Jan 12 — weeks after outreach began</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Foundation type and soil / flood requirements</td>
+        <td><span class="badge badge-high">engineering_dependency</span></td>
+        <td>From client disclosure, not intake process</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>What "site prep" actually includes (scope)</td>
+        <td><span class="badge badge-medium">knowledge_gap</span></td>
+        <td>Jan 23 — discovered from Andrew's misunderstanding</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Real all-in cost before client commitment</td>
+        <td><span class="badge badge-high">pricing_issue</span></td>
+        <td>During or after pricing call; too late</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>What contractors need to provide a quote</td>
+        <td><span class="badge badge-medium">knowledge_gap</span></td>
+        <td>By being told by the contractor in the engagement</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>R-value / insulation spec (county-specific)</td>
+        <td><span class="badge badge-low">knowledge_gap</span></td>
+        <td>On client inquiry — no standard answer exists</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>Production timeline and what triggers it</td>
+        <td><span class="badge badge-medium">knowledge_gap</span></td>
+        <td>Inconsistently communicated; varies by meeting</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>Whether Florida experience was anomalous</td>
+        <td><span class="badge badge-high">root_cause</span></td>
+        <td>Explicitly acknowledged Feb 2026 — after months of failures</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout warning">
+    <h4>Structural Observation</h4>
+    All 11 gaps were discoverable before client engagement with a standardized intake process. None required unusual expertise or external research — they required asking the right questions at the right time. The root cause is not ignorance. It is the absence of a documented intake sequence.
+  </div>
+
+
+  <!-- ══ SECTION 3: CONTRACTOR OBJECTIONS ══════════════════════════ -->
+  <div class="section-label">Section 3</div>
+  <h2>Most Common Contractor Objections</h2>
+
+  <p>
+    7 formal contractor_objection findings exist across 6 transcripts — but this significantly undercounts real friction. The contractor_readiness_unprepared cluster spans 23 findings across 14 transcripts (34%) and captures the full pattern including paraphrased objections from summarized transcripts. Both are synthesized here.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Objection</th>
+        <th>Transcripts</th>
+        <th>Confidence</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>"You guys are not ready" / "You need everything"</strong><br><span style="font-size:12px; color:#5d7a8a;">Team lacked technical inputs; contractors could not quote</span></td>
+        <td>14 (34%)</td>
+        <td><span class="badge badge-high">Verbatim confirmed</span></td>
+      </tr>
+      <tr>
+        <td><strong>Scope too narrow — electrical only, missing other trades</strong><br><span style="font-size:12px; color:#5d7a8a;">Andrew contacted only electrical contractors; sewer, water, foundation never requested in parallel</span></td>
+        <td>4 (10%)</td>
+        <td><span class="badge badge-high">Verbatim confirmed</span></td>
+      </tr>
+      <tr>
+        <td><strong>Contractor needs plans and specs before quoting</strong><br><span style="font-size:12px; color:#5d7a8a;">Pier specs, structural drawings, permit status required but unavailable</span></td>
+        <td>5 (12%)</td>
+        <td><span class="badge badge-high">Verbatim confirmed</span></td>
+      </tr>
+      <tr>
+        <td><strong>No follow-through after site visit</strong><br><span style="font-size:12px; color:#5d7a8a;">Team did not confirm visit occurred or follow up for quote</span></td>
+        <td>2</td>
+        <td><span class="badge badge-medium">Reported</span></td>
+      </tr>
+      <tr>
+        <td><strong>Dealer / contractor needs product documentation to commit</strong><br><span style="font-size:12px; color:#5d7a8a;">Steve W (Golden State ADU) asked for unit spec docs that didn't exist</span></td>
+        <td>1</td>
+        <td><span class="badge badge-high">Verbatim confirmed</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="two-col">
+    <div class="callout">
+      <h4>Mode A — Fixable with Preparation</h4>
+      Team arrived without required technical inputs. Contractor could not respond. Fix: a standard pre-engagement technical brief with amp service size, utility distance, foundation type, and unit specs. This is a checklist problem.
+    </div>
+    <div class="callout warning">
+      <h4>Mode B — Structural (Requires Process Change)</h4>
+      Contractors need engineering plans and permits to quote accurately. Plans don't exist until after deposit. Clients won't pay deposit without a quote. A checklist cannot resolve this. It requires a preliminary spec package or tiered quoting approach.
+    </div>
+  </div>
+
+
+  <!-- ══ SECTION 4: PRICING DISCONNECTS ════════════════════════════ -->
+  <div class="section-label">Section 4</div>
+  <h2>Most Frequent Pricing Disconnects</h2>
+
+  <p>
+    38 pricing_issue findings across 25 transcripts, with significant overlap into two additional clusters (67 findings in pricing_quotes_unexpected; 34 in pricing_communication_gap). Eight specific disconnects identified where stated figures proved materially inaccurate or structurally misleading.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Disconnect</th>
+        <th>Figure Stated</th>
+        <th>Actual / Discovered</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Site prep total — verbal estimate</td>
+        <td><strong>$5,000–$10,000</strong></td>
+        <td><strong>$44,000</strong> (Augustine, first real quote)</td>
+        <td><span class="badge badge-high">Confirmed gap</span></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>All-in vs. base price — client perception</td>
+        <td><strong>Unit base price</strong> (email)</td>
+        <td><strong>&gt;$100,000 all-in</strong> (Augustine configuration)</td>
+        <td><span class="badge badge-high">Confirmed gap</span></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Utility extension — flat estimate, unverified distance</td>
+        <td><strong>$4,000</strong></td>
+        <td>Unknown — distance was 250–300 ft, never priced</td>
+        <td><span class="badge badge-high">Confirmed gap</span></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Utility hookup (power + water) — internal estimate</td>
+        <td><strong>$2,000–$3,000</strong></td>
+        <td>Unknown — explicitly flagged as unconfirmable at time of use</td>
+        <td><span class="badge badge-medium">Unverified</span></td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Foundation (pier type) — online research figure</td>
+        <td><strong>$3,000–$5,000</strong></td>
+        <td>Not confirmed for any client's actual site conditions</td>
+        <td><span class="badge badge-medium">Unverified</span></td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Crane cost — informal estimate</td>
+        <td><strong>$1,500–$2,000</strong></td>
+        <td>No regional contractor confirmation</td>
+        <td><span class="badge badge-medium">Unverified</span></td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Custom spec markup — hurricane-zone units</td>
+        <td><strong>10–15%</strong></td>
+        <td>Not confirmed by engineering; not cost-modeled</td>
+        <td><span class="badge badge-medium">Unverified</span></td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Off-grid solar add-on</td>
+        <td><strong>~$100,000</strong></td>
+        <td>No supplier quote or engineering basis cited</td>
+        <td><span class="badge badge-medium">Unverified</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Three Root Causes</h3>
+
+  <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin:14px 0 24px;">
+    <div class="callout">
+      <h4>A — Florida Baseline Contamination</h4>
+      The $5–10K estimate and general confidence in site prep were calibrated to Florida — an explicitly acknowledged anomaly. Every figure derived from Florida experience is structurally likely to be too low elsewhere.
+    </div>
+    <div class="callout">
+      <h4>B — Estimates Used Before Verification</h4>
+      Foundation, crane, utility hookup, and utility extension figures were all given to clients before any contractor confirmed them. Internal estimates became client-facing numbers without a validation step.
+    </div>
+    <div class="callout">
+      <h4>C — Scope Exclusion Without Disclosure</h4>
+      Formal quotes excluded site prep by design (because costs were unknown). Clients read base price emails as all-in figures. The gap between what the quote covered and what the client expected was never addressed in writing.
+    </div>
+  </div>
+
+  <h3>What a Corrected Pricing Framework Requires</h3>
+  <ul>
+    <li>Retire the $5–10K site prep estimate. Replace with regional ranges from confirmed contractor quotes.</li>
+    <li>Never quote utility extension without confirmed run distance — treat this as a hard rule.</li>
+    <li>Present all-in cost ranges as the primary client-facing figure. Base price is a component, not a headline.</li>
+    <li>Clearly distinguish confirmed quotes from internal estimates in all client communications.</li>
+    <li>Build a regional cost database from real quotes as they are collected, so estimates improve over time.</li>
+    <li>Require contractor validation before any cost line item becomes a client-facing number.</li>
+  </ul>
+
+
+  <!-- ══ SECTION 5: ENGINEERING SPEC DEFICIENCIES ══════════════════ -->
+  <div class="section-label">Section 5</div>
+  <h2>Engineering Specification Deficiencies</h2>
+
+  <p>
+    25 engineering_dependency findings across 22 transcripts. Each deficiency below represents a required technical input that was absent at the time it was needed — causing delay, inaccurate estimates, or inability to proceed with contractor engagement.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Spec Required</th>
+        <th>Needed By</th>
+        <th>Status in Corpus</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Electrical service size (amps)</strong></td>
+        <td>Electrical contractors — hard blocker for quoting</td>
+        <td><span class="badge badge-high">Collected Jan 12 — weeks late (200A for Augustine)</span></td>
+      </tr>
+      <tr>
+        <td><strong>Foundation type, pier diameter/depth, load spec</strong></td>
+        <td>Foundation contractors, permitting authority</td>
+        <td><span class="badge badge-high">Not engineered; contractors asked; team couldn't answer (Feb 12)</span></td>
+      </tr>
+      <tr>
+        <td><strong>Utility connection points and run distances</strong></td>
+        <td>All utility contractors, estimators</td>
+        <td><span class="badge badge-high">Not collected before estimates given; Augustine was 250–300 ft</span></td>
+      </tr>
+      <tr>
+        <td><strong>Unit structural specs for custom / jurisdiction orders</strong></td>
+        <td>Engineering, county submission, contractors</td>
+        <td><span class="badge badge-medium">Florida stamped plans required; hurricane-zone 10–15% markup unvalidated</span></td>
+      </tr>
+      <tr>
+        <td><strong>Crane attachment points and site access</strong></td>
+        <td>Crane operators (for all deliveries)</td>
+        <td><span class="badge badge-medium">No standard crane spec card; cost estimated informally at $1,500–$2,000</span></td>
+      </tr>
+      <tr>
+        <td><strong>Permitting-ready documentation package</strong></td>
+        <td>Permitting authority; contractors for accurate quoting</td>
+        <td><span class="badge badge-high">Does not exist until after deposit — creates chicken-and-egg deadlock</span></td>
+      </tr>
+      <tr>
+        <td><strong>Insulation / R-value (county-specific)</strong></td>
+        <td>Building authority, client inquiries</td>
+        <td><span class="badge badge-medium">No standard; county-specific; no lookup process exists</span></td>
+      </tr>
+      <tr>
+        <td><strong>Septic system capacity and condition</strong></td>
+        <td>Plumbing/sewer contractor, permitting</td>
+        <td><span class="badge badge-medium">Not systematically collected; Gabriel's septic unresolved from start</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Consolidated Intake Checklist</h3>
+  <p style="font-size:12px;color:#7f8c8d;margin-bottom:12px;">All inputs below must be confirmed before contractor engagement or client-facing estimates are issued.</p>
+
+  <div class="checklist-group">
+    <h4>From Nestron Product Spec (no site visit required)</h4>
+    <ul class="checklist">
+      <li>Amp service size (standard + configuration-specific variants)</li>
+      <li>Unit weight and footprint</li>
+      <li>Crane attachment point specifications</li>
+      <li>Foundation load requirements (standard)</li>
+      <li>Unit dimensions for site planning</li>
+    </ul>
+  </div>
+
+  <div class="checklist-group">
+    <h4>From Client Intake (required before any estimate)</h4>
+    <ul class="checklist">
+      <li>County and municipality</li>
+      <li>Zoning classification (residential, commercial, agricultural)</li>
+      <li>Land survey or plat showing property boundaries and utility locations</li>
+      <li>Septic vs. municipal sewer — confirmed</li>
+      <li>Distance from utility connection point to planned unit placement (electrical, water, sewer)</li>
+      <li>Flood zone status and flood history</li>
+      <li>Planned attachments: patio, platform, garage (affects foundation perimeter and crane scope)</li>
+      <li>Existing structures affecting crane access or setbacks</li>
+    </ul>
+  </div>
+
+  <div class="checklist-group">
+    <h4>From Site Assessment (required before contractor quotes)</h4>
+    <ul class="checklist">
+      <li>Soil condition / bearing capacity (where pier or pile foundation planned)</li>
+      <li>Site access constraints for crane (road width, overhead clearance, distance from access to placement)</li>
+      <li>Topography affecting trenching difficulty (slope, rock, existing hardscape)</li>
+      <li>County minimum sq ft, required foundation type, structural zone (wind, seismic, hurricane)</li>
+      <li>R-value and energy code requirements for jurisdiction</li>
+    </ul>
+  </div>
+
+  <div class="callout warning">
+    <h4>Structural Exception — The Chicken-and-Egg Constraint</h4>
+    A full permitting documentation package (stamped drawings, structural engineering, site plan) cannot be produced before deposit. But contractors need elements of this package to quote accurately. This intake checklist breaks the loop partially — unit-level specs (dimensions, weight, amp, load) can be provided pre-deposit. Full engineering specs require a preliminary spec package approach: produce a pre-engineered spec set using client-provided survey data, allowing contractors to give range estimates before full drawings are complete.
+  </div>
+
+
+  <!-- ══ APPENDIX: CONFIRMED FACTS ══════════════════════════════════ -->
+  <div class="section-label">Appendix</div>
+  <h2>Confirmed Facts from the Transcript Corpus</h2>
+
+  <p>The following facts were stated explicitly in transcripts and are confirmed, not inferred. They must anchor any artifact or SOP that emerges from this audit — they should not be softened, generalized, or removed.</p>
+
+  <div class="fact">
+    <div class="fact-num">1</div>
+    <div class="fact-text">
+      <strong>The $5–10K estimate vs. $44K reality</strong>
+      Rob told clients site prep would cost $5,000–$10,000. The first real contractor quote for Augustine's project came in at $44,000. The team internally called the gap "the other 30 grand."
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">2</div>
+    <div class="fact-text">
+      <strong>Contractors explicitly said the team was not ready</strong>
+      Contractors told the team: <em>"you guys are not ready"</em> and <em>"you guys need everything."</em> This was not an inference — it was direct feedback that was acknowledged but did not immediately produce a documented contractor brief.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">3</div>
+    <div class="fact-text">
+      <strong>All contractor outreach was electrical-only for weeks</strong>
+      All contractor outreach for Augustine was electrical-only for weeks. Sewer, water, and foundation quotes were never requested in parallel. Andrew confirmed he had understood "site prep" as electrical only.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">4</div>
+    <div class="fact-text">
+      <strong>Amp service size was not collected until January 12</strong>
+      Electrical service size (200A, confirmed for Augustine on January 12) is a required data point before any electrical contractor can engage. It was not collected until weeks after contractor outreach had already begun.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">5</div>
+    <div class="fact-text">
+      <strong>Florida created a false baseline — explicitly acknowledged</strong>
+      <em>"We were very lucky that Florida was working out so perfectly for us, but apparently it's not the same for other states."</em> — stated in February 2026. The team explicitly recognized that Florida's smooth experience had calibrated their expectations incorrectly.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">6</div>
+    <div class="fact-text">
+      <strong>The chicken-and-egg is structural</strong>
+      Contractors need plans to quote. Plans begin only after client pays a deposit. Clients expect quotes before paying a deposit. This deadlock was named explicitly by Choco Toh in February 2026 as a structural problem with no resolved protocol.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">7</div>
+    <div class="fact-text">
+      <strong>The base-vs-all-in gap was internally acknowledged</strong>
+      The team internally referred to the gap between unit price and all-in cost as "the other 30 grand" — and acknowledged it was not being communicated clearly to clients. This was not a discovery made in this audit; it was a known problem that had not been resolved.
+    </div>
+  </div>
+  <div class="fact">
+    <div class="fact-num">8</div>
+    <div class="fact-text">
+      <strong>Past dealer failures traced to inability to handle local site services</strong>
+      Past dealer program failures were directly attributed to dealers being unable to manage local site services — and having to return to Nestron for help. This is the systemic risk if the coordination failures in this report are not resolved before the dealer program scales.
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════════════════ -->
+  <div class="footer">
+    <p><strong>Nestron Site Prep Coordination Audit</strong> — Internal use only. February 26, 2026.</p>
+    <p>Derived from 41 transcripts (Nov 2025–Feb 2026). 317 structured findings extracted and aggregated across 8 categories and 12 systemic clusters. No findings in this report were invented — all claims trace to at least one transcript finding.</p>
+  </div>
+
+</body>
+</html>

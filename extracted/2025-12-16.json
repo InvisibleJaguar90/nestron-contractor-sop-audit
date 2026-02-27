@@ -1,0 +1,69 @@
+{
+  "transcript_id": "2025-12-16",
+  "transcript_date": "2025-12-16",
+  "transcript_filename": "Daily Client Meeting - 2025_12_16 09_22 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20251216-F01",
+      "category": "pain_point",
+      "subcategory": "site prep cost uncertainty",
+      "description": "Augustine's two main concerns are the cost of extending power and sewage to the ADU site, and the June 1st installation date. These unresolved site prep costs are creating client anxiety and internal coordination pressure.",
+      "verbatim_quote": "Robert France noted that Augustine's two main concerns are the cost of extending power and sewage, and the June 1st installation date.",
+      "speaker": "Robert France",
+      "timestamp": "00:07:37",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "knowledge_gap"]
+    },
+    {
+      "id": "T20251216-F02",
+      "category": "pricing_issue",
+      "subcategory": "utility extension cost estimate gap",
+      "description": "The team quoted Augustine approximately $10,000 for power and sewage extension work, but acknowledged that if costs reached $20,000 they would need to collaborate on a solution. The gap between the quoted figure and a potential real cost represents unvalidated pricing exposure.",
+      "verbatim_quote": "Choco Toh mentioned that the team is confident Augustine will not seek a refund and that, if costs exceed the quoted $10,000 significantly (e.g., reaching $20,000), they would need to collaborate on a solution, but an increase to $12,000 would likely be manageable.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:10:22",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "knowledge_gap"]
+    },
+    {
+      "id": "T20251216-F03",
+      "category": "knowledge_gap",
+      "subcategory": "contractor outreach not yet initiated",
+      "description": "After payment receipt, the next step for Augustine's project is connecting with contractors to address power and wiring cost concerns. As of this meeting, contractor outreach has not yet happened and quotes are not in hand.",
+      "verbatim_quote": "Choco Toh explained that after the payment is received, the next step for Augustine involves connecting with contractors to address concerns such as the cost of power and wiring.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:07:37",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20251216-F04",
+      "category": "engineering_dependency",
+      "subcategory": "architectural and structural drawings not started",
+      "description": "Architectural and structural drawings for Augustine's project had not yet been started as of this meeting. The team planned to begin and estimated two to three weeks to complete them, creating a dependency before permitting or contractor work can proceed.",
+      "verbatim_quote": "Choco Toh informed the team that they will begin working on Augustine's architectural and structural drawings, with the goal of completing them within two to three weeks.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:12:01",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20251216-F05",
+      "category": "pain_point",
+      "subcategory": "installation timeline slippage",
+      "description": "The June 1st target installation date for Augustine has already slipped by at least one week due to delays in initial processes, and the architectural drawings have not yet started. This creates compounding schedule risk.",
+      "verbatim_quote": "Robert France acknowledged that the June 1st target installation date has effectively shifted by a week due to the time taken for the initial processes.",
+      "speaker": "Robert France",
+      "timestamp": "00:12:01",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    }
+  ]
+}

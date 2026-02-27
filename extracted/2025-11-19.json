@@ -1,0 +1,87 @@
+{
+  "transcript_id": "2025-11-19",
+  "transcript_date": "2025-11-19",
+  "transcript_filename": "Daily Client Discussions - 2025_11_19 09_29 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251119-F01",
+      "category": "knowledge_gap",
+      "subcategory": "tax / 1031 exchange applicability",
+      "description": "Lulu asked whether a 1031 like-kind exchange could apply to a Nestron unit purchase. Choco has not encountered this situation before and has no answer. No internal policy or legal reference exists yet for this question.",
+      "verbatim_quote": "I have to do some research on this because I I don't think I came across this situation before.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:22:02",
+      "client_context": "Lulu \u2014 prospect asking about tax strategy for unit purchase using 1031 exchange proceeds",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251119-F02",
+      "category": "engineering_dependency",
+      "subcategory": "Virgin Islands \u2014 180 mph wind resistance and 26 gauge steel requirement",
+      "description": "Brian (Virgin Islands) requires units rated for 180 mph wind resistance and constructed from at least 26 gauge steel. These are non-standard specifications that require custom engineering. Robert relays Brian's concern as his primary requirement for the entire call.",
+      "verbatim_quote": "his main concern of the whole call was what was going to be that extra cost that we need to do to make sure that there are wind resistance istant to 180\u00b0 and at least made with 26 gauge.",
+      "speaker": "Robert France",
+      "timestamp": "00:32:14",
+      "client_context": "Brian \u2014 prospect located in the US Virgin Islands; hurricane zone with strict structural requirements",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "permitting_uncertainty"
+      ]
+    },
+    {
+      "id": "T20251119-F03",
+      "category": "pricing_issue",
+      "subcategory": "custom wind/gauge engineering markup estimate",
+      "description": "Choco estimates that meeting Brian's 180 mph wind resistance and 26 gauge steel requirements would increase the unit price by approximately 10 to 15 percent. This is a rough internal estimate, not a formal quote from engineering.",
+      "verbatim_quote": "I think the price would probably increase like 10 to 15%. So, it's not too bad.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:37:38",
+      "client_context": "Brian \u2014 Virgin Islands prospect; custom structural spec required for hurricane zone",
+      "confidence": "implied",
+      "related_categories": [
+        "engineering_dependency"
+      ]
+    },
+    {
+      "id": "T20251119-F04",
+      "category": "permitting_uncertainty",
+      "subcategory": "county minimum habitable space \u2014 bath and kitchen requirement",
+      "description": "Choco explains that some US counties require habitable spaces with both a bathroom and kitchen to meet a minimum square footage threshold. Units below approximately 120 sq ft may only be permitted as sheds in some jurisdictions, and units below 170 sq ft are unregulated in some areas. This creates a permitting risk for clients requesting small custom units.",
+      "verbatim_quote": "for safety reasons in some county they did mention if your like habitable space needs to have both bath and kitchen it has to be at a certain square footage.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:56:00",
+      "client_context": "Himani \u2014 prospect requesting a 144 sq ft unit with bath and kitchen in a US county",
+      "confidence": "confirmed",
+      "related_categories": [
+        "engineering_dependency",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251119-F05",
+      "category": "proposed_fix",
+      "subcategory": "payment structure \u2014 deposit and installment options",
+      "description": "Choco outlines three payment options: (1) full payment upfront as the ideal case, (2) half upfront and half before shipping, or (3) a $10,000 deposit to start the process with the remainder paid before shipping. No formal financing or installment plan exists beyond these options.",
+      "verbatim_quote": "the best and most perfect case would be full payment up front",
+      "speaker": "Choco Toh",
+      "timestamp": "00:47:43",
+      "client_context": "General \u2014 payment structure discussion applicable to all prospects",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "pricing_issue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "transcript_id": "2026-01-09",
+  "transcript_date": "2026-01-09",
+  "transcript_filename": "Daily Client Discussion - 2026_01_09 08_51 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260109-F01",
+      "category": "pain_point",
+      "subcategory": "multiple contractor visits to Augustine's site requiring coordination",
+      "description": "Andrew Bushnell reported that five contractors had been scheduled to visit Augustine's site for estimates — one on Saturday, two on Monday, and two more who had called him while he was driving. Choco Toh flagged the need to ensure the Monday contractors didn't arrive at the same time. Managing multiple contractor visits concurrently was identified as a coordination task.",
+      "verbatim_quote": "Saturday and then two on Monday and then um two more that I have to they called me while I was in the car today so I just emailed them.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:44:15",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    },
+    {
+      "id": "T20260109-F02",
+      "category": "proposed_fix",
+      "subcategory": "gathering multiple contractor quotes for pricing comparison",
+      "description": "Andrew Bushnell articulated that having multiple contractors provide estimates for Augustine's site was intentional — the more estimates obtained, the better the team could compare pricing and identify a fair rate. This was treated as the correct approach to validate contractor quotes.",
+      "verbatim_quote": "They're all just going out for estimates and I think the for that the more the marrier like we can legitimately say like oh that's expensive these other guys said it was this",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:44:15",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "knowledge_gap"]
+    },
+    {
+      "id": "T20260109-F03",
+      "category": "pain_point",
+      "subcategory": "units stuck in China factory due to government instability",
+      "description": "Choco Toh revealed that two completed units had been sitting in the China factory warehouse for an extended period. The primary reason given was instability with the US government causing market fluctuations. Clients for these units had not yet been able to begin the handover process, blocking deliveries and delaying potential testimonials.",
+      "verbatim_quote": "there has been two units that is in our like China factory warehouse for quite a while. Like the reason we haven't handed over there there's like numerous reasons. The biggest issue is definitely the um the unstability with the US government that cause a lot of fluctuations.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:33:43",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260109-F04",
+      "category": "pain_point",
+      "subcategory": "no independent reference clients available — blocking sales cycle",
+      "description": "Robert France articulated that the absence of independent unit owners willing to serve as phone references was extending the sales cycle. Clients like Dennis were refusing dealer references because they assumed dealers would be biased. The team had no neutral, non-dealer owners they could reliably direct clients to call.",
+      "verbatim_quote": "they want to talk to a person that has no skin in the game. Yeah. No skin in the game. They have no They just own a nest home and they love it. They're not a dealer.",
+      "speaker": "Robert France",
+      "timestamp": "00:30:56",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260109-F05",
+      "category": "root_cause",
+      "subcategory": "dealer references rejected by US clients as biased",
+      "description": "Robert France explained that US clients automatically discount references from dealers because they assume dealers are financially motivated to speak positively about the product. Dennis's email was cited as direct evidence of this reaction. Morongo was explicitly ruled out as a reference source for this reason.",
+      "verbatim_quote": "Well, why would I want to talk to them? Because in the United States, they assume they're in they're, you know, they're in cahoots with us. They're uh they they're selling the same product. So, they're going to say the same thing.",
+      "speaker": "Robert France",
+      "timestamp": "00:30:08",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260109-F06",
+      "category": "proposed_fix",
+      "subcategory": "building a reference/ambassador program from independent owners",
+      "description": "Robert France proposed making it a 2026 goal to build a pool of independent, non-dealer unit owners willing to serve as references — people who would pick up the phone and give honest testimonials. Robert France suggested financial incentives if needed, noting the long-term sales value would far exceed the cost.",
+      "verbatim_quote": "maybe a goal for 2026, we should get as many testimonials as we can in 2026. Like Augustine for sure",
+      "speaker": "Robert France",
+      "timestamp": "00:30:08",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "knowledge_gap"]
+    },
+    {
+      "id": "T20260109-F07",
+      "category": "proposed_fix",
+      "subcategory": "paying or incentivizing owners to be available as references",
+      "description": "Robert France suggested that Nestron could provide incentives — including potentially giving units for free — to cultivate a reliable reference pool. The argument was that the sales cycle reduction from having credible, responsive references would justify even significant financial incentives.",
+      "verbatim_quote": "in the United States to get someone that does that for us, like in the long run, we could give him f***ing three units for free. It's It's going to be worth it so much in the long run",
+      "speaker": "Robert France",
+      "timestamp": "00:40:05",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260109-F08",
+      "category": "permitting_uncertainty",
+      "subcategory": "Atlanta/Georgia zoning appearance requirements — two-story aesthetic and brick exterior",
+      "description": "Choco Toh explained that some areas of Atlanta have local requirements that buildings must appear two-story (though the lower story can be non-functional) and that brick exterior is a common community standard. These requirements were flagged as zip-code dependent and would need to be verified before advising a client building in Atlanta.",
+      "verbatim_quote": "Atlanta has this one very weird requirement is like they prefer two-story condos for the community. So like if you if you want to have this kind of things built they kind of prefer like the two-story or like at least your living space seems to be like on the first floor something like that.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:46:01",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "engineering_dependency"]
+    },
+    {
+      "id": "T20260109-F09",
+      "category": "permitting_uncertainty",
+      "subcategory": "roof angle requirements vary by state",
+      "description": "Choco Toh noted that some states require a minimum roof angle (e.g., Florida requires approximately a 2-degree angle) while California does not. This state-specific structural requirement affects product specification and must be captured during site qualification.",
+      "verbatim_quote": "for Florida, it is at I I believe like two degree. So, it's like you can't tell from like bare eye",
+      "speaker": "Choco Toh",
+      "timestamp": "00:51:59",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260109-F10",
+      "category": "knowledge_gap",
+      "subcategory": "historical preservation zoning varies by city and state",
+      "description": "Choco Toh noted that states and cities with more historical places impose stricter aesthetic and building rules. Robert France and Andrew Bushnell confirmed that cities like Savannah and Charleston are particularly strict. This was identified as a category of local regulatory constraint that must be checked per zip code before advising clients on community builds.",
+      "verbatim_quote": "not just Atlanta uh those state that has more historical places they will have.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:53:40",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260109-F11",
+      "category": "pain_point",
+      "subcategory": "client floor plan request requires custom build — creates friction",
+      "description": "A client (based in London/England) submitted a specific floor plan that did not match any standard Nestron product. Choco Toh identified that the closest standard unit was the C2X single bedroom. The client's language and requirements were described as unclear, requiring interpretation. The team needed to determine whether to offer a custom unit or redirect to the closest standard option.",
+      "verbatim_quote": "It's like doing riddles with this client.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:52:41",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "transcript_id": "2025-12-15",
+  "transcript_date": "2025-12-15",
+  "transcript_filename": "Daily Client Discussion - 2025_12_15 09_23 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Choco Toh", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20251215-F01",
+      "category": "pain_point",
+      "subcategory": "wrong unit model communicated to client — inventory mismatch",
+      "description": "Robert France had been expecting to show Dennis Adams an L1 unit at Morongo. Choco confirmed during this call that all nine Morongo units are L2 models. Robert was unaware and had not informed Dennis of the inventory reality or the higher pricing at Morongo.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:24:44",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "root_cause"]
+    },
+    {
+      "id": "T20251215-F02",
+      "category": "knowledge_gap",
+      "subcategory": "Morongo unit pricing premium — not communicated to client",
+      "description": "Morongo showroom units are priced higher than factory-direct units. Robert France had not communicated this pricing difference to Dennis Adams, who verbally agreed to a deposit contingent on a visit. The pricing discrepancy needed immediate disclosure.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:24:44",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251215-F03",
+      "category": "pricing_issue",
+      "subcategory": "craning cost variability — tree obstruction triples cost",
+      "description": "Dennis Adams received a $9,000 crane quote for ADU installation because one tree obstructs the crane path. If he removes the tree, cost drops to $2,000–$3,000. This is a documented case of a single site obstruction causing a 3x increase in craning cost.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:26:41",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20251215-F04",
+      "category": "engineering_dependency",
+      "subcategory": "insulation type — spray foam standard, county may override",
+      "description": "Spray foam insulation is confirmed as Nestron's standard for all homes. If a specific county requires a different insulation material, Nestron must comply with that requirement.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:28:51",
+      "client_context": "Henry",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20251215-F05",
+      "category": "proposed_fix",
+      "subcategory": "zoning and permitting assistance as sales differentiator",
+      "description": "Robert France observed that clients respond very positively when told Nestron helps with zoning and permitting. He proposed creating content highlighting this service as a competitive advantage. Dennis Adams verbally agreed to a deposit after a 20-minute conversation largely because of this service offer.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:43:56",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "contractor_objection"]
+    },
+    {
+      "id": "T20251215-F06",
+      "category": "contractor_objection",
+      "subcategory": "competitor drop-off only model — validates Nestron full-service gap",
+      "description": "Robert France reported that clients told him competitors 'basically drop it off and that's it,' leaving clients to handle site prep, permitting, and contractor coordination alone. Nestron's full-service model is cited as a key differentiator.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:44:51",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    },
+    {
+      "id": "T20251215-F07",
+      "category": "permitting_uncertainty",
+      "subcategory": "California permitting — active internal concern flagged",
+      "description": "When Robert France mentioned a client's unit would be in Corvalis, Oregon (not California), Choco Toh expressed relief. Per the meeting summary, this implies California permitting complexity is a significant known barrier that affects site placement discussions.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:25:45",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251215-F08",
+      "category": "pricing_issue",
+      "subcategory": "competitor Studio Shed — on-site assembly as hidden cost",
+      "description": "Competitor Studio Shed starts at $179,000 and requires on-site assembly. Choco noted that on-site assembly is a hidden cost driven by worker availability and weather. Nestron's no-assembly-required model is a documented competitive advantage.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:29:50",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    },
+    {
+      "id": "T20251215-F09",
+      "category": "pain_point",
+      "subcategory": "insufficient product video content — blocking sales conversions",
+      "description": "Multiple clients were requesting videos showing units in real-life use. Robert France stated having at minimum one video per unit is necessary, and that the current lack of content is slowing sales. Dennis Adams specifically said 'I want to see this' before committing.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:15:33",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251215-F10",
+      "category": "proposed_fix",
+      "subcategory": "payment plan discussion before deposit — US client expectation",
+      "description": "Robert France identified that US clients expect to negotiate the full payment plan before sending any deposit. He proposed a default approach: offer deposit + full payment first, then offer 70/30 as an alternative, to reduce friction.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:20:51",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251215-F11",
+      "category": "proposed_fix",
+      "subcategory": "podcast-style Q&A content shoot at Morongo",
+      "description": "Andrew Bushnell proposed filming a long-form podcast-style Q&A during the Morongo shoot to discuss Nestron's units and service. Questions would be pre-written from common client queries and could be clipped for social media.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:45:45",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

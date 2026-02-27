@@ -1,0 +1,129 @@
+{
+  "transcript_id": "2026-01-08",
+  "transcript_date": "2026-01-08",
+  "transcript_filename": "Daily Client Discussion - 2026_01_08 08_37 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260108-F01",
+      "category": "engineering_dependency",
+      "subcategory": "electrical service size required before contractor can estimate",
+      "description": "The first contractor approached for Augustine's project could not provide even a ballpark estimate without knowing the service size in amps. This confirms that electrical service size (amps) is a prerequisite engineering specification that must be obtained from the client before contractor quoting can proceed.",
+      "verbatim_quote": "Andrew Bushnell noted that the first contractor could not provide a ballpark estimate without knowing details like the service size in amps.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "Augustine's Contractor Quotes",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pain_point"]
+    },
+    {
+      "id": "T20260108-F02",
+      "category": "knowledge_gap",
+      "subcategory": "electrical service size (amps) unknown for Augustine's site",
+      "description": "A question arose from one of Augustine's contacts about whether the house's electricity service runs on 100 amps or 200 amps. This specification was not known to the Nestron team and needed to be confirmed with Augustine before contractors could provide accurate estimates. Robert France confirmed Augustine's service is 200 amps based on later information but Andrew Bushnell was still drafting the exact question.",
+      "verbatim_quote": "Andrew Bushnell raised a question from one of Augustine's contacts about the house's electricity service size, specifically if it runs on 100 amps or 200 amps.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "Augustine Access and Electrical Questions",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260108-F03",
+      "category": "proposed_fix",
+      "subcategory": "controlling contractor cost communication — Andrew poses as client",
+      "description": "Choco Toh proposed instructing contractors not to disclose the price or estimate directly to Augustine on-site. Robert France agreed this was smart. Andrew Bushnell was instructed to present himself as the client to all contractors so that cost information flows through Nestron first, giving the team control over how and when cost information is presented to Augustine.",
+      "verbatim_quote": "Choco Toh stressed the importance of instructing contractors not to disclose the price or estimate directly to Augustine on-site, as the final cost will influence Nestron's strategy and presentation. Robert France agreed that this is a smart approach and Andrew Bushnell confirmed they would convey this to the contractors. Robert France advised Andrew Bushnell to present themself as the client to ensure all information is directed to them.",
+      "speaker": "Choco Toh",
+      "timestamp": "Contractor Communication Strategy",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "pricing_issue"]
+    },
+    {
+      "id": "T20260108-F04",
+      "category": "pain_point",
+      "subcategory": "site prep cost is substantial and poorly understood by clients",
+      "description": "Robert France described the purpose of the planned Video Two as explaining the additional cost clients incur beyond the unit price — characterized as 'the other 30 grand.' This framing reveals that site prep costs (utility hookup, craning, permitting, foundation) are a recurring source of client confusion and sticker shock.",
+      "verbatim_quote": "Robert France reiterated that Video Two is essentially an explanation of the additional cost clients incur beyond the unit price (the 'other 30 grand') when purchasing a tiny home.",
+      "speaker": "Robert France",
+      "timestamp": "Video Two Purpose and Cost Breakdown",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "knowledge_gap"]
+    },
+    {
+      "id": "T20260108-F05",
+      "category": "proposed_fix",
+      "subcategory": "video content explaining site prep costs — permitting, zoning, shipping, foundation, utility hookup, craning",
+      "description": "Video Two was formally defined as covering the full set of service-side costs: permitting, zoning, shipping, foundation requirements, utility hookup, craning, and installation. This video was explicitly intended to reduce client surprise about costs beyond the unit price.",
+      "verbatim_quote": "Robert France clarified that Video Two should focus on Nestron's services and tiny homes in general, covering topics like permitting, zoning, shipping, foundation requirements, utility hookup, craning, and installation.",
+      "speaker": "Robert France",
+      "timestamp": "Video Two Concept and Focus",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "pricing_issue"]
+    },
+    {
+      "id": "T20260108-F06",
+      "category": "knowledge_gap",
+      "subcategory": "craning cost savings from built-in craning points not communicated to clients",
+      "description": "Choco Toh explained that Nestron's built-in craning points save thousands of dollars on installation compared to competitors whose homes require additional wrapping for craning. This competitive advantage and cost-saving feature was not being systematically communicated to clients.",
+      "verbatim_quote": "Choco Toh explained that Nestron's built-in craning points save thousands of dollars on installation compared to competitors whose homes require additional wrapping for craning.",
+      "speaker": "Choco Toh",
+      "timestamp": "Competitive Advantage in Craning",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260108-F07",
+      "category": "pain_point",
+      "subcategory": "client liability risk from roof access during site tour",
+      "description": "Lawrence suggested having a ladder to access the roof to show craning points to client Mike Jones. Robert France immediately opposed taking a government official onto the roof due to liability and complication risks, proposing instead to film the roof and play the video for the client. This illustrates an unresolved tension between demonstrating unit features and managing on-site liability.",
+      "verbatim_quote": "Robert France immediately opposed taking Mike Jones, a government official, onto the roof due to liability and complication risks, but agreed that Andrew Bushnell and themself should go up to film it and then show the video to the client.",
+      "speaker": "Robert France",
+      "timestamp": "Craning Points and Roof Access",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260108-F08",
+      "category": "pricing_issue",
+      "subcategory": "urgent bulk order from Steve requiring rapid pricing — no formal wholesale program",
+      "description": "Steve unexpectedly requested a price for 16 two-bedroom units rated for snow load. The team had to rapidly calculate a price (~$1.4 million total including shipping) without a formal wholesale pricing structure in place. The request created pressure to improvise a deal structure in real time.",
+      "verbatim_quote": "Robert France provided an update on Steve W., who canceled their call due to a 'Client emergency' but then unexpectedly texted wanting a price for 16 two-bedroom, one-bath units rated for snow load.",
+      "speaker": "Robert France",
+      "timestamp": "Update on Steve W.",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "root_cause"]
+    },
+    {
+      "id": "T20260108-F09",
+      "category": "engineering_dependency",
+      "subcategory": "snow load rating required for unit specification",
+      "description": "Steve's 16-unit order specified units rated for snow load, indicating that regional structural engineering specifications (snow load) must be confirmed as part of the quoting process. This is an engineering prerequisite that affects product specification.",
+      "verbatim_quote": "Steve W., who canceled their call due to a 'Client emergency' but then unexpectedly texted wanting a price for 16 two-bedroom, one-bath units rated for snow load.",
+      "speaker": "Robert France",
+      "timestamp": "Update on Steve W.",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260108-F10",
+      "category": "proposed_fix",
+      "subcategory": "showroom unit requirement bundled with bulk order to save shipping",
+      "description": "Choco Toh proposed bundling the required showroom unit with Steve's 16-unit bulk order to save on shipping and give Steve a reason to purchase it now. This was presented as a business case for the showroom requirement rather than just a policy obligation.",
+      "verbatim_quote": "Choco Toh pointed out that bundling the showroom unit with the current bulk L2 purchase would save Steve money on shipping and allow them to sustain a sales cycle, making it a good opportunity to start a dealership.",
+      "speaker": "Choco Toh",
+      "timestamp": "Strategy for Dealer Incentive",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

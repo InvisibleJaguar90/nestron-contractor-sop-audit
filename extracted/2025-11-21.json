@@ -1,0 +1,87 @@
+{
+  "transcript_id": "2025-11-21",
+  "transcript_date": "2025-11-21",
+  "transcript_filename": "Client Discussion Meeting - 2025_11_21 09_28 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251121-F01",
+      "category": "knowledge_gap",
+      "subcategory": "craning \u2014 standard requirement for all deliveries",
+      "description": "Robert identifies craning as a standard requirement for every customer delivery. This is stated as a general operational assumption, not a finding specific to one client. The cost and logistics of craning are not yet systematically communicated to clients at the time of this call.",
+      "verbatim_quote": "We'll need some help with craning, which is kind of standard from what I'm guessing for every like that's at least what all our customers will need.",
+      "speaker": "Robert France",
+      "timestamp": "00:05:50",
+      "client_context": "General \u2014 applies to all deliveries; raised in context of Augustine's site logistics",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251121-F02",
+      "category": "proposed_fix",
+      "subcategory": "permitting and zoning outreach process",
+      "description": "Robert describes the internal process for permitting as Nestron's department initiating contact with local zoning and permitting authorities. This is framed as a proactive internal step, but no formal checklist or timeline exists for this process in the transcript.",
+      "verbatim_quote": "our department will start the process process and start start reaching out uh with zoning and permitting",
+      "speaker": "Robert France",
+      "timestamp": "00:06:46",
+      "client_context": "Augustine \u2014 prospect whose site permitting process is being initiated",
+      "confidence": "confirmed",
+      "related_categories": [
+        "permitting_uncertainty",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251121-F03",
+      "category": "pricing_issue",
+      "subcategory": "Virgin Islands custom engineering markup \u2014 10 to 15 percent",
+      "description": "Choco reaffirms the 10 to 15 percent markup estimate for Brian's Virgin Islands unit customization (180 mph wind resistance, 26 gauge steel). This is consistent with the estimate from the Nov 19 call, confirming it as a standing internal estimate rather than a formal engineering quote.",
+      "verbatim_quote": "I think the price would probably increase like 10 to 15%.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:37:38",
+      "client_context": "Brian \u2014 Virgin Islands prospect requiring custom structural specifications for hurricane zone",
+      "confidence": "implied",
+      "related_categories": [
+        "engineering_dependency"
+      ]
+    },
+    {
+      "id": "T20251121-F04",
+      "category": "permitting_uncertainty",
+      "subcategory": "county restriction \u2014 144 sq ft unit with bath and kitchen likely not legal in many US jurisdictions",
+      "description": "Choco states that Himani's requested 144 sq ft unit with bath and kitchen is probably not legal in many US locations. The county-level restriction on minimum habitable space creates a permitting blocker that cannot be resolved without knowing the specific county.",
+      "verbatim_quote": "I think like uh he has a request was 144 square ft. It has to have bath and kitchen, right? I don't think in a lot of places this is legal in US.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:55:08",
+      "client_context": "Himani \u2014 prospect requesting a 144 sq ft unit with bath and kitchen",
+      "confidence": "confirmed",
+      "related_categories": [
+        "engineering_dependency",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251121-F05",
+      "category": "proposed_fix",
+      "subcategory": "payment options \u2014 deposit minimum and installment structure",
+      "description": "Payment options are reiterated: full payment upfront (ideal), half upfront and half before shipping, or a $10,000 deposit to start the process. The $10,000 deposit option is positioned as the minimum to initiate production. No formal financing arrangement is available.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:47:00",
+      "client_context": "General \u2014 payment structure discussed in context of multiple active prospects",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "pricing_issue"
+      ]
+    }
+  ]
+}

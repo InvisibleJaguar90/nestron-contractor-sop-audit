@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-01-05",
+  "transcript_date": "2026-01-05",
+  "transcript_filename": "Daily Client Discussions - 2026_01_05 08_49 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260105-F01",
+      "category": "pain_point",
+      "subcategory": "contractor outreach for utility work",
+      "description": "The team needed to reach out to contractors for Augustine's site prep, specifically for underground electrical trenching. Choco Toh had filtered a shortlist but required Andrew Bushnell's help to execute the outreach. The task had not yet been completed at the time of the meeting.",
+      "verbatim_quote": "Choco Toh requested Andrew Bushnell's help in reaching out to contractors for Augustine, as Choco Toh has filtered a few with the required service, which includes underground electrical trenching.",
+      "speaker": "Choco Toh",
+      "timestamp": "Contractor Outreach for Augustine",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260105-F02",
+      "category": "root_cause",
+      "subcategory": "past dealer program failure due to inability to handle local services",
+      "description": "A past dealership program failed in part because dealers could not manage local site services like utility trenching and were forced to return to Nestron for help. This inability of dealers to handle site prep work was cited as a red flag that contributed to ending the dealer program.",
+      "verbatim_quote": "Another red flag with the past dealership program was the dealers' inability to handle local services like utility trenching, requiring them to come back to Nestron.",
+      "speaker": "Choco Toh",
+      "timestamp": "Past Dealership Program Challenges",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection", "pain_point"]
+    },
+    {
+      "id": "T20260105-F03",
+      "category": "pain_point",
+      "subcategory": "client concern about mid-project cost increases",
+      "description": "Client Dennis expressed concern about potential cost increases occurring partway through a project, which he described as common with site builds. This uncertainty about final site prep costs was a barrier to his commitment.",
+      "verbatim_quote": "Dennis is concerned about potential increased costs halfway through a project, which is common with site builds, and wants to talk to unit owners.",
+      "speaker": "Robert France",
+      "timestamp": "Dennis's Concerns and Reference Clients",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "knowledge_gap"]
+    },
+    {
+      "id": "T20260105-F04",
+      "category": "knowledge_gap",
+      "subcategory": "absence of independent reference clients",
+      "description": "The team lacked customers who had lived in a Nestron unit long enough to serve as credible references. Clients like Dennis explicitly asked for references of people who had lived in units for at least two months. The team had no such reference available, only dealers and renters.",
+      "verbatim_quote": "Dennis specifically requested a reference of someone who has lived in a unit for at least two months.",
+      "speaker": "Robert France",
+      "timestamp": "Dennis's Concerns and Reference Clients",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260105-F05",
+      "category": "pain_point",
+      "subcategory": "client confidence degraded by missing reference",
+      "description": "Robert France noted that a client's confidence dropped because Nestron could not provide a reference of someone who had lived in a Chinese-made prefab home on the coast for a year. The inability to provide independent, non-dealer references was actively harming sales.",
+      "verbatim_quote": "Robert France noted that a client's confidence in them was slightly down because they could not provide a reference of someone who had lived in a Chinese-made prefab home on the coast for a year.",
+      "speaker": "Robert France",
+      "timestamp": "Client Confidence and References",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260105-F06",
+      "category": "proposed_fix",
+      "subcategory": "contractor affiliate for California installations",
+      "description": "Choco Toh proposed offering Steve (a California-based builder) a role as a contractor affiliate specifically for handling installations in California. This was framed as a way to solve the site prep service gap for California clients.",
+      "verbatim_quote": "Choco Toh proposed offering Steve a role as a contractor affiliate for installations in California.",
+      "speaker": "Choco Toh",
+      "timestamp": "Strategy for Steve's Call and Contractor Affiliation",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260105-F07",
+      "category": "proposed_fix",
+      "subcategory": "client update cadence to maintain assurance",
+      "description": "Robert France stressed the importance of giving Augustine a concrete update within the next week to maintain client confidence during the site prep preparation phase. This was framed as a necessary practice to avoid clients feeling neglected.",
+      "verbatim_quote": "Robert France stressed the importance of giving Augustine an update within the next week to maintain assurance.",
+      "speaker": "Robert France",
+      "timestamp": "Contractor Outreach for Augustine",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

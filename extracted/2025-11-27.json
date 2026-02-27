@@ -1,0 +1,104 @@
+{
+  "transcript_id": "2025-11-27",
+  "transcript_date": "2025-11-27",
+  "transcript_filename": "Daily Client Discussion - 2025_11_27 09_25 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251127-F01",
+      "category": "pricing_issue",
+      "subcategory": "Virgin Islands shipping cost kills deal \u2014 $110,000 for four units",
+      "description": "Brian (Virgin Islands) drops as a prospect. The primary deal-killer is the shipping cost: $110,000 to ship four units to the Virgin Islands. Brian demanded a 50% price reduction to proceed. Robert explains that Virgin Islands logistics differ fundamentally from Puerto Rico, which is geographically adjacent and could be a better sourcing option.",
+      "verbatim_quote": "he said that you know the shipping shipping cost is just crazy. It's 110,000 right for four units to to ship.",
+      "speaker": "Robert France",
+      "timestamp": "00:16:58",
+      "client_context": "Brian \u2014 Virgin Islands prospect; dropped due to shipping cost making total price unworkable",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251127-F02",
+      "category": "pricing_issue",
+      "subcategory": "base price email described as misleading \u2014 creates expectation gap",
+      "description": "Robert acknowledges that the standard outreach email presenting a $49,000 base price is misleading because it does not reflect the all-in cost that clients will actually pay. This is identified as a systemic cause of repeated pricing shock across multiple prospects.",
+      "verbatim_quote": "those emails of, hey, our base price is 49,000 is a little misleading.",
+      "speaker": "Robert France",
+      "timestamp": "00:21:14",
+      "client_context": "General \u2014 applies to all outreach emails; identified as a root cause of pricing shock pattern seen with Augustine, Brian, and others",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251127-F03",
+      "category": "pricing_issue",
+      "subcategory": "US market all-in pricing reality \u2014 $70,000 to $80,000",
+      "description": "Robert states that for the US market, Nestron homes effectively sell for $70,000 to $80,000 all-in. This figure should be the anchor for client expectations rather than the $49,000 or $50,000 base price currently used in outreach.",
+      "verbatim_quote": "To the United States market, we sell 70 to $80,000 homes.",
+      "speaker": "Robert France",
+      "timestamp": "00:24:42",
+      "client_context": "General \u2014 US market pricing reality as understood internally; contrasted with the base price used in outreach materials",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251127-F04",
+      "category": "proposed_fix",
+      "subcategory": "publish all-in price on website instead of base price",
+      "description": "Andrew proposes changing the website and outreach materials to lead with the all-in retail price rather than the base price. The intent is to eliminate the expectation gap that causes client shock when the full cost is revealed during calls.",
+      "verbatim_quote": "I wonder if um like say what if we listed our prices as um like the retail price that everybody sees first would be the all-in price",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:18:45",
+      "client_context": "General \u2014 proposed as a systemic fix to the base-vs-all-in pricing communication problem",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251127-F05",
+      "category": "pricing_issue",
+      "subcategory": "Zach (Georgia) \u2014 budget $40,000 to $50,000 all-in; too low for standard unit",
+      "description": "Zach in Georgia has a total budget of $40,000 to $50,000 all-in. This is below the standard all-in price for any Nestron unit. Robert considers whether he can close Zach at $49,832 (the base price) but acknowledges the gap between Zach's budget and the true all-in cost.",
+      "verbatim_quote": "he has 40 to 50,000 to spend on the unit.",
+      "speaker": "Robert France",
+      "timestamp": "00:28:05",
+      "client_context": "Zach \u2014 Georgia prospect with a budget that does not cover even the base price of a standard unit on an all-in basis",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251127-F06",
+      "category": "proposed_fix",
+      "subcategory": "ready unit in Georgia \u2014 faster delivery than standard six-month production timeline",
+      "description": "Choco identifies an available pre-built L1 unit that can be shipped directly to Georgia, bypassing the standard six-month production timeline. This is a potential offer for Zach if the pricing gap can be resolved, and represents an inventory-aware sales option.",
+      "verbatim_quote": "we have a ready ready unit that can be shipped into Georgia L1 so he can get it faster than the six months time.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:35:58",
+      "client_context": "Zach \u2014 Georgia prospect; ready unit in Georgia could reduce delivery timeline and potentially simplify logistics",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "pricing_issue"
+      ]
+    }
+  ]
+}

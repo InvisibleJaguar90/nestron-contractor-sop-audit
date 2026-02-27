@@ -1,0 +1,105 @@
+{
+  "transcript_id": "2025-12-09",
+  "transcript_date": "2025-12-09",
+  "transcript_filename": "Daily Client Discussion - 2025_12_09 09_56 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Choco Toh", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20251209-F01",
+      "category": "pricing_issue",
+      "subcategory": "off-grid system budget mismatch — client Francisco",
+      "description": "Client Francisco (TV production company) requested self-sufficient off-grid units at $40,000 each. Per the meeting summary, Choco confirmed that solar components alone could cost $20,000–$30,000, making the budget entirely unrealistic for a fully off-grid unit regardless of manufacturer.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:18:29",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pain_point"]
+    },
+    {
+      "id": "T20251209-F02",
+      "category": "knowledge_gap",
+      "subcategory": "minimum build lead time — 3-month industry floor",
+      "description": "When a client (Francisco) required units by February, Choco confirmed that the minimum build time from any manufacturer, including competitors, is 3 months. This baseline was not previously documented for sales use.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:17:33",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251209-F03",
+      "category": "pain_point",
+      "subcategory": "inventory not configured for off-grid — lost lead",
+      "description": "Morongo inventory units were not built for self-sufficiency (no solar, no battery packs). Adding off-grid capability would require customization that would far exceed Francisco's $40K/unit budget. Lead was effectively dead.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:16:23",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "engineering_dependency"]
+    },
+    {
+      "id": "T20251209-F04",
+      "category": "engineering_dependency",
+      "subcategory": "site prep and craning included in Yoshi project estimate",
+      "description": "Client Yoshi's project involves two stacked units and one ground unit (4 bedrooms, 3 baths), hard budget of $370,000 all-in. Per the meeting summary, Choco provided a rough estimate that the project is feasible under $370K including site prep and craning costs.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:46:12",
+      "client_context": "Yoshi",
+      "confidence": "implied",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251209-F05",
+      "category": "permitting_uncertainty",
+      "subcategory": "county-specific insulation requirement — New York State",
+      "description": "Henry Neely's project (Leeds, New York) raised the question of what insulation material to use. Choco requested Henry's address to assess differences in insulation material required for the New York State location, indicating that county requirements may override the standard spray foam choice.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:55:48",
+      "client_context": "Henry",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency", "knowledge_gap"]
+    },
+    {
+      "id": "T20251209-F06",
+      "category": "pain_point",
+      "subcategory": "Morongo community plan exceeded budget — project stalled",
+      "description": "Morongo's original plan to build a community with the units was over budget by $10 million, attributed to reasons other than Nestron Homes pricing. Nestron's units were below budget; other community infrastructure drove the overrun.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:59:01",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251209-F07",
+      "category": "pain_point",
+      "subcategory": "Dialpad service flagged as fraudulent — sales calling capability disrupted",
+      "description": "Dialpad flagged Nestron as fraudulent with no pathway to customer service. The team lost access to its business calling tool and needed to find a replacement service requiring a ramp-up period of approximately one month.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "01:02:05",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20251209-F08",
+      "category": "root_cause",
+      "subcategory": "Dialpad flagged — multi-country logins suspected cause",
+      "description": "Andrew speculated that Dialpad's fraud flag was triggered by multiple people logging in from various international ISPs, and suggested a more streamlined setup for the next service.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "01:03:43",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

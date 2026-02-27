@@ -1,0 +1,57 @@
+{
+  "transcript_id": "2025-12-29",
+  "transcript_date": "2025-12-29",
+  "transcript_filename": "Daily Client Discussion - 2025_12_29 08_25 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20251229-F01",
+      "category": "engineering_dependency",
+      "subcategory": "off-grid and coastal environment spec requirements",
+      "description": "Client Daniel's Mexico project (800 sq ft stackable unit for Baja) required specific material and engineering standards: corrosion-resistant and salt-environment-suitable materials, UV-resistant finishes, well-sealed and waterproofed construction, and plumbing compatible with off-grid use. The team confirmed they could meet all requirements, but these specs needed explicit verification.",
+      "verbatim_quote": "Daniel had specific requirements, all of which Choco Toh confirmed the company could meet, including corrosion-resistant and salt environment-suitable materials, well-sealed and waterproofed units with UV-resistant finishes, proper insulation, and plumbing compatible with off-grid use.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:03:25",
+      "client_context": "Daniel",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251229-F02",
+      "category": "permitting_uncertainty",
+      "subcategory": "Mexico building requirements and warranty applicability unknown",
+      "description": "Client Daniel inquired about the 50-year warranty and how claims are fulfilled. Choco Toh clarified that the warranty depends on the state's building requirements, and Mexico's requirements needed to be checked. The team did not have Mexico-specific building requirement information at the time of the call.",
+      "verbatim_quote": "Robert France raised questions about the warranty for the Mexico project, as Daniel inquired about the 50-year warranty and how claims are fulfilled. Choco Toh clarified that the warranty depends on the state's building requirements, and they would need to check Mexico's requirements.",
+      "speaker": "Multiple",
+      "timestamp": "00:06:53",
+      "client_context": "Daniel",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251229-F03",
+      "category": "knowledge_gap",
+      "subcategory": "regulatory enforcement variability in Mexico",
+      "description": "Robert France noted that building regulations in Daniel's area of Baja Mexico may not be strictly enforced compared to larger Mexican cities like Cabo or PV. This creates uncertainty about which standards actually apply, making it difficult to give a firm warranty or compliance commitment.",
+      "verbatim_quote": "Robert France noted that regulations in Daniel's area in Mexico might not be strictly enforced, unlike in larger cities like Cabo or PV.",
+      "speaker": "Robert France",
+      "timestamp": "00:06:53",
+      "client_context": "Daniel",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20251229-F04",
+      "category": "pricing_issue",
+      "subcategory": "stackable unit extra cost for Mexico project",
+      "description": "The 800 sq ft stackable unit configuration for Daniel's Baja Mexico project would incur a $30,000 extra cost above the base unit price. This was noted as a known cost increment tied to the stackable configuration.",
+      "verbatim_quote": "Robert France reviewed email exchanges with a client named Daniel, who is interested in an 800 square foot stackable unit for Baja, Mexico, which would incur a $30,000 extra cost.",
+      "speaker": "Robert France",
+      "timestamp": "00:03:25",
+      "client_context": "Daniel",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

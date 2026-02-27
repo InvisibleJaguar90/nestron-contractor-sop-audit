@@ -1,0 +1,86 @@
+{
+  "transcript_id": "2025-11-17",
+  "transcript_date": "2025-11-17",
+  "transcript_filename": "Daily Client Discussion - 2025_11_17 09_01 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251117-F01",
+      "category": "knowledge_gap",
+      "subcategory": "septic / sewer unknown",
+      "description": "Gabriel's site has an unresolved septic tank question. Robert is waiting on a response from the client and has no information yet on septic type, location, or hookup requirements. No site visit or contractor check has been scheduled.",
+      "verbatim_quote": "I'm just waiting to hear back from him on the septic tank.",
+      "speaker": "Robert France",
+      "timestamp": "00:15:54",
+      "client_context": "Gabriel \u2014 prospect with land; site prep requirements not yet assessed",
+      "confidence": "confirmed",
+      "related_categories": [
+        "coordination_process",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251117-F02",
+      "category": "pricing_issue",
+      "subcategory": "off-grid solar system cost",
+      "description": "Anthony is interested in an off-grid solar setup. Robert states the add-on cost is approximately $100,000, which is a significant uplift on top of the base unit price. This figure is presented as a known data point but has not been formally quoted.",
+      "verbatim_quote": "which is about which is like an extra 100,000.",
+      "speaker": "Robert France",
+      "timestamp": "00:22:59",
+      "client_context": "Anthony \u2014 prospect inquiring about full off-grid solar capability",
+      "confidence": "confirmed",
+      "related_categories": [
+        "engineering_dependency",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251117-F03",
+      "category": "engineering_dependency",
+      "subcategory": "solar system \u2014 battery cost driver",
+      "description": "Choco clarifies that in an off-grid solar system, the battery storage is the primary cost driver, not the solar panels themselves. This distinction is relevant for scoping and pricing solar add-ons for clients.",
+      "verbatim_quote": "the the the expensive part is not really the panels, it's the battery.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:25:08",
+      "client_context": "Anthony \u2014 off-grid solar inquiry; general principle applicable to all solar-equipped units",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue"
+      ]
+    },
+    {
+      "id": "T20251117-F04",
+      "category": "engineering_dependency",
+      "subcategory": "Florida units \u2014 wind resistance and corrosion engineering",
+      "description": "Florida units require engineer and architect stamped plans specifically addressing hurricane wind resistance and saltwater corrosion. Choco confirms Nestron already has stamped plans for these requirements, meaning Florida is a serviceable market without additional custom engineering for standard units.",
+      "verbatim_quote": "for Florida they are worried mostly about the wind resistance because of hurricane and also the yeah the sea water uh coron. So like for us this two is not an issue and we also have like the engineers and architectures to stem our plans already.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:28:12",
+      "client_context": "Florida prospects generally \u2014 Choco explaining what Florida building authorities require",
+      "confidence": "confirmed",
+      "related_categories": [
+        "permitting_uncertainty",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251117-F05",
+      "category": "proposed_fix",
+      "subcategory": "Florida clients willing to show units",
+      "description": "Two Florida clients \u2014 one in Jacksonville and one in Tallahassee \u2014 have been identified as willing to show their units to other prospects. The Jacksonville client had 90% of the unit cost covered by financing. This represents a reference network opportunity for the Florida market.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:30:00",
+      "client_context": "Jacksonville and Tallahassee Florida clients \u2014 existing customers potentially usable as references",
+      "confidence": "implied",
+      "related_categories": [
+        "coordination_process"
+      ]
+    }
+  ]
+}

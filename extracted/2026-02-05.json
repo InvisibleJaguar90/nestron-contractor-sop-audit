@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-02-05",
+  "transcript_date": "2026-02-05",
+  "transcript_filename": "Daily Client Discussion - 2026_02_05 09_57 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260205-F01",
+      "category": "pain_point",
+      "subcategory": "sales process inefficiency",
+      "description": "The current sales cycle requires too many sequential steps before work can begin — six emails from signed quote to start of work — causing delays and client frustration.",
+      "verbatim_quote": "currently, the process involves too many steps, such as six emails just to get from a signed quote to the start of work",
+      "speaker": "Robert France",
+      "timestamp": "00:05:31",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260205-F02",
+      "category": "proposed_fix",
+      "subcategory": "combined quotation and service agreement template",
+      "description": "The team agreed to combine the quote and service agreement into a single document to streamline the sales cycle, with work on a new template to begin the following week.",
+      "verbatim_quote": "they discussed streamlining the process with the team yesterday, and they agreed to combine the quote and agreement into a single document, which the team will work on starting next week to create a new template for future clients",
+      "speaker": "Choco Toh",
+      "timestamp": "00:08:16",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260205-F03",
+      "category": "pain_point",
+      "subcategory": "Chinese New Year production impact not communicated",
+      "description": "The two-week Chinese New Year holiday will cause production delays, but this had not been proactively communicated to US clients who are unaccustomed to such extended breaks and will be surprised by the timeline impact.",
+      "verbatim_quote": "if the Chinese New Year would cause delays, this should be proactively communicated to customers, potentially adjusting timelines to six to eight months instead of seven to account for the two-week holiday period",
+      "speaker": "Robert France",
+      "timestamp": "00:04:18",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260205-F04",
+      "category": "pricing_issue",
+      "subcategory": "site preparation cost estimates — incomplete",
+      "description": "For Augustine's site prep, cost estimates were available for electric ($6,500) and concrete piers ($3,000–$4,000) but quotes for water and sewage were still missing, leaving the total site prep cost unknown.",
+      "verbatim_quote": "$6,500 for electric and $3,000 to $4,000 for concrete piers from a specialized company. They noted that the only missing quotes are for water and sewage",
+      "speaker": "Choco Toh",
+      "timestamp": "00:33:46",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260205-F05",
+      "category": "proposed_fix",
+      "subcategory": "GC-first contractor outreach strategy",
+      "description": "Choco Toh proposed a revised contractor outreach strategy: start with General Contractors and concrete builders simultaneously, because concrete builders often have existing networks for electric and water, rather than approaching individual trade contractors first.",
+      "verbatim_quote": "starting with General Contractors (GCs) and concrete builders simultaneously for new projects like Dennis's. They explained that concrete builders often have existing networks for electric and water services, which is more comprehensive than approaching an electrician first, as some GCs might view the projects as too small",
+      "speaker": "Choco Toh",
+      "timestamp": "00:35:27",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260205-F06",
+      "category": "pain_point",
+      "subcategory": "internal communication failures with China team",
+      "description": "Miscommunication with the China team due to dialect differences was identified as an ongoing challenge affecting internal coordination.",
+      "verbatim_quote": "a challenge with internal communication, including potential miscommunication with the China team due to dialect differences, comparing it to UK and US English",
+      "speaker": "Choco Toh",
+      "timestamp": "00:03:07",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260205-F07",
+      "category": "engineering_dependency",
+      "subcategory": "contractor coordination for Dennis site prep",
+      "description": "Work on Dennis's site preparation — reaching out to GCs and lenders — was planned to begin immediately once deposit was confirmed, but no contractors had yet been engaged at time of this call.",
+      "verbatim_quote": "urged the team to start working on Dennis's project immediately, including reaching out to GCs and lenders",
+      "speaker": "Robert France",
+      "timestamp": "00:10:15",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

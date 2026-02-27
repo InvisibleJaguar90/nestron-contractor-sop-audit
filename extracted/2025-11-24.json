@@ -1,0 +1,164 @@
+{
+  "transcript_id": "2025-11-24",
+  "transcript_date": "2025-11-24",
+  "transcript_filename": "Daily Client Discussion - 2025_11_24 08_53 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251124-F01",
+      "category": "permitting_uncertainty",
+      "subcategory": "county minimum habitable space \u2014 220 sq ft restriction confirmed",
+      "description": "Choco confirms that Himani's specific county does not permit habitable homes under 220 sq ft. This is a harder constraint than the general US floor (120 sq ft) discussed previously and means Himani's 144 sq ft request is definitively blocked for habitable use in that county.",
+      "verbatim_quote": "that county actually doesn't allow so-cal habitable homes under 220 ft",
+      "speaker": "Choco Toh",
+      "timestamp": "00:20:52",
+      "client_context": "Himani \u2014 prospect requesting 144 sq ft habitable unit with bath and kitchen in a county with a 220 sq ft minimum",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "engineering_dependency"
+      ]
+    },
+    {
+      "id": "T20251124-F02",
+      "category": "permitting_uncertainty",
+      "subcategory": "commercial vs residential zoning affects permitting pathway",
+      "description": "Choco raises the possibility that a client's land title may have been converted from residential to commercial zoning, which would change the applicable permitting pathway. This is identified as a variable that must be confirmed before any permitting process begins.",
+      "verbatim_quote": "there's a chance that they actually converted the zoning title into a commercial title",
+      "speaker": "Choco Toh",
+      "timestamp": "00:21:30",
+      "client_context": "Himani \u2014 discussion of land zoning status as a precondition for permitting approach",
+      "confidence": "implied",
+      "related_categories": [
+        "coordination_process",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251124-F03",
+      "category": "pricing_issue",
+      "subcategory": "base price vs all-in price \u2014 client shock at gap",
+      "description": "Robert describes Augustine's reaction to the all-in pricing after seeing the base price email. The gap between the $50,000 base price and the $85,000 all-in total produced significant client shock. Augustine's framing \u2014 that half the cost does not go to Nestron \u2014 reflects confusion about what the base price actually covers.",
+      "verbatim_quote": "people, you know, when we send that email that says base price of 50,000 and then they call me and we're talking 85,000, they're just, you know, he Augustine was just surprised.",
+      "speaker": "Robert France",
+      "timestamp": "00:41:18",
+      "client_context": "Augustine \u2014 prospect who received a base price email and reacted negatively to the all-in total during a follow-up call",
+      "confidence": "confirmed",
+      "related_categories": [
+        "client_readiness",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251124-F04",
+      "category": "pain_point",
+      "subcategory": "Augustine considering stick-built alternative due to all-in price",
+      "description": "After learning the all-in price exceeds $100,000 for his configuration, Augustine is now considering building a conventional stick-built home instead. Robert notes that at $120,000 all-in, Augustine feels he could simply pay for a traditional build. This is a direct lost-deal risk caused by pricing communication failure.",
+      "verbatim_quote": "Unfortunately over 100,000 he's also now thinking about building something because he would just like 120, you know, he would just pay",
+      "speaker": "Robert France",
+      "timestamp": "00:39:29",
+      "client_context": "Augustine \u2014 prospect at risk of disqualifying himself due to all-in price exceeding expectations",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251124-F05",
+      "category": "knowledge_gap",
+      "subcategory": "power and water hookup cost estimate \u2014 contractor-dependent",
+      "description": "Choco provides a rough estimate of $2,000 to $3,000 for power and water hookup but explicitly states this cannot be confirmed until a contractor physically checks the property. The estimate is not reliable without a site visit.",
+      "verbatim_quote": "this one we wouldn't know until the contractor check the property.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:34:57",
+      "client_context": "General \u2014 site prep utility hookup cost discussion applicable to all prospects",
+      "confidence": "confirmed",
+      "related_categories": [
+        "coordination_process",
+        "pricing_issue"
+      ]
+    },
+    {
+      "id": "T20251124-F06",
+      "category": "pricing_issue",
+      "subcategory": "power and water hookup \u2014 rough estimate range",
+      "description": "Choco states a rough estimate of $2,000 to $3,000 for power and water hookup. This figure is used in internal planning but is not included in formal quotes.",
+      "verbatim_quote": "I would say like 2,000 2 3,000.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:33:56",
+      "client_context": "General \u2014 internal estimate for utility hookup costs used when building all-in estimates for prospects",
+      "confidence": "implied",
+      "related_categories": [
+        "knowledge_gap",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251124-F07",
+      "category": "pricing_issue",
+      "subcategory": "foundation cost estimate \u2014 pier foundation range",
+      "description": "Robert cites an online research figure of $3,000 to $5,000 for foundation (pier type) in New York. Choco offers a lower estimate of $2,000 to $3,000. Both are rough figures sourced from informal research, not contractor quotes.",
+      "verbatim_quote": "It was like three to five.",
+      "speaker": "Robert France",
+      "timestamp": "00:35:46",
+      "client_context": "General \u2014 foundation cost discussed in context of building all-in estimates; New York cited as the reference location",
+      "confidence": "implied",
+      "related_categories": [
+        "knowledge_gap",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251124-F08",
+      "category": "pricing_issue",
+      "subcategory": "crane cost estimate \u2014 including installation",
+      "description": "Robert states that crane cost including installation is approximately $1,500 to $2,000. This is an informal estimate used in internal all-in price calculations, not a formal contractor quote.",
+      "verbatim_quote": "the crane is about 1,500 to 2,000 with the inst with with the with the installation, right?",
+      "speaker": "Robert France",
+      "timestamp": "00:35:46",
+      "client_context": "General \u2014 crane cost estimate used in all-in price walkthrough for Augustine's configuration",
+      "confidence": "implied",
+      "related_categories": [
+        "coordination_process",
+        "knowledge_gap"
+      ]
+    },
+    {
+      "id": "T20251124-F09",
+      "category": "proposed_fix",
+      "subcategory": "educational material to pre-empt pricing shock",
+      "description": "Andrew proposes creating a professionally designed educational document to help clients understand all-in costs before they call. This is positioned as a solution to the repeated pricing shock pattern seen with Augustine and others.",
+      "verbatim_quote": "I wonder if like going forward um yeah, I think it might be a good idea for me or somebody to work on um some sort of like kind of highly professional like educational",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:44:51",
+      "client_context": "General \u2014 proposed as a response to Augustine's pricing shock and similar reactions from other prospects",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "coordination_process",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251124-F10",
+      "category": "engineering_dependency",
+      "subcategory": "patio attachment \u2014 pier foundation extended to platform perimeter",
+      "description": "Choco explains that when a patio or platform is built alongside the unit, the pier foundation is extended to the perimeter of the platform rather than just the house footprint. This affects how foundation costs are scoped when a client wants an attached outdoor structure.",
+      "verbatim_quote": "we will let's say if we are building the the platform or the patio together with the house the peer foundation would just be the distance of that platform instead of the house.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:50:34",
+      "client_context": "General \u2014 raised in context of explaining how patio attachments affect foundation scope and cost",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "coordination_process"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "transcript_id": "2026-01-29",
+  "transcript_date": "2026-01-29",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_01_29 09_41 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260129-F01",
+      "category": "pain_point",
+      "subcategory": "GC outreach initiated but no responses yet",
+      "description": "Andrew Bushnell shared a spreadsheet of General Contractors reached out to that day, but no one had responded yet to the initial emails. He planned follow-up calls that night. The team stressed this task could not delay any further.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "01:00:14",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260129-F02",
+      "category": "proposed_fix",
+      "subcategory": "aggressive follow-up on all utilities with Amal",
+      "description": "Robert France and Choco Toh directed Andrew Bushnell to aggressively pursue quotes for non-electrical utilities by sending a pre-drafted email to contractor Amal and calling them that day, characterizing the delay as no longer acceptable.",
+      "verbatim_quote": "",
+      "speaker": "Multiple",
+      "timestamp": "01:01:03",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260129-F03",
+      "category": "pain_point",
+      "subcategory": "Augustine demanding plan approval before production start",
+      "description": "Augustine's latest message stated that production should not start until site prep plans are approved. This escalation beyond the original agreed process — quotes then payment — created a new blocking condition for moving the project forward.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:41:23",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection"]
+    },
+    {
+      "id": "T20260129-F04",
+      "category": "pain_point",
+      "subcategory": "Augustine requesting patio foundation not in original scope",
+      "description": "Augustine had added a request to include a patio foundation cost in the $13,000 site prep estimate. Robert France confirmed this was not previously promised and pushed back, but it represented ongoing scope creep from the client.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:53:15",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260129-F05",
+      "category": "proposed_fix",
+      "subcategory": "two-option offer to unstick Augustine",
+      "description": "Robert France proposed presenting Augustine with two options: pay 30% now to secure plans and designs (slightly slower path), or receive additional utility estimates in one to two weeks and then proceed with the original 70% payment as planned.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:54:55",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260129-F06",
+      "category": "knowledge_gap",
+      "subcategory": "sales team unclear on exact deposit-to-production trigger sequence",
+      "description": "Robert France sought clarification on the actual sales process sequence — specifically whether the standard process was: deposit, site prep quotes, financing quotes, client decision to proceed, non-refundable deposit, first payment — to ensure he had been communicating it correctly to clients.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:43:47",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260129-F07",
+      "category": "pain_point",
+      "subcategory": "financing delay threatens production timeline",
+      "description": "Choco Toh raised that financing can take 30-50 days, and because production cannot start until funds are received, the financing timeline significantly impacts when delivery can occur. A six-to-eight month estimate was now recommended for clients using financing. The minimum required down payment to start production is 30%.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:33:58",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260129-F08",
+      "category": "pain_point",
+      "subcategory": "prospect concerned about Nestron's lack of US online presence",
+      "description": "New B2B prospect Terrence Cross raised concerns about Nestron's lack of online presence and marketing content as an Asian company, spending the first five minutes of his call on legitimacy concerns. This directly delayed the substantive sales conversation.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:09:12",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260129-F09",
+      "category": "knowledge_gap",
+      "subcategory": "bulk order production pipeline timing not understood by sales",
+      "description": "Robert France learned for the first time that the first batch of 50-60 units takes six to eight months due to initial paperwork, engineering, pipeline redesign, and material procurement — but subsequent batches of 60 units take only three months. This information was previously unknown to him.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:19:02",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260129-F10",
+      "category": "proposed_fix",
+      "subcategory": "lower initial custom design fee for common pattern designs",
+      "description": "Choco Toh introduced a revised custom design pricing policy: a lower entry fee of $5,800 for designs that fall under a common pattern with estimated build cost under $25,000, to make custom design less intimidating for clients deterred by the full $30,000 fee.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:02:15",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    }
+  ]
+}

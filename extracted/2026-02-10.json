@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-02-10",
+  "transcript_date": "2026-02-10",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_02_10 09_34 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260210-F01",
+      "category": "pain_point",
+      "subcategory": "contractor outreach difficulty — multiple turndowns",
+      "description": "Robert France called four or five contractors for Dennis's site prep. Two turned down the work outright, and the trenching/utility extension work was proving harder to source than anticipated.",
+      "verbatim_quote": "two two two turned it down actually to turn down the work. Um, uh, one is going out there to do concrete. Looks like concrete or any kind of foundation.",
+      "speaker": "Robert France",
+      "timestamp": "00:05:54",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260210-F02",
+      "category": "pain_point",
+      "subcategory": "utility trenching — hard to source",
+      "description": "Trenching and utility extension contractors were significantly harder to find than concrete contractors, with multiple companies turning the work down for Dennis's site.",
+      "verbatim_quote": "trenching and utility extension is going to be a little tricky tricky to find. Um, so I don't know if you want to add a few more people to that list",
+      "speaker": "Robert France",
+      "timestamp": "00:06:52",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260210-F03",
+      "category": "pain_point",
+      "subcategory": "time zone coordination — Nestron team calling contractors at wrong hours",
+      "description": "Choco Toh was reaching out to US contractors late at night (10:30 PM Malaysia time), resulting in calls hitting contractors at 5 AM their time, which is operationally disruptive and reflects an unresolved process gap.",
+      "verbatim_quote": "I started reaching out from like 10:30 p.m. my time. So like I was like I I totally forgot that it was like west coast time zone like Oregon and all that. So when when one of them pick up which is the Kalis concrete he told me like lady it's 5 a.m. here",
+      "speaker": "Choco Toh",
+      "timestamp": "00:08:40",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260210-F04",
+      "category": "proposed_fix",
+      "subcategory": "division of contractor outreach by time zone",
+      "description": "The team agreed to a division of labor: Choco Toh does background research (finding names, emails, numbers), and Robert France handles the actual calls given his US time zone advantage.",
+      "verbatim_quote": "most probably the contractor will need your help reaching out. But I will do like all the homework on who are they, where's the emails and all that.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:10:23",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260210-F05",
+      "category": "pain_point",
+      "subcategory": "Augustine site prep — multiple contractors still needed",
+      "description": "For Augustine's site, Steve (general contractor) was scheduled to visit on Wednesday but a plumber was still needed. The team recognized the process was becoming late and risking delivery quality for Augustine.",
+      "verbatim_quote": "we we'll just fine for another plumber to go in as soon as possible so that it doesn't affect the whole process moving forward because right now like it's quite late already",
+      "speaker": "Choco Toh",
+      "timestamp": "00:11:02",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260210-F06",
+      "category": "knowledge_gap",
+      "subcategory": "wholesale pricing — no established framework",
+      "description": "Potential wholesale client Terrence asked for a ballpark price for 50 C2X units. Nestron had no established wholesale pricing policy, requiring real-time calculation and internal discussion before any number could be shared.",
+      "verbatim_quote": "it sucks that we don't really want or have a great plan for wholesalers",
+      "speaker": "Robert France",
+      "timestamp": "00:14:41",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260210-F07",
+      "category": "engineering_dependency",
+      "subcategory": "pier foundation confirmed as preferred over slab",
+      "description": "Steve Sears confirmed during his call with Andrew that he could do either slab or pier foundation. The team confirmed pier as the preferred approach, with Andrew communicating to Steve they wanted the simplest and least expensive foundation solution.",
+      "verbatim_quote": "I told him we wanted the simplest and least expensive solution for the foundation.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:17:29",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

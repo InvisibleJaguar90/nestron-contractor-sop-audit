@@ -1,0 +1,81 @@
+{
+  "transcript_id": "2026-02-06",
+  "transcript_date": "2026-02-06",
+  "transcript_filename": "Daily Client Discussion- Rob - 2026_02_06 08_52 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260206-F01",
+      "category": "pain_point",
+      "subcategory": "contractor site visit access — client not on property",
+      "description": "Augustine's property is a vacation home and he is not typically present. The team needed to coordinate contractor site visits without the client being on-site, adding friction to scheduling.",
+      "verbatim_quote": "it's not like Augustine it's not like a log Augustine situation",
+      "speaker": "Robert France",
+      "timestamp": "00:08:09",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260206-F02",
+      "category": "pain_point",
+      "subcategory": "contractor outreach difficulty — missing quote for site prep",
+      "description": "Robert France left a voicemail for Augustine's contractor Zach but received no answer. Only one part of the site prep quote puzzle remained missing, delaying the full estimate for the client.",
+      "verbatim_quote": "I left Zach a voicemail, so that's all I could do. And he has one of those where you like record your name and purpose and that like lets him know who that is. And he doesn't know who I am.",
+      "speaker": "Robert France",
+      "timestamp": "00:15:53",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260206-F03",
+      "category": "engineering_dependency",
+      "subcategory": "pier foundation specs — contractor discussion",
+      "description": "Andrew Bushnell spoke with contractor Steve Sears who confirmed he could build concrete piers and asked whether the client wanted slab or pier foundation. Andrew specified pier as the simpler and less expensive solution.",
+      "verbatim_quote": "He asked if we wanted to do slab or pierce. I told him I told him Pierce.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:18:12",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260206-F04",
+      "category": "pain_point",
+      "subcategory": "delivery timeline expectations — client pushing back",
+      "description": "Dennis pushed back multiple times on the delivery date, wanting a June delivery. Robert France negotiated a mid-August delivery window, with compensation (5% per month delayed) if not delivered by early-to-mid August.",
+      "verbatim_quote": "six months from there is early August, right? August 6th and that's what we kind of talked about. So our window right now is late July you know first first two weeks of August",
+      "speaker": "Robert France",
+      "timestamp": "00:04:04",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260206-F05",
+      "category": "pricing_issue",
+      "subcategory": "compensation clause — delivery delay penalty",
+      "description": "Dennis requested a 5% discount per month of delay if delivery goes past mid-August. Robert France and Choco Toh agreed this was reasonable given the timeline and that a two-month delay was unlikely.",
+      "verbatim_quote": "5% for each month delayed",
+      "speaker": "Robert France",
+      "timestamp": "00:06:05",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260206-F06",
+      "category": "proposed_fix",
+      "subcategory": "proactive holiday impact communication",
+      "description": "Chinese New Year was discussed as a reason to proactively communicate production timelines. Choco Toh proposed a daily summary email format for reporting activity during the holiday period when calls are not possible.",
+      "verbatim_quote": "if we can't have a meeting we I I will work on a like very easy summary format on email so that like all the saleserson can summarize what what activity happened that day and like send it in so that I can forward it over to management",
+      "speaker": "Choco Toh",
+      "timestamp": "00:19:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

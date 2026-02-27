@@ -1,0 +1,105 @@
+{
+  "transcript_id": "2026-01-07",
+  "transcript_date": "2026-01-07",
+  "transcript_filename": "Daily Client Discussion - 2026_01_07 08_49 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260107-F01",
+      "category": "pain_point",
+      "subcategory": "contractor estimate still pending — only one contact made",
+      "description": "Andrew Bushnell had spoken with Nicholls Electric and left messages with others, but had not yet received any estimate. Nicholls Electric said they would review drawings and try to provide an estimate the following day. Choco Toh stressed that getting at least one estimate was critical to share with Augustine.",
+      "verbatim_quote": "Nicholls Electric said they would review the drawings and aim to provide an estimate by the following day. Choco Toh emphasized that receiving at least one estimate is crucial to share with Augustine.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "Contractor Outreach for Estimates",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pain_point"]
+    },
+    {
+      "id": "T20260107-F02",
+      "category": "engineering_dependency",
+      "subcategory": "contractor requires drawings to estimate",
+      "description": "Nicholls Electric's response was to review 'the drawings' before providing an estimate, implying that site drawings or plans must be available before a contractor can quote electrical trenching work. This confirms a dependency on engineering documentation as a prerequisite for contractor engagement.",
+      "verbatim_quote": "Nicholls Electric said they would review the drawings and aim to provide an estimate by the following day.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "Contractor Outreach for Estimates",
+      "client_context": "Augustine",
+      "confidence": "implied",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260107-F03",
+      "category": "proposed_fix",
+      "subcategory": "video content covering permitting, zoning, foundation, and utility hookup",
+      "description": "The team agreed that a second video for the Morongo shoot should cover the service-side topics that clients most frequently ask about: permitting, zoning, foundation, shipping, and utility hookup. This was framed as educational content addressing what clients need to understand beyond the unit price.",
+      "verbatim_quote": "Robert France agreed that this structure is better, keeping video one focused on the unit itself and video two covering services like permitting, zoning, foundation, and shipping.",
+      "speaker": "Robert France",
+      "timestamp": "Morongo Video 2 Strategy Revision",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260107-F04",
+      "category": "knowledge_gap",
+      "subcategory": "dealer program requires expertise in craning, permitting, and zoning",
+      "description": "Robert France outlined that any dealer or partnership program requires the partner to demonstrate expertise in craning, construction, permitting, and zoning. This was identified as a restriction learned from past experience — prior partners lacked these capabilities and the program failed as a result.",
+      "verbatim_quote": "the need to address the level of support required for the long sales cycle (up to 10 months) and expertise in craning, construction, permitting, and zoning.",
+      "speaker": "Robert France",
+      "timestamp": "Meeting with Steve: Discussion Points and Program Justification",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "contractor_objection"]
+    },
+    {
+      "id": "T20260107-F05",
+      "category": "root_cause",
+      "subcategory": "past dealer program failed due to lack of site prep capability",
+      "description": "Robert France explained the rationale for restricting future dealer programs: past experience showed that partners without show units and site prep capability lacked commitment and ultimately failed. This is the underlying cause of the current restrictive dealer requirements.",
+      "verbatim_quote": "Robert France plans to address Steve's surprise about the lack of a program by explaining that they have tried without these rules in the past and found it led to a lack of commitment and success.",
+      "speaker": "Robert France",
+      "timestamp": "Meeting with Steve: Discussion Points and Program Justification",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260107-F06",
+      "category": "proposed_fix",
+      "subcategory": "engaging potential contractor for site prep and craning in California",
+      "description": "Robert France proposed asking Steve whether his company could assist with site prep, permitting, and craning for future California or Southwest customers — regardless of whether a formal dealership partnership was agreed. This is a direct attempt to address the site prep coordination gap for California.",
+      "verbatim_quote": "Robert France intends to ask about future collaboration, regardless of the outcome of the partnership discussion, by proposing that Steve's company could assist with site prep, permitting, and craning for future California or Southwest customers.",
+      "speaker": "Robert France",
+      "timestamp": "Steve Meeting: Asking Questions and Future Collaboration",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "contractor_objection"]
+    },
+    {
+      "id": "T20260107-F07",
+      "category": "engineering_dependency",
+      "subcategory": "California engineering compliance for units already at Morongo",
+      "description": "Choco Toh confirmed that the units already at Morongo are engineered for California requirements, though with a caveat that there is a distinction 'on paper.' This distinction was not fully explained but signals potential ambiguity about whether California compliance is fully certified versus claimed.",
+      "verbatim_quote": "Choco Toh confirmed that the units, even those at Morongo, are already engineered for California, though they noted a distinction regarding California requirements 'on paper'.",
+      "speaker": "Choco Toh",
+      "timestamp": "Strategic Unit Sales and Product Readiness",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260107-F08",
+      "category": "pricing_issue",
+      "subcategory": "delivery timeline expectation risk",
+      "description": "Choco Toh shared that the Morongo order was placed in April and shipped by September of the same year, but explicitly advised caution about setting a five-month delivery expectation for clients. Overpromising on timeline was identified as a risk.",
+      "verbatim_quote": "Choco Toh also shared that the Morongo order was placed in April and shipped by September of the same year, but advised caution about setting five-month delivery expectations.",
+      "speaker": "Choco Toh",
+      "timestamp": "Addressing Climate and Construction Concerns for Mike Jones",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "knowledge_gap"]
+    }
+  ]
+}

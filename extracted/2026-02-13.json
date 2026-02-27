@@ -1,0 +1,153 @@
+{
+  "transcript_id": "2026-02-13",
+  "transcript_date": "2026-02-13",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_02_13 09_24 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260213-F01",
+      "category": "pain_point",
+      "subcategory": "contractor coordination chaos — acknowledged as systemic",
+      "description": "Robert France explicitly flagged that the contractor coordination process had become a 'shit show,' with the time spent chasing contractors for two clients rivaling all other client-related work combined. He called for an SOP to govern the transition from sales to contractor engagement.",
+      "verbatim_quote": "I spent almost as much as time hunting contractors down for two clients than I did with all my rest of my clients yesterday or last week and just because it's back and contractors anyway. Sorry. Um so for Dennis contractor so bravo out there is out there and I mean again yeah this is just things like we need to control better",
+      "speaker": "Robert France",
+      "timestamp": "00:06:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "proposed_fix"]
+    },
+    {
+      "id": "T20260213-F02",
+      "category": "pain_point",
+      "subcategory": "pricing estimate gap — site prep costs higher than client was told",
+      "description": "Robert France acknowledged that he had been telling clients site prep (craning, utility extension, permitting, zoning) would cost $5,000–$10,000, but incoming contractor quotes were coming back higher. He flagged this as a credibility risk with clients.",
+      "verbatim_quote": "I tell clients it's going to be somewhere like craning utility extension permitting zoning is going to be somewhere between like 5 and 10,000 and I think I'm lying to them because you know the quotes we're getting back it's it's it's it's more expensive than I've kind of been talking to clients",
+      "speaker": "Robert France",
+      "timestamp": "00:07:26",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pricing_issue"]
+    },
+    {
+      "id": "T20260213-F03",
+      "category": "proposed_fix",
+      "subcategory": "Bravo Group — all-in-one contractor including plans and permitting",
+      "description": "Bravo Group was identified as a potential single-vendor solution for Dennis's site prep, able to handle utility extension, trenching, craning, concrete, plans, and permitting under one contract. A quote was expected within days.",
+      "verbatim_quote": "for Dennis, we should have a quote from Bravo and they can handle everything per including plans, permitting, everything. Uh, utility, extension, trench, craning, uh, concrete, everything.",
+      "speaker": "Robert France",
+      "timestamp": "00:07:26",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260213-F04",
+      "category": "permitting_uncertainty",
+      "subcategory": "county approval required before sewer work — Augustine",
+      "description": "A contractor visiting Augustine's property flagged that the county must first confirm whether connecting the ADU sewer to the main house line is even permitted at the distance involved, and indicated reaching out to the county before quoting.",
+      "verbatim_quote": "he's also going to be reaching out to the county to make sure it's even legal, which could which could delay it a little bit.",
+      "speaker": "Robert France",
+      "timestamp": "00:09:21",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "engineering_dependency"]
+    },
+    {
+      "id": "T20260213-F05",
+      "category": "contractor_objection",
+      "subcategory": "contractors saying 'you guys are not ready'",
+      "description": "Multiple contractors directly told Robert France that Nestron was not ready to engage them — lacking plans, permitting status, and basic property information. This is a direct contractor objection to engagement and a signal of how unprepared the site prep process is.",
+      "verbatim_quote": "a couple of them are like, man, like you guys are not ready. Like you guys have no like you guys need everything. And that's a way different process and a way different job than like we're calling just to get an estimate like extend this sewer line.",
+      "speaker": "Robert France",
+      "timestamp": "00:10:06",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "knowledge_gap"]
+    },
+    {
+      "id": "T20260213-F06",
+      "category": "proposed_fix",
+      "subcategory": "contractor pitch — future work scheduling as a selling point",
+      "description": "Robert France proposed reframing how Nestron pitches contractors: emphasizing that while an estimate is needed now, the actual work does not need to happen for 3–4 months. This is a meaningful advantage to contractors who are typically booked short-term and can plan ahead for guaranteed future work.",
+      "verbatim_quote": "hey I need an estimate tomorrow or the next day, but you don't have to do the work for three or four months. So, you can schedule it out. You can schedule it out. And no one's booked three or four months.",
+      "speaker": "Robert France",
+      "timestamp": "00:11:38",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260213-F07",
+      "category": "pain_point",
+      "subcategory": "Augustine property plans forgotten — existed but not used",
+      "description": "Augustine had already sent property survey plans to the team. Both Robert France and the team had forgotten this. The plans that contractors needed had been available all along but were not proactively shared during contractor outreach.",
+      "verbatim_quote": "he reminded me that he's already sent us plans. We have his product. We had this property survey and both all both of us forgot that.",
+      "speaker": "Robert France",
+      "timestamp": "00:14:35",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260213-F08",
+      "category": "pain_point",
+      "subcategory": "contractor emails not read — cold outreach not effective",
+      "description": "None of the contractors Choco Toh had emailed in advance read or recalled the emails. Every phone call Robert France made to those contractors was treated as a first contact, meaning email outreach was not creating a warm lead for follow-up calls.",
+      "verbatim_quote": "not one person that I called because I've been calling most of contractors that you put there and most and half of them you reached out to with emails, right? Other than Logan, because you called them at 5:00 a.m., which I think was actually good. No, because it's memorable. Every other contractor, this is a new call for for no one, not one person.",
+      "speaker": "Robert France",
+      "timestamp": "00:15:34",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260213-F09",
+      "category": "pain_point",
+      "subcategory": "Chinese New Year impact not communicated to client before window discussion",
+      "description": "Robert France had told Joe a shipping timeline for his replacement window that he was unable to honor because Chinese New Year had not been factored in. The conversation with Joe had proceeded on incorrect timing assumptions.",
+      "verbatim_quote": "So when I talked to Joe last week, that would have really been good to know Choco, right? So like if he doesn't order right away, he won't get it for six more weeks.",
+      "speaker": "Robert France",
+      "timestamp": "00:25:41",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260213-F10",
+      "category": "proposed_fix",
+      "subcategory": "Chinese New Year advance planning — use as sales urgency",
+      "description": "Robert France proposed that Chinese New Year should be proactively planned for starting in December/January, and can also be used as a legitimate urgency trigger with US clients — prompting them to act before the holiday locks up production and supply chain.",
+      "verbatim_quote": "next year, can you let me know if Chinese like if the you know when I guess when we get close to Chinese New Year like we just have to Yeah. Just I don't want to lie.",
+      "speaker": "Robert France",
+      "timestamp": "00:26:39",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260213-F11",
+      "category": "root_cause",
+      "subcategory": "small contractor reliability — business owners not businesspeople",
+      "description": "Robert France attributed the poor contractor responsiveness (contractors not showing up, not calling back, disappearing) to the nature of small construction businesses whose owners lack business management skills, making them unreliable partners.",
+      "verbatim_quote": "most business owners shouldn't be business owners ers. They're They're really good employees, not good business owners.",
+      "speaker": "Robert France",
+      "timestamp": "00:19:02",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260213-F12",
+      "category": "pricing_issue",
+      "subcategory": "pier foundation — contractor quoted $6,000–$8,000 due to site access issues",
+      "description": "Logan quoted a pier foundation for Dennis's property at approximately $6,000–$8,000, elevated due to a fence limiting access that would require hand-mixing cement rather than using machinery. This was flagged as potentially overpriced but not yet confirmed.",
+      "verbatim_quote": "he says it's it's hard to access. Uh there's a fence so you have to like and you can't remove that fence, which I remember Dennis says. and and so he's going to like h hand mix the cement and so like he was like yeah it's going to be less but like it's still a two-day project",
+      "speaker": "Robert France",
+      "timestamp": "00:08:07",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    }
+  ]
+}

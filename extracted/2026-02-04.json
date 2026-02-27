@@ -1,0 +1,81 @@
+{
+  "transcript_id": "2026-02-04",
+  "transcript_date": "2026-02-04",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_02_04 08_37 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260204-F01",
+      "category": "pain_point",
+      "subcategory": "sales process inefficiency",
+      "description": "The current sales documentation process involves too many sequential steps — quote signing, invoicing, deposit receipts, and service agreements sent separately — creating excessive back-and-forth communications before work begins.",
+      "verbatim_quote": "there are too many back-and-forth communications with the current multi-step process involving quote signing, invoicing, deposit receipts, and service agreements",
+      "speaker": "Robert France",
+      "timestamp": "00:04:14",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260204-F02",
+      "category": "knowledge_gap",
+      "subcategory": "US client payment expectations",
+      "description": "Nestron's team lacked understanding that US clients typically want to see full legal documentation before sending money, even for refundable deposits, rather than paying on verbal or email promises.",
+      "verbatim_quote": "in the United States, clients often want to see legal documentation before sending money, even if the deposit is refundable, as they may not trust verbal or email promises",
+      "speaker": "Robert France",
+      "timestamp": "00:06:06",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260204-F03",
+      "category": "proposed_fix",
+      "subcategory": "combined quote and agreement document",
+      "description": "Robert France proposed sending the invoice and Sales & Purchase agreement simultaneously rather than sequentially, so clients can get all questions answered upfront and the sales cycle is shortened.",
+      "verbatim_quote": "the ideal process would involve a quote, deposit, and agreement signed in an hour, and that sending all documentation together would allow customers to get all their questions answered upfront",
+      "speaker": "Robert France",
+      "timestamp": "00:13:09",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260204-F04",
+      "category": "knowledge_gap",
+      "subcategory": "US compensation clause standards",
+      "description": "The legal team's existing penalty clause for delayed payment was identified as not suitable for the US market, and Nestron lacked clarity on the standard form of compensation in the US for delivery delays.",
+      "verbatim_quote": "the legal team mentioned their current penalty clause for delayed payment is not suitable for the US and that any compensation clause for Dennis would need a fair percentage if the delay was caused by the client",
+      "speaker": "Choco Toh",
+      "timestamp": "00:30:50",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260204-F05",
+      "category": "pain_point",
+      "subcategory": "contractor licensing misunderstanding",
+      "description": "Client Hermando misunderstood Nestron's role, believing Nestron was also licensed as a contractor handling land preparation in Atlanta, revealing a gap in how Nestron's scope of work is communicated to clients.",
+      "verbatim_quote": "client Hermando asked about Nestron being licensed, bonded, and insured as a contractor in Atlanta",
+      "speaker": "Choco Toh",
+      "timestamp": "00:41:27",
+      "client_context": "Hermando",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260204-F06",
+      "category": "root_cause",
+      "subcategory": "scope of work not clearly communicated",
+      "description": "Hermando's question arose from a misunderstanding that Nestron performs land preparation; the root cause is that Nestron's division between modular home production and on-site contractor work is not clearly communicated to clients.",
+      "verbatim_quote": "Robert France explained that this was likely a misunderstanding of the process, as Hermando seemed to think Nestron also handled land preparation",
+      "speaker": "Robert France",
+      "timestamp": "00:42:23",
+      "client_context": "Hermando",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

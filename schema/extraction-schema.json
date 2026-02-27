@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "nestron-transcript-extraction-schema",
+  "title": "Nestron Transcript Extraction Schema",
+  "description": "Schema for structured findings extracted from daily meeting transcripts. One file per transcript. Populated in Phase 3.",
+  "type": "object",
+  "required": ["transcript_id", "transcript_date", "transcript_filename", "format", "participants", "findings"],
+  "additionalProperties": false,
+  "properties": {
+    "transcript_id": {
+      "type": "string",
+      "description": "Unique identifier for the transcript. Format: YYYY-MM-DD. Append 'b', 'c' for same-date duplicates.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}[a-z]?$",
+      "examples": ["2026-02-24", "2025-12-09b"]
+    },
+    "transcript_date": {
+      "type": "string",
+      "description": "Date of the meeting in ISO 8601 format.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "examples": ["2026-02-24"]
+    },
+    "transcript_filename": {
+      "type": "string",
+      "description": "Original filename of the transcript source file.",
+      "examples": ["Daily Client Discussion-Rob - 2026_02_24 09_56 GMT+08_00 - Notes by Gemini.md"]
+    },
+    "format": {
+      "type": "string",
+      "description": "Structural format of the transcript. 'raw' = timestamped dialogue only. 'summarized' = Gemini bullet-point notes only. 'hybrid' = both sections present.",
+      "enum": ["raw", "summarized", "hybrid"]
+    },
+    "participants": {
+      "type": "array",
+      "description": "Canonical names of all speakers identified in the transcript.",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "examples": [["Andrew Bushnell", "Robert France", "Choco Toh"]]
+    },
+    "findings": {
+      "type": "array",
+      "description": "Structured operational findings extracted from this transcript. Empty array is valid if the transcript contains no relevant operational content.",
+      "items": {
+        "$ref": "#/definitions/Finding"
+      }
+    }
+  },
+  "definitions": {
+    "Finding": {
+      "type": "object",
+      "required": ["id", "category", "description", "verbatim_quote", "speaker", "timestamp", "client_context", "confidence", "related_categories"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique finding ID within this extraction run. Format: T[date]-F[sequence]. E.g. T20260224-F01.",
+          "pattern": "^T\\d{8}-F\\d{2,3}$",
+          "examples": ["T20260224-F01", "T20251117-F03"]
+        },
+        "category": {
+          "type": "string",
+          "description": "Primary operational category of the finding.",
+          "enum": [
+            "pain_point",
+            "root_cause",
+            "knowledge_gap",
+            "engineering_dependency",
+            "pricing_issue",
+            "permitting_uncertainty",
+            "contractor_objection",
+            "proposed_fix"
+          ]
+        },
+        "subcategory": {
+          "type": "string",
+          "description": "Optional emergent label for thematic clustering. Not pre-defined — use natural language derived from transcript content. Examples: 'sewer line extension', 'contractor responsiveness', 'pricing estimate gap', 'county permitting', 'site readiness'. Leave as empty string if no natural subcategory applies.",
+          "examples": ["sewer line extension", "contractor responsiveness", "pricing estimate gap", "county permitting unknown", "site readiness", "client payment delay", "engineering spec missing"]
+        },
+        "description": {
+          "type": "string",
+          "description": "Concise description of the finding. Must be grounded in the transcript — no invented detail. Avoid paraphrasing away nuance. Minimum 10 characters.",
+          "minLength": 10
+        },
+        "verbatim_quote": {
+          "type": "string",
+          "description": "Exact words from the transcript that support this finding. Leave as empty string if no clean quote is available (e.g. in summarized-format transcripts where dialogue is not preserved). Do not paraphrase or reconstruct — either exact or empty."
+        },
+        "speaker": {
+          "type": "string",
+          "description": "Canonical name of the person who said or originated this finding. Use 'Multiple' if attributable to group discussion. Use 'Unknown' only if genuinely unattributable.",
+          "examples": ["Robert France", "Andrew Bushnell", "Choco Toh", "Multiple", "Unknown"]
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "Location reference within transcript. For raw format: HH:MM:SS timestamp marker. For summarized format: use bullet label (e.g. 'Augustine Contractor Quotes bullet'). Leave empty string if not determinable.",
+          "examples": ["00:09:21", "00:10:06", "Augustine Contractor Quotes bullet", ""]
+        },
+        "client_context": {
+          "type": "string",
+          "description": "Client or project this finding relates to. Use the client's first name or project name if identifiable. Use 'general' for systemic issues not tied to a specific client.",
+          "examples": ["Dennis", "Augustine", "Anthony Rairo", "Steve", "general"]
+        },
+        "confidence": {
+          "type": "string",
+          "description": "Epistemic status of this finding. 'confirmed' = explicitly stated as fact in transcript. 'implied' = logically inferred from context but not stated directly. 'uncertain' = extractors best guess; transcript evidence is weak.",
+          "enum": ["confirmed", "implied", "uncertain"]
+        },
+        "related_categories": {
+          "type": "array",
+          "description": "Additional categories this finding also exhibits, beyond the primary category. A contractor saying 'you guys are not ready' is primarily a contractor_objection but also reveals a knowledge_gap. Leave as empty array if no secondary categories apply.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "pain_point",
+              "root_cause",
+              "knowledge_gap",
+              "engineering_dependency",
+              "pricing_issue",
+              "permitting_uncertainty",
+              "contractor_objection",
+              "proposed_fix"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

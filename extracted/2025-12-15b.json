@@ -1,0 +1,141 @@
+{
+  "transcript_id": "2025-12-15b",
+  "transcript_date": "2025-12-15",
+  "transcript_filename": "Daily Client Discussion - 2025_12_15 09_23 GMT+08_00 - Notes by Gemini (1).md",
+  "format": "raw",
+  "participants": ["Robert France", "Choco Toh", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20251215b-F01",
+      "category": "pain_point",
+      "subcategory": "wrong inventory communicated to client — Morongo L2 only, no L1",
+      "description": "Robert France had been discussing an L1 unit visit at Morongo with Dennis Adams. Choco confirmed all nine Morongo units are L2 models. Robert was unaware of this and reacted with surprise, needing to correct his communication with the client.",
+      "verbatim_quote": "The one in Morango is L2. Does he know about that?... All nine of them are L2s.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:23:47",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "root_cause"]
+    },
+    {
+      "id": "T20251215b-F02",
+      "category": "knowledge_gap",
+      "subcategory": "Morongo unit pricing premium — not communicated to client",
+      "description": "Morongo showroom units are priced higher than factory-direct units. Robert France had not told Dennis Adams this. The discovery came during the Dec 15 call and required immediate follow-up to correct client expectations.",
+      "verbatim_quote": "Did you tell him about the prices for the Morongo units because it's price higher up than our original one. Remember?... Oh, that's right. No, I didn't. s***. Shoot.",
+      "speaker": "Multiple",
+      "timestamp": "00:24:44",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251215b-F03",
+      "category": "pricing_issue",
+      "subcategory": "craning cost — tree obstruction causes 3x price increase",
+      "description": "Dennis Adams received a $9,000 crane quote because a tree blocks the crane path. Removing the tree would reduce the crane cost to $2,000–$3,000. This is a documented case of a single site obstruction tripling craning costs.",
+      "verbatim_quote": "if he doesn't get rid of that tree if he get rid of the tree it could be like two or three grand. But if not it's going to be 9,000 to to crane.",
+      "speaker": "Robert France",
+      "timestamp": "00:26:41",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20251215b-F04",
+      "category": "engineering_dependency",
+      "subcategory": "spray foam insulation — standard with county override possibility",
+      "description": "Spray foam insulation is confirmed as Nestron's standard for all homes. If a specific county requires a different insulation material, Nestron complies with that requirement instead.",
+      "verbatim_quote": "for all our homes we will use spray foam insulation unless that county requires us to use other type of like insulation material because it's um it's easier and and it works like magic.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:28:51",
+      "client_context": "Henry",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20251215b-F05",
+      "category": "permitting_uncertainty",
+      "subcategory": "California permitting — known barrier flagged by internal team",
+      "description": "When Robert France said a client's unit would be in Corvalis, Oregon, Choco Toh expressed relief that it was not California. This confirms California permitting is an active internal concern that affects site placement discussions.",
+      "verbatim_quote": "I was so worried that you will say California, you know.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:25:45",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251215b-F06",
+      "category": "proposed_fix",
+      "subcategory": "zoning and permitting assistance as competitive differentiator — content idea",
+      "description": "Robert France proposed creating content highlighting Nestron's service of helping clients with zoning and permitting, based on direct client feedback that this was a deciding factor. Dennis Adams specifically mentioned it as a reason for verbal deposit commitment after only a 20-minute conversation.",
+      "verbatim_quote": "I think one of the things eventually to put in our videos is our service... some of the clients have really responded really well to that because they're like worried about zoning and a lot of people are worried about zoning and permitting. And when I say like it's it's uh the one of I think Dennis it's like hey we'll probably find a local contractor and it's us the local contractor and you we'll figure it out together. And he's like oh my god that's good. That's why he was willing just like I've talked to this guy for 20 minutes, but I'm willing to put a deposit.",
+      "speaker": "Robert France",
+      "timestamp": "00:43:56",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20251215b-F07",
+      "category": "contractor_objection",
+      "subcategory": "competitor drop-off model — no site prep support",
+      "description": "Clients reported to Robert France that competitors only deliver and install the unit, leaving clients to handle site prep, permitting, and contractor coordination independently. This is a known friction point that Nestron's full-service model addresses.",
+      "verbatim_quote": "I've heard this twice that people like, 'Oh, I've talked to a competitor and they're like, Yeah, they basically drop it off and it's like, but you deal with that.'",
+      "speaker": "Robert France",
+      "timestamp": "00:44:51",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    },
+    {
+      "id": "T20251215b-F08",
+      "category": "pricing_issue",
+      "subcategory": "Studio Shed competitor — on-site assembly as hidden cost",
+      "description": "Competitor Studio Shed starts at $179,000 and requires on-site assembly, which adds unpredictable costs from worker availability and weather delays. Choco confirmed Nestron has no on-site assembly requirement.",
+      "verbatim_quote": "for studio shed it requires on-site assembly for us no on-site assembly needed and that is actually hidden cost because it will be affected by like the worker availability, the weather",
+      "speaker": "Choco Toh",
+      "timestamp": "00:30:53",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251215b-F09",
+      "category": "pain_point",
+      "subcategory": "C2X walkthrough video missing — could not locate for client",
+      "description": "Robert France needed a C2X video for client Arun. Choco had previously mentioned having a walkthrough video but could not find it. Only a YouTube unpublished version and a factory tour were potentially available.",
+      "verbatim_quote": "like a walk through video, something like that. But I couldn't find it anymore.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:32:01",
+      "client_context": "Arun",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251215b-F10",
+      "category": "proposed_fix",
+      "subcategory": "live virtual factory tour offered pre-deposit",
+      "description": "Choco confirmed that Nestron can offer prospective clients a live virtual tour of any unit model from the factory, even before a deposit is placed. This was proposed as an alternative to a recorded video for client Arun.",
+      "verbatim_quote": "he needs like a live virtual tour of C2X. We can do that for him. We can show him from the factory... For any clients? Yeah, of course.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:32:55",
+      "client_context": "Arun",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251215b-F11",
+      "category": "pain_point",
+      "subcategory": "payment plan not discussed before deposit — US client friction",
+      "description": "Robert France observed that US clients expect to negotiate payment terms before committing any money, even a refundable deposit. Without proactively discussing the payment plan, clients hesitate or drop off.",
+      "verbatim_quote": "most clients I believe are going to want to talk payment plan before they send money just like Augustine right and so to be like oh send deposit then let's talk payment plan I think is going to deter a lot of clients",
+      "speaker": "Robert France",
+      "timestamp": "00:20:51",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    }
+  ]
+}

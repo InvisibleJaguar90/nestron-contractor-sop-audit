@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-01-21",
+  "transcript_date": "2026-01-21",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_01_21 09_52 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260121-F01",
+      "category": "pain_point",
+      "subcategory": "contractor visit to site not yet completed",
+      "description": "A contractor visit to Augustine's property was expected on Wednesday or Friday but had not yet occurred as of Jan 21. The team was expecting a quote imminently.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:41:26",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260121-F02",
+      "category": "proposed_fix",
+      "subcategory": "send contractor without notifying client",
+      "description": "Robert France advised sending the contractor to the Augustine property without notifying Augustine, to keep the pricing process moving as quickly as possible without creating client-side expectations or delays.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:42:09",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260121-F03",
+      "category": "pain_point",
+      "subcategory": "reference unavailability blocking client progress",
+      "description": "The team identified that having no readily available customer references in the US was a gap that slowed the sales cycle. They had to scramble to find a reference for Dennis and discussed the systemic need for two or three solid references.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:30:45",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260121-F04",
+      "category": "proposed_fix",
+      "subcategory": "reference coaching SOP",
+      "description": "Robert France proposed creating an SOP that includes a half-hour coaching call with every reference before they speak with a prospective client, preparing them for common questions and advising them to stay within those topics.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:33:24",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260121-F05",
+      "category": "pain_point",
+      "subcategory": "uncontrolled reference conversations creating deal risk",
+      "description": "Choco Toh described a past incident where a reference (Tom) made an unintentional comment during a conversation with Mike Jones that could have negatively affected the client's perception, illustrating the risk of unmanaged reference calls.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:18:08",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260121-F06",
+      "category": "permitting_uncertainty",
+      "subcategory": "ADU permissibility check required before sale proceeds",
+      "description": "Client Alexis needed to send a zip code so the team could verify whether ADUs are permissible in that area before financing and the purchase could progress.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:15:25",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260121-F07",
+      "category": "pain_point",
+      "subcategory": "client unable to tour unit blocking purchase decision",
+      "description": "Client Arun, an architect, stated he would not purchase without touring a unit first. Robert France informed him a tour would not be possible for six to nine months, making the tour a make-or-break requirement for this client.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:04:43",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

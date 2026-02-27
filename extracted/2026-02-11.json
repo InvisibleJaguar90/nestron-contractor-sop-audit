@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2026-02-11",
+  "transcript_date": "2026-02-11",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_02_11 09_35 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260211-F01",
+      "category": "pain_point",
+      "subcategory": "contractor non-responsiveness — plumbers not answering",
+      "description": "Choco Toh called five plumbing contractors and four did not answer, displaying outgoing messages suggesting limited business hours or inactive lines. This was identified as an ongoing difficulty across multiple outreach attempts.",
+      "verbatim_quote": "like I called five of them and four of them Yeah. four of them has the their number pretty weird. is like um if you leave a message after this be I will try to reach and see if I can call that person like something like that.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:01:05",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260211-F02",
+      "category": "proposed_fix",
+      "subcategory": "contractor sourcing strategy — use Google ratings over Yelp/Angi",
+      "description": "Robert France recommended sourcing contractors via Google with high review counts rather than Yelp or Angi lists, as Google results skew toward larger, longer-established businesses more likely to be reachable and capable.",
+      "verbatim_quote": "I look for Google ratings. If they have one, if they have under 10, don't call them. Yeah. And the more ratings they have on Google, the more likely they've been wrong longer or they can do more stuff.",
+      "speaker": "Robert France",
+      "timestamp": "00:02:10",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260211-F03",
+      "category": "pain_point",
+      "subcategory": "utility trenching — multiple partial contractors needed",
+      "description": "Proline Plumbing could handle trenching, sewer, and water but not power. A separate electrical contractor still needed to be sourced to extend power. The team was managing multiple single-trade contractors across a single site prep project.",
+      "verbatim_quote": "They can do the trenching and they can do the sewer and water, but they can't do the power. So, I have concrete services going out. They're going to do the concrete. Proline Plumbing can do the trenching, but so now we need to find an if you can find me a couple electrical contractors to call.",
+      "speaker": "Robert France",
+      "timestamp": "00:06:52",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260211-F04",
+      "category": "pain_point",
+      "subcategory": "contractor coordination inefficiency — phone tag",
+      "description": "Robert France spent significant time calling contractors but experienced constant phone tag — contractors calling back at inconvenient times, missing each other, requiring multiple follow-up attempts per contractor.",
+      "verbatim_quote": "just kind of playing playing phone tag. It seems to be just as hard to get a hold of them as it is the clients.",
+      "speaker": "Robert France",
+      "timestamp": "00:07:44",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260211-F05",
+      "category": "proposed_fix",
+      "subcategory": "regional or national GC — research initiative",
+      "description": "Robert France identified the need to research national or regional general contractors who could handle all site prep trade work under one umbrella, accepting that a small premium cost would be worth the operational efficiency.",
+      "verbatim_quote": "I'm going to do some research when I have some free time. some kind of national general contractor where where they don't cover, you know, maybe maybe they cover all the kind of major cities where we can call and be like, 'Hey, these are the three services that we needed there. Make it happen.'",
+      "speaker": "Robert France",
+      "timestamp": "00:07:44",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260211-F06",
+      "category": "root_cause",
+      "subcategory": "site prep classified as new construction by contractors",
+      "description": "A contractor informed Robert France that what Nestron is asking for — foundation, utilities, extension — is classified in the industry as 'new construction,' which requires finding GCs familiar with that category, not general plumbers or electricians.",
+      "verbatim_quote": "this is not really. I was like, 'Okay, so in like the industry, it's really defined as new construction because what we're doing is very similar to what you would do in a new construction of a house. foundation, utilities, extension.'",
+      "speaker": "Robert France",
+      "timestamp": "00:13:04",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260211-F07",
+      "category": "proposed_fix",
+      "subcategory": "nationwide crane company with rural site capability",
+      "description": "Choco Toh shared that Nestron already works with a crane company that has nationwide US coverage and creative solutions for rural or challenging sites, positioning craning as the least problematic element of site prep.",
+      "verbatim_quote": "since we are on the crane topic, I'll just I'll send in the crane company that we work with that has like nationwide coverage. Um, they're coming cranes. So, and also their solution is pretty creative like they can handle very like rural sides or like if the situation is like a super long stretch.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:12:11",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

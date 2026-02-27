@@ -1,0 +1,89 @@
+{
+  "transcript_id": "2025-11-25",
+  "transcript_date": "2025-11-25",
+  "transcript_filename": "Daily Client Discussion - 2025_11_25 08_39 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251125-F01",
+      "category": "knowledge_gap",
+      "subcategory": "R-value \u2014 no standard established; county-by-county lookup required",
+      "description": "Choco confirms that Nestron does not have a standard R-value for insulation because they build to each county's specific residential building code requirements. There is no internal reference document; the team relies on ChatGPT searches per county to determine applicable R-value requirements.",
+      "verbatim_quote": "We don't have a standard. We don't have a standard just because we are building this.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:02:26",
+      "client_context": "General \u2014 R-value question arose in context of a client inquiry; applies to all units where insulation specification must be confirmed",
+      "confidence": "confirmed",
+      "related_categories": [
+        "engineering_dependency",
+        "permitting_uncertainty"
+      ]
+    },
+    {
+      "id": "T20251125-F02",
+      "category": "knowledge_gap",
+      "subcategory": "R-value lookup process \u2014 ChatGPT query per county",
+      "description": "Choco describes the current process for determining R-value requirements: query ChatGPT with the county name and ask for residential building code R-value requirements. There is no internal database or standard lookup tool. Choco flags the importance of specifying 'residential' to get the correct building code standard.",
+      "verbatim_quote": "check residential very important residential building code R value requirements for uh what is that county",
+      "speaker": "Choco Toh",
+      "timestamp": "00:01:17",
+      "client_context": "General \u2014 R-value determination workflow applicable to all county-specific unit configurations",
+      "confidence": "confirmed",
+      "related_categories": [
+        "knowledge_gap",
+        "engineering_dependency"
+      ]
+    },
+    {
+      "id": "T20251125-F03",
+      "category": "proposed_fix",
+      "subcategory": "Himani \u2014 sales and purchase agreement approach for non-standard unit",
+      "description": "For Himani's custom 144 sq ft unit \u2014 which does not meet county habitable space minimums \u2014 Choco proposes proceeding via a Sales and Purchase Agreement (SPA) rather than a standard quote. Under this approach, Nestron builds what the client specifies and the client assumes permitting risk.",
+      "verbatim_quote": "we will sign a sales and purchase agreement. That's all we",
+      "speaker": "Choco Toh",
+      "timestamp": "00:15:33",
+      "client_context": "Himani \u2014 prospect requesting a 144 sq ft unit that may not meet habitable space requirements in their county",
+      "confidence": "confirmed",
+      "related_categories": [
+        "permitting_uncertainty",
+        "client_readiness",
+        "pricing_issue"
+      ]
+    },
+    {
+      "id": "T20251125-F04",
+      "category": "pricing_issue",
+      "subcategory": "custom unit design fee \u2014 $30,000 for non-standard configuration",
+      "description": "Choco states that a custom unit design (for Himani's 144 sq ft configuration) carries a $30,000 design fee on top of the unit price. The combined price for Himani's two-home configuration is cited as approximately $79,000. This custom design fee is separate from production and site prep costs.",
+      "verbatim_quote": "79,000 would be the price for both homes",
+      "speaker": "Choco Toh",
+      "timestamp": "00:19:39",
+      "client_context": "Himani \u2014 requesting two custom 144 sq ft units with bath and kitchen; $30,000 custom design fee applies",
+      "confidence": "confirmed",
+      "related_categories": [
+        "engineering_dependency",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251125-F05",
+      "category": "knowledge_gap",
+      "subcategory": "shipping cost unknown for 144 sq ft custom unit \u2014 container fit unconfirmed",
+      "description": "Choco raises the question of whether a custom 144 sq ft unit would fit inside a standard shipping container. If it does, shipping costs would be significantly lower than for an oversized flatbed shipment. This question has not been resolved and affects the all-in price estimate for Himani's configuration.",
+      "verbatim_quote": "Can it fit into a container a shipping container? Because if it fits into the shipping container then we can see the shipping fee will be very different",
+      "speaker": "Choco Toh",
+      "timestamp": "00:21:46",
+      "client_context": "Himani \u2014 custom 144 sq ft unit; shipping cost cannot be quoted until container fit is confirmed",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "engineering_dependency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "transcript_id": "2026-01-23",
+  "transcript_date": "2026-01-23",
+  "transcript_filename": "Daily Client Discussion- Rob - 2026_01_23 09_26 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260123-F01",
+      "category": "pain_point",
+      "subcategory": "reference unreachable due to vacation",
+      "description": "Choco Toh was unable to reach reference Joe (a residential customer) via WhatsApp — a single tick indicating the phone was offline. Choco Toh suspected Joe was on a cruise or extended vacation, blocking the planned reference call with Dennis.",
+      "verbatim_quote": "I can't seem to connect with him and his WhatsApp is showing a single tick. I I think he is on vacation because he does that often like on January and I I suspect he's either on cruise or something that's why he isn't picking up nor is his phone active.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:01:00",
+      "client_context": "Dennis",
+      "confidence": "implied",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260123-F02",
+      "category": "proposed_fix",
+      "subcategory": "communicate reference delay proactively to client",
+      "description": "Choco Toh proposed telling Dennis that they tried to contact the reference owner (Joe) but he appears to be on vacation, assuring Dennis that coordination would happen once Joe is reachable — keeping the client informed rather than silent.",
+      "verbatim_quote": "I think we can let Dennis know that we tried to contact the owner but then the owner is probably on vacation and then we'll still like coordinate this for him uh once we get a hold of the owner.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:01:00",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260123-F03",
+      "category": "proposed_fix",
+      "subcategory": "use general contractors for all utilities including sewer",
+      "description": "Robert France asked Andrew Bushnell to expand the next contractor outreach to include sewer and foundation in addition to electrical, noting that the current approach of contacting only electrical contractors was leaving major cost unknowns unaddressed.",
+      "verbatim_quote": "if you are if we are having any more contractors out there, if you could just ask him just like, hey, and also what would the sewer, you know, if we added sewer to that? Uh because that should be pretty easy. And then a simple foundation if they could add that in the quote.",
+      "speaker": "Robert France",
+      "timestamp": "00:20:27",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260123-F04",
+      "category": "pain_point",
+      "subcategory": "scope confusion — team only contacted electrical contractors",
+      "description": "Andrew Bushnell revealed that all contractor contacts so far were limited to electrical specialists, because he had understood the immediate task to be only electrical. Robert France identified this as a crossed-wire understanding that left sewer and foundation unaddressed.",
+      "verbatim_quote": "So the people I've been in touch with so far are just like the electrical people. So for the sewer part, um I can ask them for like the trenching that they'll do.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:20:27",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260123-F05",
+      "category": "root_cause",
+      "subcategory": "internal misalignment on site prep scope",
+      "description": "Robert France acknowledged the team had a crossed-wires understanding about whether site prep included just electrical or all utilities (sewer, water, foundation). This internal confusion meant the contractor outreach had been scoped too narrowly.",
+      "verbatim_quote": "I kind of assume that we usually find a contractor that does most the work for us. We don't use multiple contractors. Or is that not true? Do we use multiple contractors to get the site ready and the craning and installation or or or do we usually go find one person that does that?",
+      "speaker": "Robert France",
+      "timestamp": "00:20:27",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260123-F06",
+      "category": "proposed_fix",
+      "subcategory": "prefer general contractors to reduce coordination overhead",
+      "description": "Robert France advocated strongly for using GCs rather than multiple specialty contractors, based on 15 years of construction industry experience. He noted GCs reduce delays, project management overhead, and often total cost through efficiencies.",
+      "verbatim_quote": "if you get one GC to do it, then they're in control of of all all all of it and the process goes way smoother and actually most the time is much cheaper because you save so much money within with by efficiencies.",
+      "speaker": "Robert France",
+      "timestamp": "00:23:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260123-F07",
+      "category": "pain_point",
+      "subcategory": "Augustine not responding to email",
+      "description": "Despite the team drafting and sending communication to Augustine, the client had not replied. This silence was blocking progress on moving Augustine toward final payment.",
+      "verbatim_quote": "Augustine, did did he reply to you in the end or no? No, no, no, no. You would Oh, yeah. I guess people don't reply always to all. Yeah. No, nothing.",
+      "speaker": "Multiple",
+      "timestamp": "00:19:32",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260123-F08",
+      "category": "pain_point",
+      "subcategory": "long sales cycles surprising the team",
+      "description": "Robert France noted that sales cycles were running much longer than the one-to-three month range discussed during his interview process, identifying elongated cycles as one of the biggest surprises in his role so far.",
+      "verbatim_quote": "because when we talked in the interview process over talk I'm like ah one to you know one to three months one to four months but um and it should be that and it should be that they just seem but yeah we're again we're working on it which is great it's just a little it's just a little surprising",
+      "speaker": "Robert France",
+      "timestamp": "00:26:55",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "transcript_id": "2026-01-28",
+  "transcript_date": "2026-01-28",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_01_28 09_02 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260128-F01",
+      "category": "pain_point",
+      "subcategory": "scope mismatch in Augustine contract — electrical vs. all utilities",
+      "description": "A significant miscommunication emerged: the contract language specified only electrical work with a $10,000 threshold, but Robert France and Augustine's initial discussions had always been about general utility extension. Andrew Bushnell had focused only on electrical based on the contract wording, leaving sewer, water, and foundation unquoted.",
+      "verbatim_quote": "",
+      "speaker": "Multiple",
+      "timestamp": "00:16:49",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "knowledge_gap"]
+    },
+    {
+      "id": "T20260128-F02",
+      "category": "root_cause",
+      "subcategory": "contract language changed from utilities to electrical only",
+      "description": "Robert France acknowledged that the contract language had been changed to specify only electrical work, which Augustine signed, but maintained that his verbal and written communications with Augustine had always been about all utilities. The contract-versus-discussion gap created the confusion.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:17:44",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260128-F03",
+      "category": "pain_point",
+      "subcategory": "client requesting site plans before deposit",
+      "description": "Augustine escalated by requesting site plans from contractors before committing to next payment. Robert France characterized this as a new request beyond the agreed scope — site plans normally come only after a deposit is paid.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:15:47",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection"]
+    },
+    {
+      "id": "T20260128-F04",
+      "category": "pain_point",
+      "subcategory": "client expecting decking to be included in site prep quote",
+      "description": "Augustine appeared to expect that a large deck would be included in the $13,000 site prep estimate. Robert France pushed back firmly, stating decking was never part of the agreed scope.",
+      "verbatim_quote": "",
+      "speaker": "Multiple",
+      "timestamp": "00:19:42",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260128-F05",
+      "category": "pain_point",
+      "subcategory": "client demanding proof that estimate covers full site prep",
+      "description": "Augustine wanted actual contractor quotes as proof that the $13,000 estimate would cover all necessary site preparation (utilities, sanitation hookup, foundation) — not just Robert France's word. Augustine's message stated production should not start until plans for site prep are approved.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:38:08",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260128-F06",
+      "category": "proposed_fix",
+      "subcategory": "reject out-of-scope requests while confirming in-progress quoting",
+      "description": "Robert France established a clear communication strategy for Augustine: decline the request for site plans and decking, but confirm that the team is still obtaining quotes for all in-scope site prep services (electrical, water, sewer, foundation, craning, installation).",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:36:07",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260128-F07",
+      "category": "proposed_fix",
+      "subcategory": "prioritize GC outreach over specialty electrical contractor",
+      "description": "Andrew Bushnell agreed to prioritize reaching out to General Contractors for quotes on non-electrical site work, rather than continuing to focus only on the responsive electrical contractor (Amal).",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:46:44",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260128-F08",
+      "category": "pain_point",
+      "subcategory": "production blocked until financing cleared — timeline risk for Dennis",
+      "description": "The team identified a conflict for Dennis's July delivery target: production cannot start until financing is secured and funds are received, which takes 30-50 days. This meant the July timeline was at risk if financing was not initiated immediately.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:13:06",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260128-F09",
+      "category": "knowledge_gap",
+      "subcategory": "internal contractor quote handling process not communicated to sales",
+      "description": "Choco Toh clarified for Robert France that Nestron does not typically show clients the exact contractor quotes — the company acts as a coordinator and may absorb some cost overruns rather than passing them fully to the client. Robert France was unaware of this internal practice.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:44:47",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260128-F10",
+      "category": "pricing_issue",
+      "subcategory": "custom design fee of $30,000 overwhelming clients",
+      "description": "The $30,000 custom design fee had deterred at least one client (Lawrence's client) from proceeding. The issue was that the fee appeared as an upfront cost without context, making it feel prohibitive.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:00:56",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    }
+  ]
+}

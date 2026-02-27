@@ -1,0 +1,103 @@
+{
+  "transcript_id": "2025-11-26",
+  "transcript_date": "2025-11-26",
+  "transcript_filename": "Daily Client Discussion - 2025_11_26 09_56 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": [
+    "Robert France",
+    "Choco Toh",
+    "Andrew Bushnell"
+  ],
+  "findings": [
+    {
+      "id": "T20251126-F01",
+      "category": "engineering_dependency",
+      "subcategory": "foundation requirement \u2014 conditional on site flatness and soil hardness",
+      "description": "Choco explains that a formal foundation may not be required if the ground at the delivery site is already flat and solid. The foundation requirement is site-specific and can only be confirmed after a contractor physically inspects the property. This is a key variable in all-in cost estimation.",
+      "verbatim_quote": "after having a closer look at his property, if this part is already like solid and flat, technically he doesn't need a foundation.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:22:32",
+      "client_context": "Satish \u2014 prospect in San Jose, California; foundation requirement being evaluated for his specific property",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "knowledge_gap",
+        "coordination_process"
+      ]
+    },
+    {
+      "id": "T20251126-F02",
+      "category": "permitting_uncertainty",
+      "subcategory": "California earthquake zone \u2014 foundation likely required regardless of site condition",
+      "description": "Andrew notes that in the San Jose area, local regulations in an earthquake-prone and highly regulated region would likely require a foundation even if the site is flat and solid. This represents a local regulatory override of the standard conditionality described by Choco.",
+      "verbatim_quote": "I bet they would in the San Jose area, earthquake prone, highly regulated area.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:24:04",
+      "client_context": "Satish \u2014 prospect in San Jose, California; seismic zone requirements likely mandate foundation regardless of site condition",
+      "confidence": "implied",
+      "related_categories": [
+        "engineering_dependency",
+        "knowledge_gap"
+      ]
+    },
+    {
+      "id": "T20251126-F03",
+      "category": "pricing_issue",
+      "subcategory": "Satish all-in estimate breakdown \u2014 California site prep components",
+      "description": "Robert walks through a full all-in estimate for Satish's L1 unit in San Jose. The breakdown includes: permitting/zoning $1,500; foundation $3,000\u2013$5,000 (California); crane $1,500\u2013$3,000 (with possible extra permit for golf course access); utility hookup $1,000\u2013$2,000; port-to-destination shipping $4,000 (half of standard $8,000 due to proximity to San Jose port). The combined all-in figure targets under $80,000.",
+      "verbatim_quote": "we're looking at under 80 grand. All in, right?",
+      "speaker": "Robert France",
+      "timestamp": "00:30:15",
+      "client_context": "Satish \u2014 L1 unit prospect in San Jose, California; golf course property with nearby port",
+      "confidence": "confirmed",
+      "related_categories": [
+        "coordination_process",
+        "knowledge_gap",
+        "engineering_dependency"
+      ]
+    },
+    {
+      "id": "T20251126-F04",
+      "category": "pain_point",
+      "subcategory": "Dialpad texting \u2014 outbound SMS blocked without company registration",
+      "description": "Robert reports that he cannot send text messages outbound from the Dialpad number. Choco identifies the cause as the company not being registered in Dialpad's system. This blocks SMS follow-up with prospects and is an unresolved operational issue.",
+      "verbatim_quote": "I can't text out from this number.",
+      "speaker": "Robert France",
+      "timestamp": "00:04:42",
+      "client_context": "Internal \u2014 Dialpad communication system issue affecting all prospect follow-up via SMS",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251126-F05",
+      "category": "pricing_issue",
+      "subcategory": "formal quote structure \u2014 site prep costs excluded; listed as estimates outside email",
+      "description": "Robert describes the current formal quote structure: only the unit base price, shipping, and port-to-port costs are included in the formal quote from Leon. Site prep costs (foundation, crane, permitting, utility hookup) are listed separately in the email body as estimates. Choco confirms the formal quote is reserved for costs Nestron can guarantee.",
+      "verbatim_quote": "I'm only doing the the the the unit the base price the shipping and the porttoport which is now have and then outside of the email I'm putting that because now they look more like estimates",
+      "speaker": "Robert France",
+      "timestamp": "00:23:00",
+      "client_context": "General \u2014 email and quote structure applicable to all prospects; formalized following Augustine pricing shock discussions",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "client_readiness"
+      ]
+    },
+    {
+      "id": "T20251126-F06",
+      "category": "proposed_fix",
+      "subcategory": "communicate site prep costs as ranges rather than point estimates",
+      "description": "Andrew proposes that cost estimates for site prep should be presented as ranges rather than single figures. He acknowledges ranges are less clean but argues they are more honest and reduce the risk of client disappointment when actual costs differ. This is accepted by the team as a better approach.",
+      "verbatim_quote": "I think a range is more it's not as clean, but it's more honest.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:22:07",
+      "client_context": "General \u2014 proposed in context of Satish all-in estimate discussion; applies to all site prep cost communications",
+      "confidence": "confirmed",
+      "related_categories": [
+        "pricing_issue",
+        "coordination_process",
+        "client_readiness"
+      ]
+    }
+  ]
+}

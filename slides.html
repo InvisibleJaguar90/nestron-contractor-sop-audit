@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nestron ADU Operations Audit — Full Team Briefing</title>
+  <style>
+    @page { size: A4 landscape; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #dde3ea; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+
+    /* ── Slide ── */
+    .slide { width: 297mm; height: 210mm; overflow: hidden; page-break-after: always; break-after: page; background: #fff; display: flex; flex-direction: column; position: relative; margin: 0 auto 28px; }
+    .slide:last-child { page-break-after: auto; break-after: auto; margin-bottom: 0; }
+    @media print { html, body { background: #fff; margin: 0; padding: 0; } .slide { margin: 0; } -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    /* ── Top Bar ── */
+    .bar { height: 9mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 13mm; gap: 0; background: #1a3a5c; }
+    .bar.teal-bar { background: #1a6b5e; }
+    .bar.orange-bar { background: #b45309; }
+    .bar .section-tag { font-size: 9px; text-transform: uppercase; letter-spacing: 1.4px; color: rgba(255,255,255,.55); font-weight: 600; }
+    .bar .divot { width: 1px; height: 10px; background: rgba(255,255,255,.15); margin: 0 5mm; }
+    .bar .sub-tag { font-size: 9px; color: rgba(255,255,255,.35); letter-spacing: .4px; }
+    .bar .slide-num { margin-left: auto; font-size: 9px; color: rgba(255,255,255,.25); }
+
+    /* ── Body ── */
+    .body { flex: 1; padding: 8mm 13mm 6mm; display: flex; flex-direction: column; overflow: hidden; }
+    .body.compact { padding: 6mm 12mm 5mm; }
+    .body.center { justify-content: center; align-items: center; text-align: center; }
+
+    /* ── Footer ── */
+    .foot { height: 6mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 13mm; border-top: 1px solid #e9ecef; background: #fafafa; }
+    .foot span { font-size: 8px; color: #9ba8b5; text-transform: uppercase; letter-spacing: .8px; }
+    .foot span.r { margin-left: auto; }
+
+    /* ── Section Break Slide ── */
+    .slide.section-break { background: #1a3a5c; }
+    .slide.section-break .bar { background: #132d47; }
+    .slide.section-break .foot { background: transparent; border-top-color: rgba(255,255,255,.08); }
+    .slide.section-break .foot span { color: rgba(255,255,255,.2); }
+    .sb-inner { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 13mm; position: relative; overflow: hidden; }
+    .sb-ghost { position: absolute; right: 12mm; bottom: 4mm; font-size: 96px; font-weight: 800; color: rgba(255,255,255,.05); line-height: 1; letter-spacing: -4px; }
+    .sb-label { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: rgba(255,255,255,.35); margin-bottom: 3mm; }
+    .sb-title { font-size: 34px; font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 4mm; max-width: 220mm; }
+    .sb-desc { font-size: 13px; color: rgba(255,255,255,.5); line-height: 1.55; max-width: 180mm; }
+    .sb-chips { display: flex; gap: 3mm; margin-top: 5mm; flex-wrap: wrap; }
+    .sb-chip { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.5); font-size: 10px; padding: 1.5mm 4mm; border-radius: 2px; }
+
+    /* ── Title Slide ── */
+    .slide.title-slide { background: #1a3a5c; }
+    .slide.title-slide .bar { background: #132d47; }
+    .slide.title-slide .foot { background: transparent; border-top-color: rgba(255,255,255,.08); }
+    .slide.title-slide .foot span { color: rgba(255,255,255,.2); }
+    .ts-inner { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 13mm; }
+    .ts-title { font-size: 35px; font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 2mm; }
+    .ts-sub { font-size: 14px; color: rgba(255,255,255,.45); margin-bottom: 8mm; line-height: 1.4; }
+    .ts-meta { display: flex; gap: 3.5mm; flex-wrap: wrap; }
+    .ts-meta-item { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.1); padding: 2.5mm 4.5mm; }
+    .ts-meta-item strong { color: #fff; font-size: 22px; font-weight: 700; display: block; line-height: 1.1; }
+    .ts-meta-item span { font-size: 10px; color: rgba(255,255,255,.45); display: block; margin-top: .5mm; text-transform: uppercase; letter-spacing: .4px; }
+
+    /* ── Typography ── */
+    h2 { font-size: 20px; font-weight: 700; color: #1a3a5c; margin-bottom: 3.5mm; line-height: 1.2; }
+    h2 .h2-sub { display: block; font-size: 11.5px; font-weight: 400; color: #6b7a8d; margin-top: .8mm; }
+    h3 { font-size: 10.5px; font-weight: 700; color: #1a3a5c; text-transform: uppercase; letter-spacing: .6px; margin: 3mm 0 1.5mm; }
+    p { font-size: 12px; color: #4a5568; line-height: 1.5; margin-bottom: 2mm; }
+    .divider { height: 1px; background: #e9ecef; margin: 3mm 0; }
+
+    /* ── Stat Row ── */
+    .stat-row { display: flex; gap: 4mm; margin: 2.5mm 0; }
+    .stat-box { flex: 1; padding: 3mm 3.5mm; text-align: center; border-top: 3px solid #1a3a5c; background: #f4f8fc; }
+    .stat-box.red { border-top-color: #c0392b; background: #fdf0ef; }
+    .stat-box.amber { border-top-color: #d97706; background: #fffbeb; }
+    .stat-box.teal { border-top-color: #1a6b5e; background: #f0faf8; }
+    .stat-box .num { font-size: 26px; font-weight: 700; color: #1a3a5c; display: block; line-height: 1; }
+    .stat-box.red .num { color: #c0392b; }
+    .stat-box.amber .num { color: #d97706; }
+    .stat-box.teal .num { color: #1a6b5e; }
+    .stat-box .lbl { font-size: 9px; color: #7a8799; text-transform: uppercase; letter-spacing: .4px; margin-top: .8mm; line-height: 1.3; display: block; }
+
+    /* ── Box Callout ── */
+    .box { border-left: 3px solid #1a3a5c; background: #f4f8fc; padding: 3mm 4mm; font-size: 11.5px; color: #1e293b; line-height: 1.4; }
+    .box.red    { border-color: #c0392b; background: #fdf0ef; }
+    .box.amber  { border-color: #d97706; background: #fffbeb; }
+    .box.teal   { border-color: #1a6b5e; background: #f0faf8; }
+    .box.orange { border-color: #c2410c; background: #fff7ed; }
+    .box h3 { margin-top: 0; margin-bottom: 1mm; }
+
+    /* ── Gate Rule ── */
+    .gate { background: #fffbeb; border: 1px solid #fcd34d; border-left: 4px solid #d97706; padding: 3mm 4mm; margin-top: 3mm; }
+    .gate-label { font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.3px; color: #d97706; margin-bottom: 1.5mm; display: block; }
+    .gate p { font-size: 11.5px; color: #78350f; margin: 0; line-height: 1.4; font-weight: 500; }
+
+    /* ── Highlight Banner ── */
+    .hbanner { background: #1a3a5c; color: #fff; padding: 3.5mm 5mm; margin: 2.5mm 0; font-size: 12.5px; line-height: 1.45; }
+    .hbanner strong { color: #fcd34d; }
+    .hbanner.red { background: #c0392b; }
+    .hbanner.teal { background: #1a6b5e; }
+
+    /* ── Blockquote ── */
+    blockquote { position: relative; padding: 2.5mm 4mm 2.5mm 9mm; font-style: italic; font-size: 14.5px; color: #1e293b; margin: 3mm 0; border-left: 3px solid #cbd5e1; }
+    blockquote::before { content: "\201C"; position: absolute; left: 1.5mm; top: -.5mm; font-size: 30px; color: #cbd5e1; font-style: normal; line-height: 1; }
+    blockquote.red { border-left-color: #f5b7b1; }
+    blockquote.red::before { color: #f5b7b1; }
+
+    /* ── Bullet List ── */
+    ul.bullets { list-style: none; padding: 0; margin: 0; }
+    ul.bullets li { font-size: 12.5px; color: #1e293b; padding: 2mm 0 2mm 6mm; border-bottom: 1px solid #edf0f3; line-height: 1.4; position: relative; }
+    ul.bullets li:last-child { border-bottom: none; }
+    ul.bullets li::before { content: "—"; position: absolute; left: 0; color: #c4cdd6; font-weight: 700; }
+    ul.bullets li strong { color: #1a3a5c; }
+    ul.bullets li .note { display: block; font-size: 10.5px; color: #6b7a8d; margin-top: .3mm; }
+    .pct { display: inline-block; padding: 1px 6px; border-radius: 10px; font-size: 9px; font-weight: 700; margin-left: 4px; vertical-align: middle; white-space: nowrap; }
+    .pct.red    { background: #fdf0ef; color: #c0392b; border: 1px solid #f5b7b1; }
+    .pct.amber  { background: #fffbeb; color: #d97706; border: 1px solid #fcd34d; }
+    .pct.navy   { background: #f4f8fc; color: #1a3a5c; border: 1px solid #93c5fd; }
+
+    /* ── Checklist ── */
+    ul.check { list-style: none; padding: 0; margin: 0; }
+    ul.check li { font-size: 10.5px; color: #1e293b; padding: 1.3mm 0 1.3mm 5mm; border-bottom: 1px solid #edf0f3; position: relative; line-height: 1.35; }
+    ul.check li:last-child { border-bottom: none; }
+    ul.check li::before { content: "☐"; position: absolute; left: 0; color: #94a3b8; font-size: 9.5px; top: 1.5mm; }
+    ul.check li .n { display: block; font-size: 9px; color: #7a8799; }
+    ul.check li .warn { display: block; font-size: 9px; color: #c2410c; font-weight: 600; }
+
+    /* ── Table ── */
+    table { width: 100%; border-collapse: collapse; font-size: 10.5px; margin: 2mm 0; }
+    thead th { background: #1a3a5c; color: #fff; padding: 2mm 3mm; text-align: left; font-weight: 600; font-size: 9.5px; text-transform: uppercase; letter-spacing: .4px; }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    tbody td { padding: 2mm 3mm; border-bottom: 1px solid #edf0f3; vertical-align: top; line-height: 1.35; color: #1e293b; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr.hi td { background: #fdf0ef; }
+    tbody tr.hi td:first-child { border-left: 3px solid #c0392b; padding-left: 2mm; }
+    tbody tr.md td { background: #fffbeb; }
+    tbody tr.md td:first-child { border-left: 3px solid #d97706; padding-left: 2mm; }
+    .badge { display: inline-block; padding: 1px 5px; border-radius: 8px; font-size: 9px; font-weight: 700; white-space: nowrap; }
+    .bd-h { background: #fdf0ef; color: #c0392b; border: 1px solid #f5b7b1; }
+    .bd-m { background: #fffbeb; color: #d97706; border: 1px solid #fcd34d; }
+    .bd-l { background: #f0faf8; color: #1a6b5e; border: 1px solid #6ee7b7; }
+    .bd-n { background: #f4f8fc; color: #1a3a5c; border: 1px solid #93c5fd; }
+
+    /* ── Layout ── */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 2mm 0; }
+    .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; margin: 2mm 0; }
+    .col-hdr { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .7px; color: #7a8799; padding-bottom: 1.5mm; border-bottom: 2px solid #e9ecef; margin-bottom: 1.5mm; }
+    .col-hdr.navy   { color: #1a3a5c; border-color: #1a3a5c; }
+    .col-hdr.teal   { color: #1a6b5e; border-color: #1a6b5e; }
+    .col-hdr.amber  { color: #d97706; border-color: #d97706; }
+    .col-hdr.orange { color: #c2410c; border-color: #c2410c; }
+
+    /* ── Chain ── */
+    .chain { display: flex; align-items: center; flex-wrap: wrap; gap: 2mm; margin: 3mm 0; }
+    .step { background: #1a3a5c; color: #fff; padding: 2.5mm 4mm; font-size: 11px; font-weight: 600; border-radius: 2px; line-height: 1.2; }
+    .step.red   { background: #c0392b; }
+    .step.amber { background: #d97706; }
+    .step.teal  { background: #1a6b5e; }
+    .arrow { color: #94a3b8; font-size: 12px; font-weight: 700; }
+
+    /* ── Stop/Start ── */
+    .ss-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid #e9ecef; font-size: 11px; }
+    .ss-hd { background: #1a3a5c; color: #fff; padding: 2mm 4mm; font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: .5px; }
+    .ss-hd.teal { background: #1a6b5e; }
+    .ss-row { padding: 2mm 4mm; border-bottom: 1px solid #edf0f3; color: #1e293b; line-height: 1.3; }
+    .ss-row.stop  { color: #c0392b; }
+    .ss-row.start { color: #1a6b5e; }
+    .ss-row:nth-last-child(-n+2) { border-bottom: none; }
+
+    /* ── Big Number ── */
+    .bnum { font-size: 46px; font-weight: 700; color: #1a3a5c; line-height: 1; }
+    .bnum.red { color: #c0392b; }
+
+    /* ── Coverage table ── */
+    .cov { width: 100%; border-collapse: collapse; font-size: 9.5px; margin: 2mm 0; }
+    .cov th { background: #1a3a5c; color: #fff; padding: 1.5mm 2.5mm; text-align: center; font-size: 9px; font-weight: 600; }
+    .cov th:first-child { text-align: left; }
+    .cov td { padding: 1.5mm 2.5mm; border-bottom: 1px solid #edf0f3; text-align: center; vertical-align: middle; }
+    .cov td:first-child { text-align: left; color: #1e293b; font-weight: 500; }
+    .cov tr:nth-child(even) td { background: #f8fafc; }
+    .cov tr.hi td { background: #fdf0ef; }
+    .cov tr.hi td:first-child { border-left: 2px solid #c0392b; }
+    .dot-p { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #1a3a5c; }
+    .dot-s { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #93c5fd; }
+
+    /* ── Numbered Action List ── */
+    ol.actions { list-style: none; padding: 0; margin: 0; counter-reset: a; }
+    ol.actions li { counter-increment: a; display: flex; gap: 4mm; padding: 2.5mm 0; border-bottom: 1px solid #edf0f3; align-items: flex-start; }
+    ol.actions li:last-child { border-bottom: none; }
+    ol.actions li::before { content: counter(a); font-size: 20px; font-weight: 700; color: #dbe4ef; min-width: 8mm; line-height: 1.1; flex-shrink: 0; }
+    ol.actions li .at strong { display: block; font-size: 13px; color: #1a3a5c; margin-bottom: .5mm; }
+    ol.actions li .at span { font-size: 11px; color: #6b7a8d; line-height: 1.4; }
+
+    /* ── Sequence Flow ── */
+    .seq { display: flex; flex-direction: column; gap: 0; margin: 3mm 0; }
+    .seq-item { display: flex; gap: 4mm; align-items: stretch; }
+    .seq-left { display: flex; flex-direction: column; align-items: center; width: 8mm; flex-shrink: 0; }
+    .seq-circle { width: 8mm; height: 8mm; border-radius: 50%; background: #1a3a5c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .seq-line { flex: 1; width: 1px; background: #cbd5e1; margin: 0 auto; }
+    .seq-content { flex: 1; padding: 1mm 0 4mm; }
+    .seq-content strong { font-size: 12px; color: #1a3a5c; display: block; margin-bottom: .5mm; }
+    .seq-content span { font-size: 10.5px; color: #6b7a8d; line-height: 1.4; }
+    .seq-item:last-child .seq-line { display: none; }
+    .seq-item:last-child .seq-content { padding-bottom: 0; }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 1 — TITLE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide title-slide">
+  <div class="bar">
+    <span class="section-tag">Nestron — Internal Briefing</span>
+    <span class="slide-num">1 / 27</span>
+  </div>
+  <div class="ts-inner">
+    <div class="ts-title">ADU Operations Audit</div>
+    <div class="ts-sub">Transcript Analysis · Contractor Requirements Framework · SOP Critical Upgrades</div>
+    <div class="ts-meta">
+      <div class="ts-meta-item"><strong>41</strong><span>Meetings analyzed</span></div>
+      <div class="ts-meta-item"><strong>317</strong><span>Structured findings</span></div>
+      <div class="ts-meta-item"><strong>12</strong><span>Systemic failure clusters</span></div>
+      <div class="ts-meta-item"><strong>3 months</strong><span>Nov 2025 – Feb 2026</span></div>
+      <div class="ts-meta-item"><strong>Feb 26, 2026</strong><span>Report date</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Confidential — Internal use only</span><span class="r">Robert France · Andrew Bushnell · Choco Toh</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 2 — SCOPE & AGENDA
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Overview</span><span class="slide-num">2 / 27</span></div>
+  <div class="body">
+    <h2>What This Deck Covers</h2>
+    <div class="two-col" style="margin-top:2mm;">
+      <div>
+        <div class="stat-row">
+          <div class="stat-box"><span class="num">41</span><span class="lbl">Meeting recordings reviewed</span></div>
+          <div class="stat-box"><span class="num">317</span><span class="lbl">Structured findings extracted</span></div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-box red"><span class="num">63%</span><span class="lbl">Transcripts with pricing shock</span></div>
+          <div class="stat-box red"><span class="num">63%</span><span class="lbl">Transcripts with permitting gap</span></div>
+        </div>
+      </div>
+      <div>
+        <h3>Three sections</h3>
+        <ul class="bullets">
+          <li><strong>Section 1 — Audit Findings (Slides 3–11)</strong><span class="note">What broke. Where it broke. Why it keeps happening.</span></li>
+          <li><strong>Section 2 — Contractor Requirements (Slides 13–18)</strong><span class="note">Trade-by-trade: what every contractor needs to quote and execute. Includes blind spots the team hasn't been asking about.</span></li>
+          <li><strong>Section 3 — SOP Critical Upgrades (Slides 20–27)</strong><span class="note">5 structural changes with gate rules. Each tied directly to audit findings.</span></li>
+        </ul>
+        <div class="box" style="margin-top:3mm; font-size:11px;">This is a process audit, not a blame exercise. Every failure identified has a structural fix.</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 3 — THE 11 RANKED FAILURES
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Recurring Failures</span><span class="slide-num">3 / 27</span></div>
+  <div class="body compact">
+    <h2>11 Systemic Failures — Ranked by Prevalence</h2>
+    <table>
+      <thead>
+        <tr><th style="width:5%">#</th><th style="width:46%">Failure</th><th style="width:8%" style="text-align:right;">Findings</th><th style="width:9%">Transcripts</th><th style="width:11%">Coverage</th><th style="width:21%">Severity</th></tr>
+      </thead>
+      <tbody>
+        <tr class="hi"><td>1</td><td><strong>Permitting / county requirements unknown at time of sale</strong></td><td>72</td><td>26 / 41</td><td>63%</td><td><span class="badge bd-h">Critical</span></td></tr>
+        <tr class="hi"><td>2</td><td><strong>Site prep quotes dramatically higher than client expectation</strong></td><td>67</td><td>26 / 41</td><td>63%</td><td><span class="badge bd-h">Critical</span></td></tr>
+        <tr class="md"><td>3</td><td>Engineering specs missing before contractor engagement</td><td>41</td><td>20 / 41</td><td>49%</td><td><span class="badge bd-m">High</span></td></tr>
+        <tr class="md"><td>4</td><td>Sewer and utility extension scope and cost unknown</td><td>37</td><td>18 / 41</td><td>44%</td><td><span class="badge bd-m">High</span></td></tr>
+        <tr class="md"><td>5</td><td>Base price communicated without all-in cost context</td><td>34</td><td>17 / 41</td><td>41%</td><td><span class="badge bd-m">High</span></td></tr>
+        <tr><td>6</td><td>Deposit-to-production process unclear to clients and team</td><td>28</td><td>16 / 41</td><td>39%</td><td><span class="badge bd-n">Moderate</span></td></tr>
+        <tr><td>7</td><td>Team entered contractor calls without required information</td><td>23</td><td>14 / 41</td><td>34%</td><td><span class="badge bd-n">Moderate</span></td></tr>
+        <tr><td>8</td><td>No regional contractor network — sourcing from scratch each time</td><td>18</td><td>12 / 41</td><td>29%</td><td><span class="badge bd-n">Moderate</span></td></tr>
+        <tr><td>9</td><td>No reference client system for closing hesitant buyers</td><td>21</td><td>11 / 41</td><td>27%</td><td><span class="badge bd-n">Moderate</span></td></tr>
+        <tr><td>10</td><td>Site prep scope undefined (electrical only vs. all utilities)</td><td>9</td><td>4 / 41</td><td>10%</td><td><span class="badge bd-l">Direct cause</span></td></tr>
+        <tr><td>11</td><td>Chicken-and-egg: quotes need plans; plans need deposit</td><td>5</td><td>5 / 41</td><td>12%</td><td><span class="badge bd-l">Structural</span></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:10px; margin-top:1.5mm;">Rows 1–5 are highlighted. These failures spanned the full 3-month corpus and did not improve without intervention.</p>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 4 — CRITICAL EVIDENCE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Critical Evidence</span><span class="slide-num">4 / 27</span></div>
+  <div class="body">
+    <h2>The Evidence in Plain Language</h2>
+    <div class="two-col">
+      <div>
+        <div style="background:#fdf0ef; border-top:3px solid #c0392b; padding:4mm; text-align:center; margin-bottom:3mm;">
+          <div class="bnum red">$44K</div>
+          <div style="font-size:10px; color:#7a8799; margin-top:1mm; text-transform:uppercase; letter-spacing:.4px;">Augustine's first real site prep quote</div>
+        </div>
+        <div style="background:#f4f8fc; border-top:3px solid #1a3a5c; padding:4mm; text-align:center;">
+          <div class="bnum">$5–10K</div>
+          <div style="font-size:10px; color:#7a8799; margin-top:1mm; text-transform:uppercase; letter-spacing:.4px;">What Rob had been quoting clients</div>
+        </div>
+        <div class="box amber" style="margin-top:3mm; font-size:11px;">The team acknowledged this gap internally. They called it <strong>"the other 30 grand."</strong></div>
+      </div>
+      <div>
+        <blockquote class="red">"You guys are not ready."</blockquote>
+        <blockquote class="red">"You guys need everything."</blockquote>
+        <p style="font-size:11px; color:#7a8799; margin-bottom:3mm;">Verbatim contractor responses when the team called for quotes. Acknowledged — but did not produce an immediate process change.</p>
+        <div class="divider"></div>
+        <div class="box orange" style="margin-top:2mm;">
+          <h3>The Florida Problem</h3>
+          <span style="font-size:11px;">"We were very lucky that Florida was working out so perfectly… apparently it's not the same for other states." — Feb 2026</span><br>
+          <span style="font-size:11px; color:#c2410c; font-weight:600; display:block; margin-top:1mm;">Florida's ease created false confidence in the $5–10K estimate and the general process. Every client since has been measured against a broken baseline.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 5 — CAUSAL CHAIN A
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Causal Chains</span><span class="slide-num">5 / 27</span></div>
+  <div class="body">
+    <h2>Chain A — How Preparation Failures Compound</h2>
+    <p>Each missing input blocks everything downstream. The chain terminates in a stalled project.</p>
+    <div class="chain" style="margin-top:4mm;">
+      <span class="step">No permitting data collected</span><span class="arrow">→</span>
+      <span class="step">No engineering specs ready</span><span class="arrow">→</span>
+      <span class="step">Contractor brief incomplete</span><span class="arrow">→</span>
+      <span class="step red">"You're not ready"</span><span class="arrow">→</span>
+      <span class="step red">Project stalls</span>
+    </div>
+    <div class="divider" style="margin-top:4mm;"></div>
+    <div class="two-col" style="margin-top:2mm;">
+      <div class="box red">
+        <h3>What contractors were told (Augustine)</h3>
+        Amp service size: <strong>unknown</strong><br>
+        Foundation pier spec: <strong>unknown</strong><br>
+        Utility run distance: <strong>unknown</strong><br>
+        Engineering plans: <strong>not yet produced</strong><br>
+        Septic vs. municipal: <strong>unconfirmed</strong>
+      </div>
+      <div class="box teal">
+        <h3>What contractors actually needed</h3>
+        Confirmed amp service size<br>
+        Pier diameter, depth, and load spec<br>
+        Measured utility run distance<br>
+        Preliminary site plan or unit spec sheet<br>
+        Confirmed utility connection type
+      </div>
+    </div>
+    <div class="box amber" style="margin-top:3mm; font-size:11px;">
+      <strong>Every item on the left is a product-level or intake fact — not a site engineering question.</strong> Most could have been collected before the first contractor call with a standard brief.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 6 — CAUSAL CHAIN B
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Causal Chains</span><span class="slide-num">6 / 27</span></div>
+  <div class="body">
+    <h2>Chain B — How Pricing Failures Compound</h2>
+    <p>Every guessed estimate becomes the client's anchor. Reality discovered after commitment produces shock.</p>
+    <div class="chain" style="margin-top:4mm;">
+      <span class="step">Site prep scope undefined</span><span class="arrow">→</span>
+      <span class="step">Distances unknown</span><span class="arrow">→</span>
+      <span class="step amber">Estimate guessed</span><span class="arrow">→</span>
+      <span class="step amber">Base price email sent</span><span class="arrow">→</span>
+      <span class="step red">Client learns real cost</span><span class="arrow">→</span>
+      <span class="step red">Client considers walking</span>
+    </div>
+    <div class="divider" style="margin-top:4mm;"></div>
+    <h3>Augustine — confirmed in transcripts</h3>
+    <ul class="bullets" style="margin-top:1mm;">
+      <li><strong>Rob quoted site prep at $5,000–$10,000</strong> — based on Florida experience, not site data</li>
+      <li><strong>Utility extension quoted at $4,000 flat</strong> — before confirming Augustine's run distance was 250–300 feet</li>
+      <li><strong>First real contractor quote: $44,000</strong> — the gap was acknowledged internally as "the other 30 grand"</li>
+      <li><strong>All-in exceeded $100,000</strong> — after Augustine received base price email, he began considering conventional construction instead</li>
+      <li><strong>Foundation quoted at $3,000–$5,000</strong> — from online research, not a contractor quote</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 7 — KNOWLEDGE GAPS
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Knowledge Gaps</span><span class="slide-num">7 / 27</span></div>
+  <div class="body compact">
+    <h2>What We Didn't Know — And When We Found Out</h2>
+    <table>
+      <thead>
+        <tr><th style="width:32%">Missing Information</th><th style="width:32%">When Discovered</th><th style="width:14%">Coverage</th><th style="width:22%">Impact</th></tr>
+      </thead>
+      <tbody>
+        <tr class="hi"><td><strong>County permitting requirements for unit configuration</strong></td><td>Mid-conversation with client — or never</td><td>63% of corpus</td><td><span class="badge bd-h">Can block sale</span></td></tr>
+        <tr class="hi"><td><strong>Actual utility run distances</strong></td><td>After estimates already given to client</td><td>44%</td><td><span class="badge bd-h">Wrong estimates</span></td></tr>
+        <tr class="md"><td><strong>Electrical service size (amps)</strong></td><td>January 12 — weeks after contractor outreach began</td><td>49%</td><td><span class="badge bd-m">Weeks of delay</span></td></tr>
+        <tr class="md"><td><strong>Septic vs. municipal sewer — confirmed</strong></td><td>When contractor asked; sometimes never confirmed</td><td>44%</td><td><span class="badge bd-m">No quote possible</span></td></tr>
+        <tr><td>Foundation type and flood requirements</td><td>From client's own statement; not an intake process</td><td>49%</td><td><span class="badge bd-n">Spec gap</span></td></tr>
+        <tr><td>What "site prep" actually includes (scope)</td><td>January 23 — after 6+ weeks of electrical-only outreach</td><td>10% (direct)</td><td><span class="badge bd-h">Incomplete quotes</span></td></tr>
+        <tr><td>Real all-in cost before client commitment</td><td>In subsequent call after base price email</td><td>41%</td><td><span class="badge bd-h">Client shock</span></td></tr>
+        <tr><td>What contractors need to quote</td><td>From contractor feedback ("you're not ready")</td><td>34%</td><td><span class="badge bd-m">Stalled outreach</span></td></tr>
+      </tbody>
+    </table>
+    <div class="box" style="margin-top:2mm; font-size:11px;"><strong>All of these were discoverable before client engagement</strong> with a standard intake process. None required specialist knowledge. None required engineering.</div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 8 — CONTRACTOR OBJECTIONS
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Contractor Feedback</span><span class="slide-num">8 / 27</span></div>
+  <div class="body">
+    <h2>What Contractors Told Us</h2>
+    <div class="two-col">
+      <div>
+        <blockquote class="red">"You guys are not ready."</blockquote>
+        <blockquote class="red">"You guys need everything."</blockquote>
+        <p style="font-size:11px; color:#7a8799;">Verbatim feedback from contractors contacted for quotes. Reported in 14 of 41 transcripts (34%). The feedback was acknowledged but did not produce an immediate standard brief.</p>
+        <div class="box orange" style="margin-top:3mm;">
+          <h3>The Scope Failure</h3>
+          Andrew contacted only electrical contractors for 6+ weeks <strong>because he understood "site prep" as electrical only.</strong><br><br>
+          Rob warned that presenting only an electrical quote could mislead Augustine about total cost. Sewer, water, and foundation quotes were never requested in parallel.
+        </div>
+      </div>
+      <div>
+        <div class="box teal" style="margin-bottom:3mm;">
+          <h3>Mode A — Fixable immediately</h3>
+          Team arrived without required data. Contractor could not quote without it. <strong>Fix: a standard pre-call technical brief</strong> containing amp service size, utility distance, foundation type, and unit spec sheet.
+        </div>
+        <div class="box red">
+          <h3>Mode B — Structural problem</h3>
+          Contractors need engineering plans to quote accurately. Plans don't exist until after deposit. Clients won't deposit without a quote. <strong>A checklist alone cannot fix this</strong> — it requires a pre-deposit spec package. See Slide 22.
+        </div>
+        <div class="box" style="margin-top:3mm; font-size:11px;">
+          One dealer (Steve W / Golden State ADU) repeatedly asked for unit documentation before committing as a Nestron dealer. The team could not provide what he needed.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 9 — PRICING DISCONNECTS
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Pricing Disconnects</span><span class="slide-num">9 / 27</span></div>
+  <div class="body compact">
+    <h2>8 Confirmed Pricing Disconnects</h2>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Stated to Client</th><th>Actual / Later Discovered</th><th>Gap</th></tr>
+      </thead>
+      <tbody>
+        <tr class="hi"><td><strong>Site prep total (Augustine)</strong></td><td>$5,000–$10,000</td><td>$44,000 (first real quote)</td><td><strong>~$34–39K</strong></td></tr>
+        <tr class="hi"><td><strong>Utility extension (Augustine)</strong></td><td>$4,000 flat</td><td>Unknown — 250–300 ft run unconfirmed when quoted</td><td>Unknown</td></tr>
+        <tr class="md"><td><strong>Foundation (pier type)</strong></td><td>$3,000–$5,000 (online research)</td><td>Unconfirmed by any contractor</td><td>Unknown</td></tr>
+        <tr class="md"><td><strong>All-in vs. base price</strong></td><td>Base price email</td><td>All-in exceeded $100K for Augustine</td><td><strong>&gt;$50K gap</strong></td></tr>
+        <tr><td>Crane cost</td><td>$1,500–$2,000 (informal)</td><td>Unverified — no contractor confirmation</td><td>Unknown</td></tr>
+        <tr><td>Custom spec markup (hurricane units)</td><td>10–15% over standard</td><td>Not confirmed by engineering</td><td>Unverified</td></tr>
+        <tr><td>Power + water hookup</td><td>$2,000–$3,000</td><td>Unknown — unconfirmed</td><td>Unknown</td></tr>
+        <tr><td>Off-grid solar add-on</td><td>~$100,000</td><td>No contractor confirmation</td><td>Unverified</td></tr>
+      </tbody>
+    </table>
+    <div class="two-col" style="margin-top:2mm;">
+      <div class="box red" style="font-size:10.5px;"><strong>Root cause 1:</strong> Florida baseline contamination — all estimates were calibrated to Florida's atypical ease and contractor environment.</div>
+      <div class="box amber" style="font-size:10.5px;"><strong>Root cause 2:</strong> Estimates used before verification — multiple figures were given to clients before any contractor confirmed them.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 10 — ENGINEERING SPEC DEFICIENCIES
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Engineering Specs</span><span class="slide-num">10 / 27</span></div>
+  <div class="body">
+    <h2>Engineering Specification Deficiencies<span class="h2-sub">8 required inputs that were missing or delayed — derived from 41 findings across 20 transcripts (49%)</span></h2>
+    <div class="two-col">
+      <ul class="bullets">
+        <li><strong>Electrical service size (amps)</strong> — confirmed Jan 12; contractor outreach had started weeks earlier
+          <span class="note">Cannot assess service upgrades or trenching scope without this</span></li>
+        <li><strong>Foundation type and load specs</strong> — pier type known in some cases; load specs not engineered before engagement
+          <span class="note">Patio attachment multiplies pier count — not briefed to any contractor</span></li>
+        <li><strong>Utility connection points and run distances</strong> — not collected before estimates given
+          <span class="note">Augustine's 250–300 ft run was unknown when $4K was quoted</span></li>
+        <li><strong>Unit structural specs for custom orders</strong> — hurricane-zone markup estimated at 10–15% without engineering validation</li>
+      </ul>
+      <ul class="bullets">
+        <li><strong>Crane attachment points and site access</strong> — confirmed as standard requirement; cost informally estimated only
+          <span class="note">Nestron's built-in craning points are a differentiator — not documented for contractors</span></li>
+        <li><strong>Permitting-ready documentation package</strong> — doesn't exist before deposit; creates chicken-and-egg loop</li>
+        <li><strong>Insulation and energy code compliance</strong> — confirmed county-specific with no Nestron standard (Choco: "we build to each county's specific requirements")
+          <span class="note">No county lookup process existed</span></li>
+        <li><strong>Septic system capacity</strong> — not systematically collected; Gabriel's septic question left unresolved</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 11 — THE CHICKEN-AND-EGG
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar"><span class="section-tag">Section 1 — Audit Findings</span><div class="divot"></div><span class="sub-tag">Structural Problem</span><span class="slide-num">11 / 27</span></div>
+  <div class="body">
+    <h2>The One Problem a Checklist Cannot Fix</h2>
+    <div class="hbanner red" style="margin: 3mm 0 4mm; font-size: 13.5px; text-align:center; padding: 5mm;">
+      Contractors need engineering plans to quote accurately.<br>
+      Plans are not produced until after the client pays a deposit.<br>
+      Clients expect quotes before paying a deposit.<br>
+      <strong>This is a structural deadlock. Named explicitly by Choco in Feb 2026 as unresolved.</strong>
+    </div>
+    <div class="two-col">
+      <div class="box teal">
+        <h3>Short-term solution — Pre-deposit spec package</h3>
+        Nestron produces a <strong>product-level spec package once per unit model</strong> — unit weight, anchor layout, electrical load, crane points, utility connection locations. This is product-level data, not site engineering.<br><br>
+        It enables contractors to provide range estimates and AHJs to give preliminary feedback — without requiring a paid engineering package. See Slide 22.
+      </div>
+      <div class="box amber">
+        <h3>Why this matters beyond the deadlock</h3>
+        Many of the "missing specs" were product facts — not site-specific engineering. They existed for every unit of a given model. Nestron simply hadn't documented them in a form that contractors could use.<br><br>
+        This means the deadlock was partly self-created: the spec package could have existed at any point. It was not dependent on a client deposit.
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SECTION BREAK — SECTION 2
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide section-break">
+  <div class="bar"><span class="section-tag">Section 2 of 3</span><span class="slide-num">12 / 27</span></div>
+  <div class="sb-inner">
+    <div class="sb-label">Section 2</div>
+    <div class="sb-title">What Contractors Actually Need</div>
+    <div class="sb-desc">A trade-by-trade framework: the full set of inputs required before any contractor can quote or execute an ADU installation. Three tiers per trade — product specs, site data, and jurisdiction requirements. Plus five cross-trade blind spots not present in any transcript.</div>
+    <div class="sb-chips">
+      <div class="sb-chip">Electrical</div>
+      <div class="sb-chip">Plumbing / Sewer / Water</div>
+      <div class="sb-chip">Foundation</div>
+      <div class="sb-chip">Crane</div>
+      <div class="sb-chip">Cross-trade blind spots</div>
+    </div>
+    <div class="sb-ghost">02</div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 13 — FRAMEWORK OVERVIEW
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Framework Overview</span><span class="slide-num">13 / 27</span></div>
+  <div class="body">
+    <h2>How to Use This Framework<span class="h2-sub">Each trade is organized into three tiers. All three must be confirmed before any contractor in that trade is contacted.</span></h2>
+    <div class="three-col" style="margin-top:3mm;">
+      <div style="background:#f4f8fc; border-top:3px solid #1a3a5c; padding:4mm;">
+        <div style="font-size:22px; font-weight:700; color:#1a3a5c; line-height:1; margin-bottom:2mm;">01</div>
+        <h3 style="color:#1a3a5c; margin-top:0;">Product Specs</h3>
+        <p style="font-size:11px;">What Nestron must pre-document for every unit model. Does not change per client. Should exist before any sales engagement begins.</p>
+        <div style="font-size:10px; color:#7a8799; margin-top:2mm;"><strong>Owner:</strong> Nestron engineering</div>
+      </div>
+      <div style="background:#f0faf8; border-top:3px solid #1a6b5e; padding:4mm;">
+        <div style="font-size:22px; font-weight:700; color:#1a6b5e; line-height:1; margin-bottom:2mm;">02</div>
+        <h3 style="color:#1a6b5e; margin-top:0;">Site Data</h3>
+        <p style="font-size:11px;">What must be collected from the client and property before any contractor is contacted. Collected via intake form. No estimates without this.</p>
+        <div style="font-size:10px; color:#7a8799; margin-top:2mm;"><strong>Owner:</strong> Sales coordinator</div>
+      </div>
+      <div style="background:#fffbeb; border-top:3px solid #d97706; padding:4mm;">
+        <div style="font-size:22px; font-weight:700; color:#d97706; line-height:1; margin-bottom:2mm;">03</div>
+        <h3 style="color:#d97706; margin-top:0;">Jurisdiction / Code</h3>
+        <p style="font-size:11px;">What must be confirmed with the county AHJ before contractor engagement. Varies by location. Must be researched per project.</p>
+        <div style="font-size:10px; color:#7a8799; margin-top:2mm;"><strong>Owner:</strong> Coordinator + engineering lead</div>
+      </div>
+    </div>
+    <div class="box red" style="margin-top:4mm;">
+      <strong>Blind spots flagged throughout this section</strong> are requirements that never appeared in any transcript — but are standard prerequisites in ADU installations. The team has not been asking about them because it doesn't know to ask.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 14 — ELECTRICAL
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Electrical</span><span class="slide-num">14 / 27</span></div>
+  <div class="body compact">
+    <h2>Electrical Contractor Requirements<span class="h2-sub">Audit anchor: engineering_specs_missing — 41 findings, 20 transcripts (49%). Amp service size collected weeks after contractor outreach began.</span></h2>
+    <div class="three-col">
+      <div>
+        <div class="col-hdr navy">01 · Product Specs</div>
+        <ul class="check">
+          <li>Total unit electrical load (amps + watts)</li>
+          <li>Sub-panel size and breaker configuration</li>
+          <li>Panel location on unit (which face, height)</li>
+          <li>HVAC system type and electrical draw</li>
+          <li>Interior circuit layout (kitchen, water heater, A/C)</li>
+          <li>Exterior outlets and lighting locations</li>
+          <li>Outdoor disconnect specification</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr teal">02 · Site Data</div>
+        <ul class="check">
+          <li>Distance: main panel → ADU placement (ft)</li>
+          <li>Existing service: total amps, available headroom</li>
+          <li>Overhead vs. underground service feed</li>
+          <li>Trench path obstructions (hardscape, roots)</li>
+          <li>HVAC type planned (confirms load)</li>
+          <li>Generator or solar tie-in planned?</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr amber">03 · Jurisdiction / Code</div>
+        <ul class="check">
+          <li>Adopted NEC edition (2017 / 2020 / 2023)</li>
+          <li>Separate utility meter required for ADU?</li>
+          <li>Service size requirement (100A or 200A)</li>
+          <li>Underground conduit type (PVC, RMC, direct-burial)</li>
+          <li>Trench depth requirement</li>
+          <li>Permit for service upgrade? Separate or combined?</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box orange" style="margin-top:2mm; font-size:10.5px;">
+      <strong>Blind spot — separate meter requirement:</strong> Many jurisdictions require a separate utility meter for ADUs. This means a separate account, separate meter base, and potentially a new underground lateral from the street — coordinated with the utility company. Can add $3,000–$8,000 and 4–8 weeks. The team had no process for confirming this before estimating electrical scope.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 15 — PLUMBING / SEWER / WATER
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Plumbing / Sewer / Water</span><span class="slide-num">15 / 27</span></div>
+  <div class="body compact">
+    <h2>Plumbing / Sewer / Water Requirements<span class="h2-sub">Audit anchor: sewer_utility_extension — 37 findings, 18 transcripts (44%). 250–300 ft run quoted at a flat $4,000 without measuring distance.</span></h2>
+    <div class="three-col">
+      <div>
+        <div class="col-hdr navy">01 · Product Specs</div>
+        <ul class="check">
+          <li>Hot + cold supply locations and pipe sizes</li>
+          <li>Drain/waste outlet locations + pipe sizes</li>
+          <li>Vent stack location and diameter</li>
+          <li>Fixture count (toilet, sink, shower)</li>
+          <li>Water heater type, location, BTU/kW</li>
+          <li>Greywater provisions (if any)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr teal">02 · Site Data</div>
+        <ul class="check">
+          <li><strong>Municipal sewer or private septic?</strong> (First branch — all else follows)</li>
+          <li class="warn">If municipal: distance to sewer tap + is this a lateral or main extension?</li>
+          <li class="warn">If septic: age, last pumped, rated capacity, reserve capacity for ADU fixture units</li>
+          <li>Distance to water main</li>
+          <li>Water pressure at meter (PSI)</li>
+          <li>Frost depth (supply line burial)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr amber">03 · Jurisdiction / Code</div>
+        <ul class="check">
+          <li>Separate water meter required for ADU?</li>
+          <li>Permit for sewer tap or septic modification?</li>
+          <li>Septic: new perc test required for ADU addition?</li>
+          <li>Backflow prevention device required?</li>
+          <li>Greywater reuse rules (prohibited vs. incentivized)</li>
+          <li>Required inspections (pre-pour, final)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box orange" style="margin-top:2mm; font-size:10.5px;">
+      <strong>Blind spot 1 — septic capacity:</strong> Adding ADU fixture units may require system expansion if septic is near capacity. Cost: $10,000–$30,000. Never systematically collected.<br>
+      <strong>Blind spot 2 — main extension vs. lateral:</strong> If no sewer lateral exists near the property, the utility may require the owner to extend the public main. This is a utility infrastructure cost, not a contractor cost — range $20,000–$60,000 for long runs. The $4,000 flat estimate made no distinction between these two scenarios.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 16 — FOUNDATION
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Foundation</span><span class="slide-num">16 / 27</span></div>
+  <div class="body compact">
+    <h2>Foundation Contractor Requirements<span class="h2-sub">Audit anchor: engineering_specs_missing — contractors asked for pier specs the team couldn't answer because Nestron engineering hadn't been completed.</span></h2>
+    <div class="three-col">
+      <div>
+        <div class="col-hdr navy">01 · Product Specs</div>
+        <ul class="check">
+          <li><strong>Unit weight</strong> — shipping weight (dry)</li>
+          <li>Unit footprint — exact dimensions incl. overhangs</li>
+          <li>Anchor / bracket type, spacing, and bolt pattern</li>
+          <li>Minimum soil bearing capacity required (psf)</li>
+          <li>Crane attachment point locations</li>
+          <li class="warn">If patio/porch planned: piers extend to patio perimeter — scope doubles or triples</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr teal">02 · Site Data</div>
+        <ul class="check">
+          <li>Soil type and bearing capacity</li>
+          <li>Flood zone designation (FEMA FIRM map)</li>
+          <li>Base Flood Elevation if in flood zone</li>
+          <li>Frost depth</li>
+          <li>Site slope and topography</li>
+          <li>Underground utilities in foundation footprint</li>
+          <li>Setbacks from property lines</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr amber">03 · Jurisdiction / Code</div>
+        <ul class="check">
+          <li>Required foundation type (helical pier, concrete pier, slab)</li>
+          <li>Minimum pier diameter and depth</li>
+          <li>Engineering stamp required on foundation plans?</li>
+          <li>Seismic design category</li>
+          <li>Wind uplift requirements (hurricane straps)</li>
+          <li>Soils report required before permit issuance?</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box orange" style="margin-top:2mm; font-size:10.5px;">
+      <strong>Blind spot 1 — load specs prerequisite:</strong> Contractors cannot design piers without unit weight and anchor locations from Nestron. These are product facts. The team had no document containing these figures.<br>
+      <strong>Blind spot 2 — soils report:</strong> Many jurisdictions require a geotechnical investigation as a permit condition. Cost: $500–$2,000. Lead time: 2–4 weeks. Not a contractor deliverable — must be ordered separately. Team had no awareness of this requirement.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 17 — CRANE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Crane</span><span class="slide-num">17 / 27</span></div>
+  <div class="body compact">
+    <h2>Crane Contractor Requirements<span class="h2-sub">Audit anchor: contractor_readiness_unprepared — crane cost was informally estimated at $1.5–2K with no contractor verification and no site access assessment.</span></h2>
+    <div class="three-col">
+      <div>
+        <div class="col-hdr navy">01 · Product Specs</div>
+        <ul class="check">
+          <li><strong>Confirmed shipping weight</strong> (not an estimate — crane operators use this figure)</li>
+          <li>Rigging / lift point locations (face, height, connection type)</li>
+          <li>Nestron's built-in craning point spec (competitive advantage vs. custom rigging)</li>
+          <li>Unit dimensions: L × W × H for swing clearance</li>
+          <li>Center of gravity (longitudinal + lateral)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr teal">02 · Site Data</div>
+        <ul class="check">
+          <li>Crane access path: width, ground bearing, overhead clearance</li>
+          <li>Overhead obstacles: power lines (height + proximity), trees</li>
+          <li>Landing zone dimensions (clear area at placement)</li>
+          <li>Distance: road / crane staging → placement point</li>
+          <li>Ground condition at outrigger positions (soft soil → mats required)</li>
+          <li class="warn">Any utility lines requiring temporary de-energization?</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-hdr amber">03 · Jurisdiction / Code</div>
+        <ul class="check">
+          <li>Permit for crane on public ROW or street?</li>
+          <li>Road closure or lane restriction permit?</li>
+          <li>Utility company notification for lines within swing radius? Lead time?</li>
+          <li>Flagman / traffic control plan required?</li>
+          <li>Local restrictions on crane operating hours?</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box orange" style="margin-top:2mm; font-size:10.5px;">
+      <strong>Blind spot 1 — site access multiplier:</strong> The $1.5–2K estimate reflects a standard site with easy road access. Sites with poor access, soft ground, overhead constraints, or long distances from road require specialty equipment or pre-work. Cost can reach $5,000–$15,000+.<br>
+      <strong>Blind spot 2 — utility de-energization:</strong> If overhead power lines are within swing radius, the utility must temporarily de-energize them. This requires 2–6 weeks advance scheduling and may involve fees. Not mentioned in any transcript.
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 18 — CROSS-TRADE BLIND SPOTS
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar bar-teal"><span class="section-tag">Section 2 — Contractor Requirements</span><div class="divot"></div><span class="sub-tag">Cross-Trade Blind Spots</span><span class="slide-num">18 / 27</span></div>
+  <div class="body">
+    <h2>Five Gaps That Appeared in No Transcript<span class="h2-sub">Standard prerequisites in ADU installations. The team has not been asking about these because it doesn't know to ask.</span></h2>
+    <ul class="bullets">
+      <li><strong>Joint trench coordination</strong> — Electrical, water supply, and sewer trenches often run parallel paths. Engaging all trades simultaneously allows a single shared trench, reducing cost by 30–60% and landscape disruption. The team engaged trades sequentially (electrical first), missing this.
+        <span class="note">Fix: include trench path in contractor brief; send to all four trades in the same week.</span></li>
+      <li><strong>AHJ pre-application meeting</strong> — Most counties allow a pre-application meeting with a plan checker before permits are filed. This is the standard tool for resolving permitting uncertainty early — at no cost. The team had no process for requesting these meetings. They would have resolved many of the 72 permitting findings without a paid engineering package.
+        <span class="note">Fix: add "request pre-application meeting with county building department" as a standard step after intake form completion.</span></li>
+      <li><strong>Utility locate (811 call)</strong> — Legally required before any ground disturbance in all 50 US states. The locate service marks underground utilities within 2–3 business days at no cost. Results affect trench path and contractor scope. Not mentioned in any transcript.</li>
+      <li><strong>Soils report trigger</strong> — Many jurisdictions require a geotechnical soils investigation before foundation permit issuance for pier-based ADUs. Cost: $500–$2,000. Lead time: 2–4 weeks. Must be ordered from a licensed geotechnical engineer — not a contractor deliverable.</li>
+      <li><strong>Energy code compliance report</strong> — California requires a Title 24 report; most states have an IECC equivalent. Prepared by a licensed energy consultant, not the architect or contractor. Must be submitted with the building permit package. Cost: $300–$800. Missing this delays permit submission.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SECTION BREAK — SECTION 3
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide section-break">
+  <div class="bar" style="background:#7c3010;"><span class="section-tag">Section 3 of 3</span><span class="slide-num">19 / 27</span></div>
+  <div class="sb-inner">
+    <div class="sb-label">Section 3</div>
+    <div class="sb-title">5 Structural SOP Changes</div>
+    <div class="sb-desc">The minimum number of high-leverage SOP changes required to eliminate the top recurring failures. Each change is tied directly to audit findings. Each includes a gate rule — a hard stop that makes the failure impossible to repeat.</div>
+    <div class="sb-chips">
+      <div class="sb-chip">Change 1: Mandatory Intake Form</div>
+      <div class="sb-chip">Change 2: All-In Cost Disclosure</div>
+      <div class="sb-chip">Change 3: Parallel Contractor Brief</div>
+      <div class="sb-chip">Change 4: Pre-Deposit Spec Package</div>
+      <div class="sb-chip">Change 5: Contractor Database</div>
+    </div>
+    <div class="sb-ghost">03</div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 20 — SOP CHANGES OVERVIEW
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Overview</span><span class="slide-num">20 / 27</span></div>
+  <div class="body compact">
+    <h2>The 5 Changes and What They Address</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Change</th><th>Audit Failures Addressed</th><th>Gate Rule</th></tr>
+      </thead>
+      <tbody>
+        <tr class="hi"><td>1</td><td><strong>Mandatory Pre-Sales Intake Form</strong></td><td>Permitting unknown (63%), Engineering specs (49%), Sewer scope (44%)</td><td>No estimate until form complete</td></tr>
+        <tr class="hi"><td>2</td><td><strong>All-In Cost Disclosure Before Deposit</strong></td><td>Pricing shock (63%), Communication gap (41%)</td><td>No deposit without signed range disclosure</td></tr>
+        <tr class="md"><td>3</td><td><strong>Trade-Complete Parallel Contractor Brief</strong></td><td>Contractor readiness (34%), Scope definition (10%), Sewer scope (44%)</td><td>All 4 trades briefed in same week</td></tr>
+        <tr class="md"><td>4</td><td><strong>Pre-Deposit Preliminary Spec Package</strong></td><td>Chicken-and-egg (12%), Engineering specs (49%)</td><td>Must exist per model before sales begins</td></tr>
+        <tr><td>5</td><td><strong>Regional Contractor Pre-Qualification Database</strong></td><td>Contractor network (29%), Reference system (27%)</td><td>Query before sourcing; log within 24h of contact</td></tr>
+      </tbody>
+    </table>
+    <div class="two-col" style="margin-top:3mm;">
+      <div class="box amber" style="font-size:11px;"><strong>Gate rules are the key structural mechanism.</strong> A recommendation can be ignored. A gate rule — a hard stop in the workflow — makes failure impossible rather than merely discouraged.</div>
+      <div class="box teal" style="font-size:11px;"><strong>Implementation order matters.</strong> Changes 4 → 1 → 2+3 → 5. Each change provides inputs for the next. See Slide 26 for dependency sequence.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 21 — CHANGE 1: INTAKE FORM
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Change 1 of 5</span><span class="slide-num">21 / 27</span></div>
+  <div class="body">
+    <h2>Change 1 — Mandatory Pre-Sales Intake Form</h2>
+    <div class="stat-row" style="margin-bottom:3mm;">
+      <div class="stat-box red"><span class="num">72</span><span class="lbl">Findings — permitting unknown (63%)</span></div>
+      <div class="stat-box red"><span class="num">41</span><span class="lbl">Findings — engineering specs missing (49%)</span></div>
+      <div class="stat-box amber"><span class="num">37</span><span class="lbl">Findings — sewer scope unknown (44%)</span></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>What it is</h3>
+        <p style="font-size:11.5px;">A structured form completed before any verbal site prep estimate is given. Takes 10–15 minutes on a call using public tools (FEMA flood map, county assessor, Google Maps).</p>
+        <h3>Required fields</h3>
+        <ul class="check">
+          <li>County, municipality, APN, zoning classification</li>
+          <li>Lot size and existing structure locations</li>
+          <li>Municipal sewer <em>or</em> private septic (confirmed, not assumed)</li>
+          <li>Distance estimates: main panel → ADU; water main → ADU; sewer tap → ADU</li>
+          <li>Flood zone designation (FEMA FIRM lookup)</li>
+          <li>Patio / porch / platform planned? Dimensions?</li>
+          <li>Overhead utility lines near placement zone?</li>
+          <li>Minimum habitable sq ft in this county? Does unit meet it?</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gate">
+          <span class="gate-label">Gate Rule — Change 1</span>
+          <p>No site prep estimate — verbal or written — may be provided to a client until the intake form is fully completed and reviewed by the coordinator. This gate directly prevents the Florida-calibrated $5–10K figure from being offered against unverified site conditions.</p>
+        </div>
+        <div class="box orange" style="margin-top:3mm; font-size:11px;">
+          <strong>This single change addresses 4 of the top 7 failure clusters.</strong> All 72 permitting findings, 41 engineering spec findings, and 37 sewer findings could have been caught earlier with this form. None required specialist knowledge.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 22 — CHANGE 2: ALL-IN COST DISCLOSURE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Change 2 of 5</span><span class="slide-num">22 / 27</span></div>
+  <div class="body">
+    <h2>Change 2 — All-In Cost Disclosure Before Deposit</h2>
+    <div class="stat-row" style="margin-bottom:3mm;">
+      <div class="stat-box red"><span class="num">67</span><span class="lbl">Findings — pricing shock (63%)</span></div>
+      <div class="stat-box red"><span class="num">34</span><span class="lbl">Findings — pricing communication gap (41%)</span></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>What it is</h3>
+        <p style="font-size:11.5px;">A mandatory all-in cost conversation, in writing, before any deposit is accepted. Not a fixed number — a disclosed range. The range may be wide, but the client must understand and acknowledge the high end before committing.</p>
+        <h3>Disclosure template</h3>
+        <div style="background:#f8fafc; border:1px solid #e9ecef; padding:3mm; font-size:10.5px; font-family:monospace; line-height:1.7;">
+          Unit base price: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $[X]<br>
+          Site prep (estimated range):&nbsp;$[Y,000] – $[Z,000]<br>
+          &nbsp;&nbsp;Includes: foundation, electrical, plumbing,<br>
+          &nbsp;&nbsp;sewer, water, crane<br>
+          Permitting (estimated): &nbsp;&nbsp;&nbsp; $[A,000] – $[B,000]<br>
+          ─────────────────────────────────<br>
+          <strong>TOTAL RANGE: $[X+Y+A] – $[X+Z+B]</strong><br><br>
+          Client signature: _____________ Date: _____
+        </div>
+      </div>
+      <div>
+        <div class="gate">
+          <span class="gate-label">Gate Rule — Change 2</span>
+          <p>No deposit may be accepted until the client has received and signed the all-in cost range disclosure in writing. A signed disclosure does not eliminate sticker shock — it moves it to before commitment, not after.</p>
+        </div>
+        <div class="box red" style="margin-top:3mm; font-size:11px;">
+          <strong>What this directly prevents:</strong> The Augustine sequence — base price email sent, all-in reality discovered in next call, client begins considering conventional construction. This pattern appeared in 26 of 41 transcripts.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 23 — CHANGE 3: PARALLEL CONTRACTOR BRIEF
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Change 3 of 5</span><span class="slide-num">23 / 27</span></div>
+  <div class="body">
+    <h2>Change 3 — Trade-Complete Parallel Contractor Brief</h2>
+    <div class="stat-row" style="margin-bottom:3mm;">
+      <div class="stat-box amber"><span class="num">23</span><span class="lbl">Findings — contractor readiness (34%)</span></div>
+      <div class="stat-box amber"><span class="num">37</span><span class="lbl">Findings — sewer scope (44%)</span></div>
+      <div class="stat-box amber"><span class="num">9</span><span class="lbl">Findings — scope definition (10%)</span></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>What it is</h3>
+        <p style="font-size:11.5px;">A standardized written brief, derived from the completed intake form + Nestron spec sheet, delivered to all four trades simultaneously: electrical, plumbing/sewer, foundation, and crane.</p>
+        <h3>Brief must include</h3>
+        <ul class="check">
+          <li>Unit model, dimensions, and weight</li>
+          <li>Foundation type and anchor spec (from Nestron spec sheet)</li>
+          <li>Amp service required</li>
+          <li>Utility distances (from intake form)</li>
+          <li>Septic vs. municipal — confirmed</li>
+          <li>Site access description for crane</li>
+          <li>County and permit jurisdiction</li>
+          <li>Requested deliverable: itemized quote by [date]</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gate">
+          <span class="gate-label">Gate Rule — Change 3</span>
+          <p>No contractor call or email may be initiated until the brief is complete. All four trades receive the brief within the same calendar week. Sequential engagement — electrical first, other trades later — is not permitted.</p>
+        </div>
+        <div class="box red" style="margin-top:3mm; font-size:11px;">
+          <strong>What this directly prevents:</strong> Andrew's 6+ weeks of electrical-only outreach, which left sewer, water, and foundation quotes unrequested. The one-trade-at-a-time pattern was the proximate cause of the incomplete site prep picture that drove Augustine's pricing shock.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 24 — CHANGE 4: PRE-DEPOSIT SPEC PACKAGE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Change 4 of 5</span><span class="slide-num">24 / 27</span></div>
+  <div class="body">
+    <h2>Change 4 — Pre-Deposit Preliminary Specification Package</h2>
+    <div class="stat-row" style="margin-bottom:3mm;">
+      <div class="stat-box red"><span class="num">41</span><span class="lbl">Findings — engineering specs missing (49%)</span></div>
+      <div class="stat-box amber"><span class="num">5</span><span class="lbl">Findings — chicken-and-egg deadlock</span></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>What it is</h3>
+        <p style="font-size:11.5px;">A product-level spec package created <strong>once per unit model</strong> by Nestron engineering. Not a per-project deliverable — a one-time investment that unlocks every project that follows.</p>
+        <h3>Package contents (per unit model)</h3>
+        <ul class="check">
+          <li>Unit exterior dimensions (shipping and installed)</li>
+          <li>Unit weight: shipping + estimated furnished</li>
+          <li>Foundation anchor layout: locations, diameter, embedment</li>
+          <li>Minimum soil bearing capacity requirement (psf)</li>
+          <li>Electrical panel location, panel size, total load</li>
+          <li>Utility connection locations (dimensioned from corner)</li>
+          <li>Crane attachment point locations</li>
+          <li>Generic structural note sheet for preliminary AHJ review</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gate">
+          <span class="gate-label">Gate Rule — Change 4</span>
+          <p>This package must exist for every Nestron unit model before that model is offered for sale. No client engagement may begin on a model without a complete spec package on file. This is a one-time engineering investment, not a per-client cost.</p>
+        </div>
+        <div class="box teal" style="margin-top:3mm; font-size:11px;">
+          <strong>Three immediate unlocks:</strong><br>
+          1. Contractors can give range estimates without stamped drawings — breaks the deadlock<br>
+          2. AHJ pre-application meetings become possible — resolves permitting uncertainty upstream<br>
+          3. Dealers (e.g., Steve W / Golden State ADU) get the documentation they need to commit
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 25 — CHANGE 5: CONTRACTOR DATABASE
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Change 5 of 5</span><span class="slide-num">25 / 27</span></div>
+  <div class="body">
+    <h2>Change 5 — Regional Contractor Pre-Qualification Database</h2>
+    <div class="stat-row" style="margin-bottom:3mm;">
+      <div class="stat-box amber"><span class="num">18</span><span class="lbl">Findings — contractor network gap (29%)</span></div>
+      <div class="stat-box amber"><span class="num">21</span><span class="lbl">Findings — reference system gap (27%)</span></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>What it is</h3>
+        <p style="font-size:11.5px;">A lightweight, living database of pre-screened contractors built from each project. Grows with every engagement — including failed bids, which remain useful records.</p>
+        <h3>Record fields</h3>
+        <ul class="check">
+          <li>Contractor name, license number, state, contact</li>
+          <li>Trade (electrical / plumbing / foundation / crane)</li>
+          <li>Region (county, state)</li>
+          <li>ADU experience — Y/N; number of projects if known</li>
+          <li>Prior Nestron project — Y/N; address if completed</li>
+          <li>Quote behavior — responsive, itemized, competitive</li>
+          <li>Site conditions handled (long runs, septic, flood zone)</li>
+          <li>Reference client available — Y/N; contact if approved</li>
+        </ul>
+      </div>
+      <div>
+        <div class="gate">
+          <span class="gate-label">Gate Rule — Change 5</span>
+          <p>Coordinator must query the database for relevant county and trade before beginning any new contractor search. All contacted contractors must be logged within 24 hours of first contact — regardless of whether they responded or won the bid.</p>
+        </div>
+        <div class="box teal" style="margin-top:3mm; font-size:11px;">
+          <strong>Dual function:</strong> This database serves both the contractor sourcing gap (#8) and the reference system gap (#9). A record marked "Reference client available: Y" means both a contractor reference and a client reference for sales — no separate system needed.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 26 — FAILURE COVERAGE MAP
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Coverage Map</span><span class="slide-num">26 / 27</span></div>
+  <div class="body compact">
+    <h2>Which Changes Address Which Failures<span class="h2-sub">● = primary fix. ◦ = secondary reduction. All 11 ranked failures are covered by at least one change.</span></h2>
+    <table class="cov">
+      <thead>
+        <tr>
+          <th style="width:36%">Audit Failure Cluster</th>
+          <th style="text-align:center;">Transcripts</th>
+          <th style="text-align:center;">Ch 1<br>Intake</th>
+          <th style="text-align:center;">Ch 2<br>Disclosure</th>
+          <th style="text-align:center;">Ch 3<br>Brief</th>
+          <th style="text-align:center;">Ch 4<br>Spec Pkg</th>
+          <th style="text-align:center;">Ch 5<br>Database</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hi"><td>Permitting unknown at time of sale</td><td style="text-align:center;">26 (63%)</td><td style="text-align:center;"><span class="dot-p"></span></td><td></td><td></td><td style="text-align:center;"><span class="dot-s"></span></td><td></td></tr>
+        <tr class="hi"><td>Site prep quotes far exceed expectation</td><td style="text-align:center;">26 (63%)</td><td style="text-align:center;"><span class="dot-s"></span></td><td style="text-align:center;"><span class="dot-p"></span></td><td></td><td></td><td></td></tr>
+        <tr><td>Engineering specs missing before engagement</td><td style="text-align:center;">20 (49%)</td><td style="text-align:center;"><span class="dot-s"></span></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td><td style="text-align:center;"><span class="dot-p"></span></td><td></td></tr>
+        <tr><td>Sewer and utility extension scope unknown</td><td style="text-align:center;">18 (44%)</td><td style="text-align:center;"><span class="dot-p"></span></td><td></td><td style="text-align:center;"><span class="dot-s"></span></td><td></td><td></td></tr>
+        <tr><td>Base price sent without all-in context</td><td style="text-align:center;">17 (41%)</td><td></td><td style="text-align:center;"><span class="dot-p"></span></td><td></td><td></td><td></td></tr>
+        <tr><td>Deposit-to-production process unclear</td><td style="text-align:center;">16 (39%)</td><td></td><td style="text-align:center;"><span class="dot-s"></span></td><td></td><td style="text-align:center;"><span class="dot-s"></span></td><td></td></tr>
+        <tr><td>Team not ready for contractor calls</td><td style="text-align:center;">14 (34%)</td><td style="text-align:center;"><span class="dot-s"></span></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td><td style="text-align:center;"><span class="dot-s"></span></td><td></td></tr>
+        <tr><td>No regional contractor network</td><td style="text-align:center;">12 (29%)</td><td></td><td></td><td></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td></tr>
+        <tr><td>No reference client system</td><td style="text-align:center;">11 (27%)</td><td></td><td></td><td></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td></tr>
+        <tr><td>Site prep scope undefined (electrical only)</td><td style="text-align:center;">4 (10%)</td><td></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td><td></td><td></td></tr>
+        <tr><td>Chicken-and-egg: quotes need plans</td><td style="text-align:center;">5 (12%)</td><td></td><td></td><td></td><td style="text-align:center;"><span class="dot-p"></span></td><td></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:9.5px; margin-top:2mm; color:#7a8799;">Red rows = top two critical failures. ● Primary fix — this change directly eliminates the failure. ◦ Secondary — reduces impact but does not fully resolve. All 11 failures have at least one primary fix.</p>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span></div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     SLIDE 27 — IMPLEMENTATION SEQUENCE + STOP/START
+     ════════════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar orange-bar"><span class="section-tag">Section 3 — SOP Changes</span><div class="divot"></div><span class="sub-tag">Implementation</span><span class="slide-num">27 / 27</span></div>
+  <div class="body compact">
+    <h2>Implementation Sequence &amp; What Changes From Here</h2>
+    <div class="two-col">
+      <div>
+        <h3>Do these in order — each feeds the next</h3>
+        <div class="seq">
+          <div class="seq-item">
+            <div class="seq-left"><div class="seq-circle">4</div><div class="seq-line"></div></div>
+            <div class="seq-content"><strong>Change 4 first — Pre-deposit spec package</strong><span>One-time engineering investment per model. No client-facing change. Unlocks all downstream steps.</span></div>
+          </div>
+          <div class="seq-item">
+            <div class="seq-left"><div class="seq-circle">1</div><div class="seq-line"></div></div>
+            <div class="seq-content"><strong>Change 1 — Mandatory intake form</strong><span>Must exist before any new client estimates are given. Requires spec package to be complete for product data reference.</span></div>
+          </div>
+          <div class="seq-item">
+            <div class="seq-left"><div class="seq-circle">2</div><div class="seq-line"></div></div>
+            <div class="seq-content"><strong>Changes 2 + 3 together — Disclosure + parallel brief</strong><span>Both feed from intake form data. Deploy simultaneously on the same project.</span></div>
+          </div>
+          <div class="seq-item">
+            <div class="seq-left"><div class="seq-circle">5</div></div>
+            <div class="seq-content"><strong>Change 5 — Contractor database</strong><span>Starts on next project where Changes 1–3 are active. Grows from every outreach interaction.</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>Stop / Start</h3>
+        <div class="ss-grid">
+          <div class="ss-hd">Stop doing</div><div class="ss-hd teal">Start doing</div>
+          <div class="ss-row stop">Quoting $5–10K without site data</div><div class="ss-row start">Intake form before any estimate</div>
+          <div class="ss-row stop">Electrical-only contractor outreach</div><div class="ss-row start">All 4 trades in same week with full brief</div>
+          <div class="ss-row stop">Base price email as headline figure</div><div class="ss-row start">All-in range disclosed before deposit</div>
+          <div class="ss-row stop">Contractor calls without a technical brief</div><div class="ss-row start">Standard brief sent before every first call</div>
+          <div class="ss-row stop">Sourcing contractors from scratch each time</div><div class="ss-row start">Query regional database first; log all contacts</div>
+          <div class="ss-row stop">Waiting for deposit before any contractor engagement</div><div class="ss-row start">Pre-deposit spec package enables range quotes upfront</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Nestron ADU Operations Audit — Feb 2026</span><span class="r">Confidential — Internal use only</span></div>
+</div>
+
+</body>
+</html>

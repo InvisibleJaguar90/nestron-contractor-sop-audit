@@ -1,0 +1,129 @@
+{
+  "transcript_id": "2026-01-20",
+  "transcript_date": "2026-01-20",
+  "transcript_filename": "Daily Client Discussion- Rob - 2026_01_20 08_50 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260120-F01",
+      "category": "pain_point",
+      "subcategory": "contractor responsiveness by state varies widely",
+      "description": "Choco Toh observed that contractors in New York required significantly more information to provide a quote than contractors in Florida, causing unexpected friction in the quoting process for the Augustine project.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:21:03",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260120-F02",
+      "category": "root_cause",
+      "subcategory": "state-by-state regulatory variation",
+      "description": "Robert France explained that states like Florida and Texas operate under different regulatory frameworks than most other US states, meaning the quoting process and contractor expectations vary significantly by region.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:21:41",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260120-F03",
+      "category": "pain_point",
+      "subcategory": "contractor process delays blocking client payments and commissions",
+      "description": "Choco Toh identified that the slow contractor quoting process was a systemic problem affecting both client down payments and team commissions, and was actively working to improve the contractor SOP.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:22:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260120-F04",
+      "category": "proposed_fix",
+      "subcategory": "national contractor with local subcontracting network",
+      "description": "Robert France suggested researching national contractors that already have local subcontractor networks in place, as a way to shortcut the problem of finding and vetting individual local contractors for each new project.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:23:33",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260120-F05",
+      "category": "proposed_fix",
+      "subcategory": "financing SOP with 30-45 day target",
+      "description": "Choco Toh reported that a more solid SOP for client financing had been established, with a target of completing the financing process within 30 to 45 days.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:24:39",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260120-F06",
+      "category": "pain_point",
+      "subcategory": "confusing client process creating negative product perception",
+      "description": "Robert France stressed that a confusing or frustrating site prep and purchase process directly harms the client's perception of the product itself, not just the company.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:23:33",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260120-F07",
+      "category": "pain_point",
+      "subcategory": "lead notification system failure",
+      "description": "Choco Toh reported that an issue with form notifications meant the team was unaware of new incoming client inquiries for a period, including during a stretch when they believed there were zero clients.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:00:00",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260120-F08",
+      "category": "knowledge_gap",
+      "subcategory": "FEMA safe zone versus ADU permissibility conflation",
+      "description": "A client (Pinku from Grant Housing) appeared to confuse FEMA safe zones with ADU-friendly zones, suggesting they used ChatGPT and misunderstood permitting requirements for tiny home communities.",
+      "verbatim_quote": "",
+      "speaker": "Choco Toh",
+      "timestamp": "00:30:44",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260120-F09",
+      "category": "pain_point",
+      "subcategory": "only one responsive contractor for Augustine",
+      "description": "Andrew Bushnell reported that Amal was the only contractor who was responsive for the Augustine project. Other contractors contacted the previous day did not respond, potentially due to the holiday.",
+      "verbatim_quote": "",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:20:04",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260120-F10",
+      "category": "permitting_uncertainty",
+      "subcategory": "zoning and permitting concerns affecting client confidence",
+      "description": "Client Hermando's questions about roofing aesthetics were interpreted by Robert France as stemming from underlying zoning and permitting concerns about whether a Nestron unit could be placed in their area.",
+      "verbatim_quote": "",
+      "speaker": "Robert France",
+      "timestamp": "00:10:28",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["knowledge_gap"]
+    }
+  ]
+}

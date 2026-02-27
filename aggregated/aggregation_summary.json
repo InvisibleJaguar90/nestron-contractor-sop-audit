@@ -1,0 +1,863 @@
+{
+  "meta": {
+    "total_transcripts": 41,
+    "total_findings": 317,
+    "date_range": "2025-11-17 to 2026-02-24"
+  },
+  "category_distribution": {
+    "pain_point": {
+      "total": 96,
+      "transcript_count": 32
+    },
+    "proposed_fix": {
+      "total": 64,
+      "transcript_count": 34
+    },
+    "knowledge_gap": {
+      "total": 43,
+      "transcript_count": 30
+    },
+    "pricing_issue": {
+      "total": 38,
+      "transcript_count": 25
+    },
+    "permitting_uncertainty": {
+      "total": 27,
+      "transcript_count": 21
+    },
+    "engineering_dependency": {
+      "total": 25,
+      "transcript_count": 22
+    },
+    "root_cause": {
+      "total": 17,
+      "transcript_count": 16
+    },
+    "contractor_objection": {
+      "total": 7,
+      "transcript_count": 6
+    }
+  },
+  "theme_clusters_ranked": [
+    {
+      "cluster": "permitting_county_unknown",
+      "total_findings": 72,
+      "transcript_count": 26,
+      "transcript_pct": 63,
+      "transcripts": [
+        "2025-11-19",
+        "2025-11-21",
+        "2025-11-24",
+        "2025-11-25",
+        "2025-11-26",
+        "2025-12-02",
+        "2025-12-08",
+        "2025-12-09",
+        "2025-12-09b",
+        "2025-12-15",
+        "2025-12-15b",
+        "2025-12-16",
+        "2025-12-19",
+        "2025-12-29",
+        "2025-12-31",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-09",
+        "2026-01-12",
+        "2026-01-20",
+        "2026-01-21",
+        "2026-01-22",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251119-F04",
+          "tid": "2025-11-19",
+          "category": "permitting_uncertainty",
+          "description": "Choco explains that some US counties require habitable spaces with both a bathroom and kitchen to meet a minimum square ",
+          "client_context": "Himani \u2014 prospect requesting a 144 sq ft unit with bath and kitchen in a US county"
+        },
+        {
+          "id": "T20251121-F02",
+          "tid": "2025-11-21",
+          "category": "proposed_fix",
+          "description": "Robert describes the internal process for permitting as Nestron's department initiating contact with local zoning and pe",
+          "client_context": "Augustine \u2014 prospect whose site permitting process is being initiated"
+        },
+        {
+          "id": "T20251121-F04",
+          "tid": "2025-11-21",
+          "category": "permitting_uncertainty",
+          "description": "Choco states that Himani's requested 144 sq ft unit with bath and kitchen is probably not legal in many US locations. Th",
+          "client_context": "Himani \u2014 prospect requesting a 144 sq ft unit with bath and kitchen"
+        },
+        {
+          "id": "T20251124-F01",
+          "tid": "2025-11-24",
+          "category": "permitting_uncertainty",
+          "description": "Choco confirms that Himani's specific county does not permit habitable homes under 220 sq ft. This is a harder constrain",
+          "client_context": "Himani \u2014 prospect requesting 144 sq ft habitable unit with bath and kitchen in a county with a 220 sq ft minimum"
+        },
+        {
+          "id": "T20251124-F02",
+          "tid": "2025-11-24",
+          "category": "permitting_uncertainty",
+          "description": "Choco raises the possibility that a client's land title may have been converted from residential to commercial zoning, w",
+          "client_context": "Himani \u2014 discussion of land zoning status as a precondition for permitting approach"
+        }
+      ]
+    },
+    {
+      "cluster": "pricing_quotes_unexpected",
+      "total_findings": 67,
+      "transcript_count": 26,
+      "transcript_pct": 63,
+      "transcripts": [
+        "2025-11-17",
+        "2025-11-19",
+        "2025-11-21",
+        "2025-11-24",
+        "2025-11-25",
+        "2025-11-26",
+        "2025-12-02",
+        "2025-12-09",
+        "2025-12-09b",
+        "2025-12-15",
+        "2025-12-15b",
+        "2025-12-16",
+        "2025-12-19",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-09",
+        "2026-01-13",
+        "2026-01-22",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-02-05",
+        "2026-02-06",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251117-F02",
+          "tid": "2025-11-17",
+          "category": "pricing_issue",
+          "description": "Anthony is interested in an off-grid solar setup. Robert states the add-on cost is approximately $100,000, which is a si",
+          "client_context": "Anthony \u2014 prospect inquiring about full off-grid solar capability"
+        },
+        {
+          "id": "T20251119-F03",
+          "tid": "2025-11-19",
+          "category": "pricing_issue",
+          "description": "Choco estimates that meeting Brian's 180 mph wind resistance and 26 gauge steel requirements would increase the unit pri",
+          "client_context": "Brian \u2014 Virgin Islands prospect; custom structural spec required for hurricane zone"
+        },
+        {
+          "id": "T20251121-F03",
+          "tid": "2025-11-21",
+          "category": "pricing_issue",
+          "description": "Choco reaffirms the 10 to 15 percent markup estimate for Brian's Virgin Islands unit customization (180 mph wind resista",
+          "client_context": "Brian \u2014 Virgin Islands prospect requiring custom structural specifications for hurricane zone"
+        },
+        {
+          "id": "T20251124-F05",
+          "tid": "2025-11-24",
+          "category": "knowledge_gap",
+          "description": "Choco provides a rough estimate of $2,000 to $3,000 for power and water hookup but explicitly states this cannot be conf",
+          "client_context": "General \u2014 site prep utility hookup cost discussion applicable to all prospects"
+        },
+        {
+          "id": "T20251124-F06",
+          "tid": "2025-11-24",
+          "category": "pricing_issue",
+          "description": "Choco states a rough estimate of $2,000 to $3,000 for power and water hookup. This figure is used in internal planning b",
+          "client_context": "General \u2014 internal estimate for utility hookup costs used when building all-in estimates for prospects"
+        }
+      ]
+    },
+    {
+      "cluster": "engineering_specs_missing",
+      "total_findings": 41,
+      "transcript_count": 20,
+      "transcript_pct": 49,
+      "transcripts": [
+        "2025-11-17",
+        "2025-11-24",
+        "2025-12-02",
+        "2025-12-09",
+        "2025-12-09b",
+        "2025-12-16",
+        "2025-12-19",
+        "2025-12-31",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-12",
+        "2026-01-22",
+        "2026-01-27",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-02-06",
+        "2026-02-10",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251117-F04",
+          "tid": "2025-11-17",
+          "category": "engineering_dependency",
+          "description": "Florida units require engineer and architect stamped plans specifically addressing hurricane wind resistance and saltwat",
+          "client_context": "Florida prospects generally \u2014 Choco explaining what Florida building authorities require"
+        },
+        {
+          "id": "T20251124-F07",
+          "tid": "2025-11-24",
+          "category": "pricing_issue",
+          "description": "Robert cites an online research figure of $3,000 to $5,000 for foundation (pier type) in New York. Choco offers a lower ",
+          "client_context": "General \u2014 foundation cost discussed in context of building all-in estimates; New York cited as the reference location"
+        },
+        {
+          "id": "T20251124-F10",
+          "tid": "2025-11-24",
+          "category": "engineering_dependency",
+          "description": "Choco explains that when a patio or platform is built alongside the unit, the pier foundation is extended to the perimet",
+          "client_context": "General \u2014 raised in context of explaining how patio attachments affect foundation scope and cost"
+        },
+        {
+          "id": "T20251202-F05",
+          "tid": "2025-12-02",
+          "category": "engineering_dependency",
+          "description": "Augustine's site has a history of flooding (a couple of times in the last 30 years), so he is requiring a pier/pile foun",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20251209-F07",
+          "tid": "2025-12-09",
+          "category": "pain_point",
+          "description": "Dialpad flagged Nestron as fraudulent with no pathway to customer service. The team lost access to its business calling ",
+          "client_context": "general"
+        }
+      ]
+    },
+    {
+      "cluster": "sewer_utility_extension",
+      "total_findings": 37,
+      "transcript_count": 18,
+      "transcript_pct": 44,
+      "transcripts": [
+        "2025-11-17",
+        "2025-11-26",
+        "2025-12-02",
+        "2025-12-16",
+        "2025-12-19",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-13",
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-28",
+        "2026-02-10",
+        "2026-02-11",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251117-F01",
+          "tid": "2025-11-17",
+          "category": "knowledge_gap",
+          "description": "Gabriel's site has an unresolved septic tank question. Robert is waiting on a response from the client and has no inform",
+          "client_context": "Gabriel \u2014 prospect with land; site prep requirements not yet assessed"
+        },
+        {
+          "id": "T20251126-F03",
+          "tid": "2025-11-26",
+          "category": "pricing_issue",
+          "description": "Robert walks through a full all-in estimate for Satish's L1 unit in San Jose. The breakdown includes: permitting/zoning ",
+          "client_context": "Satish \u2014 L1 unit prospect in San Jose, California; golf course property with nearby port"
+        },
+        {
+          "id": "T20251126-F05",
+          "tid": "2025-11-26",
+          "category": "pricing_issue",
+          "description": "Robert describes the current formal quote structure: only the unit base price, shipping, and port-to-port costs are incl",
+          "client_context": "General \u2014 email and quote structure applicable to all prospects; formalized following Augustine pricing shock discussions"
+        },
+        {
+          "id": "T20251202-F03",
+          "tid": "2025-12-02",
+          "category": "pricing_issue",
+          "description": "Client Augustine flagged concern that the $4,000 site prep/utility extension quote may be too low. He has 250\u2013300 feet t",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20251202-F04",
+          "tid": "2025-12-02",
+          "category": "knowledge_gap",
+          "description": "Nestron had quoted Augustine $4,000 for site prep and utility extension without knowing the actual distance (250\u2013300 fee",
+          "client_context": "Augustine"
+        }
+      ]
+    },
+    {
+      "cluster": "pricing_communication_gap",
+      "total_findings": 34,
+      "transcript_count": 17,
+      "transcript_pct": 41,
+      "transcripts": [
+        "2025-11-24",
+        "2025-11-25",
+        "2025-11-26",
+        "2025-11-27",
+        "2025-12-02",
+        "2025-12-09",
+        "2025-12-09b",
+        "2025-12-16",
+        "2026-01-08",
+        "2026-01-13",
+        "2026-01-22",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-02-05",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251124-F03",
+          "tid": "2025-11-24",
+          "category": "pricing_issue",
+          "description": "Robert describes Augustine's reaction to the all-in pricing after seeing the base price email. The gap between the $50,0",
+          "client_context": "Augustine \u2014 prospect who received a base price email and reacted negatively to the all-in total during a follow-up call"
+        },
+        {
+          "id": "T20251124-F04",
+          "tid": "2025-11-24",
+          "category": "pain_point",
+          "description": "After learning the all-in price exceeds $100,000 for his configuration, Augustine is now considering building a conventi",
+          "client_context": "Augustine \u2014 prospect at risk of disqualifying himself due to all-in price exceeding expectations"
+        },
+        {
+          "id": "T20251124-F05",
+          "tid": "2025-11-24",
+          "category": "knowledge_gap",
+          "description": "Choco provides a rough estimate of $2,000 to $3,000 for power and water hookup but explicitly states this cannot be conf",
+          "client_context": "General \u2014 site prep utility hookup cost discussion applicable to all prospects"
+        },
+        {
+          "id": "T20251124-F07",
+          "tid": "2025-11-24",
+          "category": "pricing_issue",
+          "description": "Robert cites an online research figure of $3,000 to $5,000 for foundation (pier type) in New York. Choco offers a lower ",
+          "client_context": "General \u2014 foundation cost discussed in context of building all-in estimates; New York cited as the reference location"
+        },
+        {
+          "id": "T20251124-F08",
+          "tid": "2025-11-24",
+          "category": "pricing_issue",
+          "description": "Robert states that crane cost including installation is approximately $1,500 to $2,000. This is an informal estimate use",
+          "client_context": "General \u2014 crane cost estimate used in all-in price walkthrough for Augustine's configuration"
+        }
+      ]
+    },
+    {
+      "cluster": "deposit_production_process",
+      "total_findings": 28,
+      "transcript_count": 16,
+      "transcript_pct": 39,
+      "transcripts": [
+        "2025-11-17",
+        "2025-11-19",
+        "2025-11-21",
+        "2025-12-08",
+        "2025-12-15",
+        "2025-12-15b",
+        "2025-12-19",
+        "2025-12-31",
+        "2026-01-20",
+        "2026-01-21",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-02-04",
+        "2026-02-05",
+        "2026-02-12",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251117-F05",
+          "tid": "2025-11-17",
+          "category": "proposed_fix",
+          "description": "Two Florida clients \u2014 one in Jacksonville and one in Tallahassee \u2014 have been identified as willing to show their units t",
+          "client_context": "Jacksonville and Tallahassee Florida clients \u2014 existing customers potentially usable as references"
+        },
+        {
+          "id": "T20251119-F05",
+          "tid": "2025-11-19",
+          "category": "proposed_fix",
+          "description": "Choco outlines three payment options: (1) full payment upfront as the ideal case, (2) half upfront and half before shipp",
+          "client_context": "General \u2014 payment structure discussion applicable to all prospects"
+        },
+        {
+          "id": "T20251121-F05",
+          "tid": "2025-11-21",
+          "category": "proposed_fix",
+          "description": "Payment options are reiterated: full payment upfront (ideal), half upfront and half before shipping, or a $10,000 deposi",
+          "client_context": "General \u2014 payment structure discussed in context of multiple active prospects"
+        },
+        {
+          "id": "T20251208-F05",
+          "tid": "2025-12-08",
+          "category": "proposed_fix",
+          "description": "After Augustine's deposit is received, the team's process is to reach out to a contractor and an architect to confirm th",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20251215-F02",
+          "tid": "2025-12-15",
+          "category": "knowledge_gap",
+          "description": "Morongo showroom units are priced higher than factory-direct units. Robert France had not communicated this pricing diff",
+          "client_context": "Dennis"
+        }
+      ]
+    },
+    {
+      "cluster": "contractor_readiness_unprepared",
+      "total_findings": 23,
+      "transcript_count": 14,
+      "transcript_pct": 34,
+      "transcripts": [
+        "2025-12-02",
+        "2025-12-08",
+        "2025-12-16",
+        "2026-01-05",
+        "2026-01-12",
+        "2026-01-20",
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-29",
+        "2026-02-05",
+        "2026-02-06",
+        "2026-02-10",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251202-F02",
+          "tid": "2025-12-02",
+          "category": "root_cause",
+          "description": "Team had to reroute Amazon purchases through Malaysia to avoid US-China tariff hold on production materials. Direct US-t",
+          "client_context": "general"
+        },
+        {
+          "id": "T20251208-F05",
+          "tid": "2025-12-08",
+          "category": "proposed_fix",
+          "description": "After Augustine's deposit is received, the team's process is to reach out to a contractor and an architect to confirm th",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20251216-F03",
+          "tid": "2025-12-16",
+          "category": "knowledge_gap",
+          "description": "After payment receipt, the next step for Augustine's project is connecting with contractors to address power and wiring ",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260105-F01",
+          "tid": "2026-01-05",
+          "category": "pain_point",
+          "description": "The team needed to reach out to contractors for Augustine's site prep, specifically for underground electrical trenching",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260112-F02",
+          "tid": "2026-01-12",
+          "category": "pain_point",
+          "description": "Choco Toh flagged that after contractors visit a site, the team must actively follow up to confirm whether the visit act",
+          "client_context": "Augustine"
+        }
+      ]
+    },
+    {
+      "cluster": "sop_process_fix",
+      "total_findings": 17,
+      "transcript_count": 13,
+      "transcript_pct": 32,
+      "transcripts": [
+        "2025-11-21",
+        "2025-12-02",
+        "2026-01-06",
+        "2026-01-08",
+        "2026-01-12",
+        "2026-01-13",
+        "2026-01-20",
+        "2026-01-21",
+        "2026-01-28",
+        "2026-02-10",
+        "2026-02-12",
+        "2026-02-13",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251121-F01",
+          "tid": "2025-11-21",
+          "category": "knowledge_gap",
+          "description": "Robert identifies craning as a standard requirement for every customer delivery. This is stated as a general operational",
+          "client_context": "General \u2014 applies to all deliveries; raised in context of Augustine's site logistics"
+        },
+        {
+          "id": "T20251121-F02",
+          "tid": "2025-11-21",
+          "category": "proposed_fix",
+          "description": "Robert describes the internal process for permitting as Nestron's department initiating contact with local zoning and pe",
+          "client_context": "Augustine \u2014 prospect whose site permitting process is being initiated"
+        },
+        {
+          "id": "T20251202-F11",
+          "tid": "2025-12-02",
+          "category": "pain_point",
+          "description": "Robert explicitly asked \"where's the SOP on that?\" when describing the erratic back-and-forth call sequence needed to fi",
+          "client_context": "general"
+        },
+        {
+          "id": "T20260106-F08",
+          "tid": "2026-01-06",
+          "category": "pain_point",
+          "description": "The team acknowledged that sending a team member to a dealer site was a new process with no established reimbursement pr",
+          "client_context": "general"
+        },
+        {
+          "id": "T20260108-F06",
+          "tid": "2026-01-08",
+          "category": "knowledge_gap",
+          "description": "Choco Toh explained that Nestron's built-in craning points save thousands of dollars on installation compared to competi",
+          "client_context": "general"
+        }
+      ]
+    },
+    {
+      "cluster": "contractor_network_gap",
+      "total_findings": 18,
+      "transcript_count": 12,
+      "transcript_pct": 29,
+      "transcripts": [
+        "2025-11-27",
+        "2025-12-31",
+        "2026-01-13",
+        "2026-01-20",
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-02-05",
+        "2026-02-10",
+        "2026-02-11",
+        "2026-02-12"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251127-F04",
+          "tid": "2025-11-27",
+          "category": "proposed_fix",
+          "description": "Andrew proposes changing the website and outreach materials to lead with the all-in retail price rather than the base pr",
+          "client_context": "General \u2014 proposed as a systemic fix to the base-vs-all-in pricing communication problem"
+        },
+        {
+          "id": "T20251231-F06",
+          "tid": "2025-12-31",
+          "category": "contractor_objection",
+          "description": "Steve W (Golden State ADU), a California GC and tiny home contractor interested in becoming a Nestron dealer, repeatedly",
+          "client_context": "general"
+        },
+        {
+          "id": "T20260113-F08",
+          "tid": "2026-01-13",
+          "category": "proposed_fix",
+          "description": "Choco Toh proposed a last-resort fallback if real contractor quotes could not be obtained in time: use Angie's List and ",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260113-F10",
+          "tid": "2026-01-13",
+          "category": "proposed_fix",
+          "description": "Robert France and Choco Toh discussed the long-term goal of identifying reliable contractors per region, designating the",
+          "client_context": "general"
+        },
+        {
+          "id": "T20260120-F04",
+          "tid": "2026-01-20",
+          "category": "proposed_fix",
+          "description": "Robert France suggested researching national contractors that already have local subcontractor networks in place, as a w",
+          "client_context": "general"
+        }
+      ]
+    },
+    {
+      "cluster": "reference_system_gap",
+      "total_findings": 21,
+      "transcript_count": 11,
+      "transcript_pct": 27,
+      "transcripts": [
+        "2025-11-17",
+        "2025-11-19",
+        "2025-11-24",
+        "2025-11-25",
+        "2026-01-05",
+        "2026-01-09",
+        "2026-01-21",
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-27",
+        "2026-02-12"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251117-F05",
+          "tid": "2025-11-17",
+          "category": "proposed_fix",
+          "description": "Two Florida clients \u2014 one in Jacksonville and one in Tallahassee \u2014 have been identified as willing to show their units t",
+          "client_context": "Jacksonville and Tallahassee Florida clients \u2014 existing customers potentially usable as references"
+        },
+        {
+          "id": "T20251119-F01",
+          "tid": "2025-11-19",
+          "category": "knowledge_gap",
+          "description": "Lulu asked whether a 1031 like-kind exchange could apply to a Nestron unit purchase. Choco has not encountered this situ",
+          "client_context": "Lulu \u2014 prospect asking about tax strategy for unit purchase using 1031 exchange proceeds"
+        },
+        {
+          "id": "T20251124-F10",
+          "tid": "2025-11-24",
+          "category": "engineering_dependency",
+          "description": "Choco explains that when a patio or platform is built alongside the unit, the pier foundation is extended to the perimet",
+          "client_context": "General \u2014 raised in context of explaining how patio attachments affect foundation scope and cost"
+        },
+        {
+          "id": "T20251125-F01",
+          "tid": "2025-11-25",
+          "category": "knowledge_gap",
+          "description": "Choco confirms that Nestron does not have a standard R-value for insulation because they build to each county's specific",
+          "client_context": "General \u2014 R-value question arose in context of a client inquiry; applies to all units where insulation specification must be confirmed"
+        },
+        {
+          "id": "T20260105-F04",
+          "tid": "2026-01-05",
+          "category": "knowledge_gap",
+          "description": "The team lacked customers who had lived in a Nestron unit long enough to serve as credible references. Clients like Denn",
+          "client_context": "Dennis"
+        }
+      ]
+    },
+    {
+      "cluster": "chicken_and_egg",
+      "total_findings": 5,
+      "transcript_count": 5,
+      "transcript_pct": 12,
+      "transcripts": [
+        "2025-12-15",
+        "2025-12-15b",
+        "2026-01-28",
+        "2026-02-12",
+        "2026-02-24"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20251215-F10",
+          "tid": "2025-12-15",
+          "category": "proposed_fix",
+          "description": "Robert France identified that US clients expect to negotiate the full payment plan before sending any deposit. He propos",
+          "client_context": "general"
+        },
+        {
+          "id": "T20251215b-F11",
+          "tid": "2025-12-15b",
+          "category": "pain_point",
+          "description": "Robert France observed that US clients expect to negotiate payment terms before committing any money, even a refundable ",
+          "client_context": "general"
+        },
+        {
+          "id": "T20260128-F03",
+          "tid": "2026-01-28",
+          "category": "pain_point",
+          "description": "Augustine escalated by requesting site plans from contractors before committing to next payment. Robert France character",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260212-F04",
+          "tid": "2026-02-12",
+          "category": "knowledge_gap",
+          "description": "Contractors asking for pier specification details (diameter, depth, code requirements) could not be answered by Robert F",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260224-F06",
+          "tid": "2026-02-24",
+          "category": "pain_point",
+          "description": "Choco Toh identified a structural problem: contractors need plans, engineering specs, and permitting to quote accurately",
+          "client_context": "Augustine"
+        }
+      ]
+    },
+    {
+      "cluster": "site_prep_scope_definition",
+      "total_findings": 9,
+      "transcript_count": 4,
+      "transcript_pct": 10,
+      "transcripts": [
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-28",
+        "2026-01-29"
+      ],
+      "sample_findings": [
+        {
+          "id": "T20260122-F02",
+          "tid": "2026-01-22",
+          "category": "pain_point",
+          "description": "Robert France warned that presenting only an electrical quote to Augustine could mislead him about the total cost of all",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260122-F04",
+          "tid": "2026-01-22",
+          "category": "proposed_fix",
+          "description": "The team agreed to communicate an estimate of $12,000-$13,000 for all utilities to Augustine \u2014 highlighting the $6,500 e",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260122-F06",
+          "tid": "2026-01-22",
+          "category": "pain_point",
+          "description": "The team's contractor outreach had been limited to electrical contractors, leaving sewer, water, foundation, and craning",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260123-F03",
+          "tid": "2026-01-23",
+          "category": "proposed_fix",
+          "description": "Robert France asked Andrew Bushnell to expand the next contractor outreach to include sewer and foundation in addition t",
+          "client_context": "Augustine"
+        },
+        {
+          "id": "T20260123-F04",
+          "tid": "2026-01-23",
+          "category": "pain_point",
+          "description": "Andrew Bushnell revealed that all contractor contacts so far were limited to electrical specialists, because he had unde",
+          "client_context": "Augustine"
+        }
+      ]
+    }
+  ],
+  "client_context_distribution": {
+    "general": {
+      "total": 142,
+      "transcript_count": 35
+    },
+    "Augustine": {
+      "total": 93,
+      "transcript_count": 27
+    },
+    "Dennis": {
+      "total": 33,
+      "transcript_count": 16
+    },
+    "Himani": {
+      "total": 7,
+      "transcript_count": 4
+    },
+    "Francisco": {
+      "total": 6,
+      "transcript_count": 2
+    },
+    "Henry": {
+      "total": 5,
+      "transcript_count": 4
+    },
+    "Brian": {
+      "total": 4,
+      "transcript_count": 3
+    },
+    "Daniel": {
+      "total": 4,
+      "transcript_count": 1
+    },
+    "Satish": {
+      "total": 3,
+      "transcript_count": 1
+    },
+    "Yoshi": {
+      "total": 3,
+      "transcript_count": 2
+    },
+    "Anthony Rairo": {
+      "total": 2,
+      "transcript_count": 2
+    },
+    "Arun": {
+      "total": 2,
+      "transcript_count": 1
+    },
+    "Hermando": {
+      "total": 2,
+      "transcript_count": 1
+    },
+    "Gabriel \u2014 prospect with land; site prep requirements not yet assessed": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Anthony \u2014 prospect inquiring about full off-grid solar capability": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Anthony \u2014 off-grid solar inquiry; general principle applicable to all solar-equipped units": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Florida prospects generally \u2014 Choco explaining what Florida building authorities require": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Jacksonville and Tallahassee Florida clients \u2014 existing customers potentially usable as references": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Lulu \u2014 prospect asking about tax strategy for unit purchase using 1031 exchange proceeds": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Internal \u2014 Dialpad communication system issue affecting all prospect follow-up via SMS": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Zach \u2014 Georgia prospect with a budget that does not cover even the base price of a standard unit on an all-in basis": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Zach \u2014 Georgia prospect; ready unit in Georgia could reduce delivery timeline and potentially simplify logistics": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "James Perry": {
+      "total": 1,
+      "transcript_count": 1
+    },
+    "Vun": {
+      "total": 1,
+      "transcript_count": 1
+    }
+  }
+}

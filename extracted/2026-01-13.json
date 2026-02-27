@@ -1,0 +1,129 @@
+{
+  "transcript_id": "2026-01-13",
+  "transcript_date": "2026-01-13",
+  "transcript_filename": "Daily Client Discussion- Rob  - 2026_01_13 09_58 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260113-F01",
+      "category": "pain_point",
+      "subcategory": "contractor dropout before site visit",
+      "description": "One contractor (Ricaro) withdrew from bidding on the Augustine project without explanation on the day they were scheduled to visit, leaving the team short on quotes.",
+      "verbatim_quote": "one of them dropped out. Um, Ricaro for whatever. No, they just said um there's so we're withdrawing from consideration from this bid. They didn't really explain.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:06:02",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection"]
+    },
+    {
+      "id": "T20260113-F02",
+      "category": "pain_point",
+      "subcategory": "contractor non-response after initial contact",
+      "description": "Other contractors that had been contacted for the Augustine project had not responded. Andrew Bushnell had still not heard back from contractors who were supposed to visit.",
+      "verbatim_quote": "the others I still haven't heard from.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:06:02",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260113-F03",
+      "category": "knowledge_gap",
+      "subcategory": "no site prep quote available yet",
+      "description": "As of Jan 13, no cost numbers had been obtained for the Augustine project site prep. Quotes were urgently needed because Augustine's remaining payment and Robert France's commission depended on them.",
+      "verbatim_quote": "we really have to make sure we get some numbers in because this is what will affect when he's going to pay the rest of the payments.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:14:02",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260113-F04",
+      "category": "proposed_fix",
+      "subcategory": "contractor response deadline SOP",
+      "description": "Robert France proposed a process rule: if a contractor does not respond within three days, notify them that they must respond within that window or Nestron moves on, leveraging the promise of future volume work.",
+      "verbatim_quote": "I I think maybe we should have an think about also taking like an SOP with this like you know call four contractors they don't go back in three days like tell them like that you know that's that's the timeline you need we'll give them a lot of work if not then we're moving on",
+      "speaker": "Robert France",
+      "timestamp": "00:08:31",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260113-F05",
+      "category": "proposed_fix",
+      "subcategory": "parallel contractor scheduling",
+      "description": "Choco Toh proposed that even when contractors are already scheduled, additional contractors should be scheduled simultaneously to prevent delays when one drops out.",
+      "verbatim_quote": "moving forward let's not let's not wait even if we have someone scheduled just schedule them as soon as possible because like things like this might happen which we don't want it to happen.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:10:18",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260113-F06",
+      "category": "root_cause",
+      "subcategory": "contractor inconsistency in blue-collar trades",
+      "description": "Robert France and Choco Toh identified the systemic unreliability of small contractors as the underlying cause of delays — multiple contractors are needed because many will not follow through.",
+      "verbatim_quote": "And they not might they will happen. I mean you know this you know this joke it's crazy.",
+      "speaker": "Robert France",
+      "timestamp": "00:10:18",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260113-F07",
+      "category": "pricing_issue",
+      "subcategory": "informal electrical trenching cost estimate",
+      "description": "Andrew Bushnell shared an anecdotal data point: his father was quoted $700 for 30-35 feet of trenching in Vermont for a generator. Extrapolating to Augustine's ~350-foot run, this put the electrical trenching estimate under $10,000, which the team found encouraging.",
+      "verbatim_quote": "they quoted him like 700 bucks. So even and so anyway 700 times 10 will be under 10,000. So hopefully be and that's not too far from where Augustine is.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:12:56",
+      "client_context": "Augustine",
+      "confidence": "implied",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260113-F08",
+      "category": "proposed_fix",
+      "subcategory": "fallback cost estimation method",
+      "description": "Choco Toh proposed a last-resort fallback if real contractor quotes could not be obtained in time: use Angie's List and ChatGPT to estimate average costs by distance, then add a $1,000-$2,000 buffer to establish a cost ceiling for Augustine.",
+      "verbatim_quote": "I will rely on like NG ng list and also like chat GBD to kind of combine if this is the distance what's the average cost and like We kind of maybe add a thousand or two into it so that we kind of have a threshold to be what's high cost for them.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:12:56",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20260113-F09",
+      "category": "pain_point",
+      "subcategory": "delayed contractor quotes blocking client payment",
+      "description": "The inability to get contractor quotes was directly blocking Augustine's remaining payment and delaying commission for the Nestron team. The dependency chain from quotes to client payment to commission was explicitly stated.",
+      "verbatim_quote": "this is what will affect when he's going to pay the rest of the payments.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:14:02",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20260113-F10",
+      "category": "proposed_fix",
+      "subcategory": "dedicated Nestron contractor network",
+      "description": "Robert France and Choco Toh discussed the long-term goal of identifying reliable contractors per region, designating them as dedicated Nestron contractors, to eliminate the recurring problem of contractor unreliability.",
+      "verbatim_quote": "we find a good one, we make them a Nestron contractor and they do all the work for us on like on the West Coast and then we can rely on them in the long term.",
+      "speaker": "Robert France",
+      "timestamp": "00:11:08",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

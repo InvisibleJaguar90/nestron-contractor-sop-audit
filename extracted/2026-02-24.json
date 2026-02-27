@@ -1,0 +1,117 @@
+{
+  "transcript_id": "2026-02-24",
+  "transcript_date": "2026-02-24",
+  "transcript_filename": "Daily Client Discussion-Rob - 2026_02_24 09_56 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260224-F01",
+      "category": "pain_point",
+      "subcategory": "contractor coordination chaos — acknowledged at leadership level",
+      "description": "After returning from Chinese New Year holiday, Robert France escalated to Choco Toh that the contractor coordination process for two clients had consumed nearly as much time as all client-facing sales work, and explicitly requested an SOP for the transition from sales to site prep coordination.",
+      "verbatim_quote": "I I spent almost as much as time hunting contractors down for two clients than I did with all my rest of my clients yesterday or last week and just because it's back and contractors anyway. Sorry. Um so for Dennis contractor so bravo out there is out there and I mean again yeah this is just things like we need to control better",
+      "speaker": "Robert France",
+      "timestamp": "00:06:35",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "proposed_fix"]
+    },
+    {
+      "id": "T20260224-F02",
+      "category": "pricing_issue",
+      "subcategory": "Augustine site prep — first full quote at $44,000",
+      "description": "A contractor returned a full site prep quote for Augustine at approximately $44,000. The team considered this insane and suspected the contractor had not broken down the cost components. A second quote was needed and negotiations to reduce the cost were planned.",
+      "verbatim_quote": "for that particular contractor that uh like charges us 40 something,000. I think to be honest I think that's insane. I don't think the full wage itself would cost 33,000 alone.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:14:50",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection", "knowledge_gap"]
+    },
+    {
+      "id": "T20260224-F03",
+      "category": "knowledge_gap",
+      "subcategory": "site prep cost baseline — original 5K–10K estimate no longer credible",
+      "description": "The $44,000 Augustine quote and the higher-than-expected Dennis contractor quotes both confirmed that the $5,000–$10,000 site prep cost range Nestron had been communicating to clients was significantly underestimating real costs, particularly for non-Florida states.",
+      "verbatim_quote": "Dennis is hoping 5 to 10K",
+      "speaker": "Robert France",
+      "timestamp": "00:07:26",
+      "client_context": "Dennis",
+      "confidence": "implied",
+      "related_categories": ["pricing_issue", "pain_point"]
+    },
+    {
+      "id": "T20260224-F04",
+      "category": "engineering_dependency",
+      "subcategory": "contractor asking about plans and permitting status upfront",
+      "description": "Augustine's contractor confirmed he had visited the property but had done nothing because client was absent. He also asked whether permitting was already done with the county — flagging that all contractors are now expecting pre-existing permits before quoting.",
+      "verbatim_quote": "a lot of people are asking me about, 'Okay, like, do you have the plans? Do you have do you have the permitting already done with the county?' All of them are expecting that, by the way.",
+      "speaker": "Robert France",
+      "timestamp": "00:09:21",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty", "contractor_objection"]
+    },
+    {
+      "id": "T20260224-F05",
+      "category": "permitting_uncertainty",
+      "subcategory": "county may require separate sewer line — confirmed risk",
+      "description": "The AP Plumbing contractor visiting Augustine's site confirmed he would contact the county first to determine whether connecting the sewer extension to the main house is even legal at the distance involved, creating a potential permitting blocker.",
+      "verbatim_quote": "he's like, 'Will the county allow this?' Because sometimes the county will make you do a a separate if it's far if it's like too far uh for the sewer, the county will make you do it like a separate sewer line instead of connecting to the house, which costs a lot more money.",
+      "speaker": "Robert France",
+      "timestamp": "00:09:21",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20260224-F06",
+      "category": "pain_point",
+      "subcategory": "pre-down-payment site prep creates knowledge gap — chicken-and-egg problem",
+      "description": "Choco Toh identified a structural problem: contractors need plans, engineering specs, and permitting to quote accurately, but those only become available after the client makes a down payment to trigger the engineering and permitting process. This creates a catch-22 where contractors cannot give accurate quotes before money is received.",
+      "verbatim_quote": "most contractors they'll be asking for a lot of things that currently we may not have them yet because it is at a stage whereby we haven't start the plan reviews with the architects and the engineers and after we have that done basically we will have everything in place and the The reason why we haven't have this done is because Augustine haven't moved forward to the next step which is making that down payment",
+      "speaker": "Choco Toh",
+      "timestamp": "00:12:51",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency", "root_cause"]
+    },
+    {
+      "id": "T20260224-F07",
+      "category": "contractor_objection",
+      "subcategory": "Augustine contractor did nothing on site visit — client absent",
+      "description": "The contractor (AP Plumbing / Justin) had visited Augustine's vacation property but did not take any measurements or do any assessment because Augustine was not there. This wasted a site visit and further delayed the quote process.",
+      "verbatim_quote": "Uh finally got hold of the project manager on Thursday and he's like, 'Yeah, he wasn't there, so I didn't do anything.'",
+      "speaker": "Robert France",
+      "timestamp": "00:08:31",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260224-F08",
+      "category": "proposed_fix",
+      "subcategory": "Bravo Group as all-in-one site prep contractor for Dennis",
+      "description": "Bravo Group confirmed they could handle all of Dennis's site prep including plans, permitting, utility extension, trenching, craning, and concrete. A quote was expected within a day or two, positioning Bravo as a model for single-vendor site prep coordination.",
+      "verbatim_quote": "for Dennis, we should have a quote from Bravo and they can handle everything per including plans, permitting, everything. Uh, utility, extension, trench, craning, uh, concrete, everything.",
+      "speaker": "Robert France",
+      "timestamp": "00:07:26",
+      "client_context": "Dennis",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260224-F09",
+      "category": "pain_point",
+      "subcategory": "Augustine quote — only one high quote received, negotiation needed",
+      "description": "After weeks of contractor outreach, Nestron had received only one full site prep quote for Augustine ($44,000+), which the team believed was inflated. Additional plumbers were being called to get competitive quotes, and negotiation on the existing quote was planned.",
+      "verbatim_quote": "I I just, you know, I guess we do have one quote if you guys may may I was thinking that's just too high and we're going to move on, but maybe you guys can negotiate it down.",
+      "speaker": "Robert France",
+      "timestamp": "00:15:39",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    }
+  ]
+}

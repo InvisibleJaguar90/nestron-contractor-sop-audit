@@ -1,0 +1,81 @@
+{
+  "transcript_id": "2025-12-08",
+  "transcript_date": "2025-12-08",
+  "transcript_filename": "Daily Client Discussion - 2025_12_08 10_21 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Choco Toh", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20251208-F01",
+      "category": "permitting_uncertainty",
+      "subcategory": "nine units lack permitting paperwork — core sales blocker",
+      "description": "The nine existing Nestron units built to US building code are confirmed as lacking permitting paperwork. This is described as the biggest challenge for selling the inventory. The team is targeting buyers exempt from permitting requirements.",
+      "verbatim_quote": "there isn't really the paperwork. I think I mentioned this before the paperwork to go through the permitting process, right? So the so-called permitting issue on the nine units is actually our biggest challenge.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:05:50",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "pain_point"]
+    },
+    {
+      "id": "T20251208-F02",
+      "category": "permitting_uncertainty",
+      "subcategory": "no-permit county research — county-by-county targeting strategy",
+      "description": "Strategy to sell nine unpermitted units includes targeting counties in California, Nevada, Arizona, and Texas that do not require permitting. Research to identify exact qualifying counties had not yet been completed as of this date.",
+      "verbatim_quote": "The second group is really those counties that does not require permitting. We know there's a bunch of them uh surrounding Kabazon itself uh and also neighboring states like Nevada and Arizona. But we have to do our in-depth research to know like which exact county is uh",
+      "speaker": "Choco Toh",
+      "timestamp": "00:07:03",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251208-F03",
+      "category": "engineering_dependency",
+      "subcategory": "crane required for unit relocation at Morongo",
+      "description": "Moving the Morongo showroom unit to a new site requires a crane. This was confirmed in discussion about finding a new showroom location.",
+      "verbatim_quote": "To for them to move it, do do they need a crane? Yes.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "00:04:57",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251208-F04",
+      "category": "knowledge_gap",
+      "subcategory": "Monica permitting information — outstanding dependency",
+      "description": "Robert was blocked from reaching out to a client because he was waiting for permitting information from Monica. He stated he would not contact the client until that information arrived.",
+      "verbatim_quote": "And then I'm waiting on the Monica information for the permitting. Just those two. And I'm not I'm just the next the only reason I brought them up is then my next reach point is that action item to bring that information to them. And I'm not going to reach out until we have that information because they would just ask where is this.",
+      "speaker": "Robert France",
+      "timestamp": "00:20:41",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20251208-F05",
+      "category": "proposed_fix",
+      "subcategory": "contractor outreach timing — post-deposit process",
+      "description": "After Augustine's deposit is received, the team's process is to reach out to a contractor and an architect to confirm the build. Robert acknowledged this is a step outside his control that could affect timeline.",
+      "verbatim_quote": "one thing to consider but I don't think you need to let him know yet. It's just between us. Uh, just so we are aligned. We will need time to like reach out to contractor on confirming that code... And the architect.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:18:10",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20251208-F06",
+      "category": "knowledge_gap",
+      "subcategory": "stacking — municipal height limits not surfaced during sales",
+      "description": "Stacking height limits are determined by municipal residential codes, not Nestron. Sales rep raised stacking as a question from a client call (Anthony), and was not aware of the code dependency. Information needed to be relayed from internal product knowledge to the sales rep.",
+      "verbatim_quote": "Technically, we can stack uh like from anywhere from one level to 100 level. But then how high can we stack doesn't depend on us. It depends on what the municipal allows for that area.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:23:47",
+      "client_context": "Anthony Rairo",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    }
+  ]
+}

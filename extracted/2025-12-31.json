@@ -1,0 +1,93 @@
+{
+  "transcript_id": "2025-12-31",
+  "transcript_date": "2025-12-31",
+  "transcript_filename": "Daily Client Discussion (Last one for 2025!!) - 2025_12_31 08_54 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20251231-F01",
+      "category": "knowledge_gap",
+      "subcategory": "Canada CSA certification block not communicated to sales",
+      "description": "The salesperson (Robert France) was unaware that Canadian clients cannot be offered the new upgraded L2 model because the CSA approval on file is for the previous L2 version. Updating the CSA certification for the new model takes approximately one year. This information was not in the sales team's working knowledge and only surfaced on the call when Choco Toh reviewed the client's form.",
+      "verbatim_quote": "the model that we submitted for CSA is like a previous model and then uh because the whole process to get CSA approval is quite lengthy. That's why for Canada clients, we cannot offer them like the new L2 just because if you want to do like the model update for L2 in CSA's like own system, it would take us probably like another whole year before we can get it done.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:06:21",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty", "engineering_dependency"]
+    },
+    {
+      "id": "T20251231-F02",
+      "category": "pricing_issue",
+      "subcategory": "Canada market pricing premium unknown to sales",
+      "description": "Canadian clients are charged 15–20% more than US clients due to three mandatory CSA inspector visits from Canada to the factory, plus a 13% tax. The salesperson had already been quoting the Canadian client in rough US pricing and was not aware of the premium or the tax bracket until this call.",
+      "verbatim_quote": "for Canadian pricing quote um it's like around if I'm not mistaken 15 to 20% higher than the states just because of how tedious the whole process is for Canada.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:07:23",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    },
+    {
+      "id": "T20251231-F03",
+      "category": "knowledge_gap",
+      "subcategory": "Canada pricing deck and code not in shared sales drive",
+      "description": "The Canada-specific L2 information deck and Canada regulatory code were not stored in the shared sales drive. Choco Toh acknowledged this directly, attributing it to the low frequency of Canadian clients. The salesperson had no access to these resources before the call.",
+      "verbatim_quote": "I will send you over the L2 information deck for Canada and you can send that to him.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:07:23",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20251231-F04",
+      "category": "engineering_dependency",
+      "subcategory": "crane access constrained by tall trees on client property",
+      "description": "A Canadian client's (Vou) site has tall trees approximately 40 feet high surrounding the intended placement area. The team discussed modular crane options as a workaround — including driving to the nearest access limit point, unloading the crane, and building a temporary crane to place the unit. Tree height information is needed before a firm placement and craning proposal can be provided.",
+      "verbatim_quote": "there are cranes that is like modular. So like let's say if uh we need to print something into this side and then this part is not wide enough for the crane to drive through. Uh there are some options whereby the craning company would like drive to like the the nearest limit point and then they would unload the crane, build like a temporary crane here and then crane the whole thing in.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:10:20",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20251231-F05",
+      "category": "pricing_issue",
+      "subcategory": "no wholesale dealer pricing structure available",
+      "description": "A California contractor (Steve W, Golden State ADU) wants to become a dealer and repeatedly asked for a wholesale price. Nestron does not have a wholesale price tier — the dealership program was cancelled. The closest available option is an affiliate commission structure. The mismatch between what contractor-dealers expect and what Nestron can offer creates a recurring sales friction point.",
+      "verbatim_quote": "we kind of cancelled the whole dealership program since that is not like the main goal for us anymore.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:21:50",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["contractor_objection", "root_cause"]
+    },
+    {
+      "id": "T20251231-F06",
+      "category": "contractor_objection",
+      "subcategory": "contractor-dealer demands wholesale pricing Nestron cannot provide",
+      "description": "Steve W (Golden State ADU), a California GC and tiny home contractor interested in becoming a Nestron dealer, repeatedly pressed for a wholesale price. Robert France explained that without a true wholesale tier, any dealer could see clients go directly to Nestron online for $50,000 less, undermining the dealer's margin. The contractor's expectation could not be met with the current pricing structure.",
+      "verbatim_quote": "he knows that they could just go online and buy it for for 70 grand, right? Yes, there's savings in shipping and timing, but not or or 80 grand all in, right? But not but like for 50 grand, people will wait a couple more months to save 50 grand, right?",
+      "speaker": "Robert France",
+      "timestamp": "00:19:50",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251231-F07",
+      "category": "pain_point",
+      "subcategory": "multi-unit community project site not yet secured",
+      "description": "Client James Perry (North Carolina) plans to purchase 5 units for a student housing community near Raleigh but does not yet have land secured. He is pursuing financing and plans to purchase land in summer 2026. Robert France asked Choco Toh to evaluate a candidate property for unit capacity, creating a site planning dependency before the sales process can advance.",
+      "verbatim_quote": "he doesn't have the land yet and he would be purchasing in in summer 2026.",
+      "speaker": "Robert France",
+      "timestamp": "00:30:57",
+      "client_context": "James Perry",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "engineering_dependency"]
+    }
+  ]
+}

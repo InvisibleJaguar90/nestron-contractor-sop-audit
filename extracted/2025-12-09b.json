@@ -1,0 +1,117 @@
+{
+  "transcript_id": "2025-12-09b",
+  "transcript_date": "2025-12-09",
+  "transcript_filename": "Daily Client Discussion - 2025_12_09 09_56 GMT+08_00 - Notes by Gemini (1).md",
+  "format": "raw",
+  "participants": ["Robert France", "Choco Toh", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20251209b-F01",
+      "category": "pricing_issue",
+      "subcategory": "off-grid unit budget mismatch — solar cost alone exceeds client budget",
+      "description": "Client Francisco required self-sufficient off-grid units at $40,000 each. Choco noted that solar components alone in the US cost $20,000–$30,000 without water systems, making the budget impossible to meet regardless of the unit manufacturer.",
+      "verbatim_quote": "if you are looking for a fully offgrid system only in in the states like the solar would already cost like 20 30,000 and that's without the water.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:18:29",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pain_point"]
+    },
+    {
+      "id": "T20251209b-F02",
+      "category": "knowledge_gap",
+      "subcategory": "minimum build lead time — 3-month industry floor",
+      "description": "Sales rep asked Choco what the minimum lead time is across all manufacturers. Choco confirmed 3 months is the bare minimum for any new build from scratch, including competitors and container homes — unless purchasing pre-built inventory.",
+      "verbatim_quote": "Yeah. I think at least 3 months is fair... Yeah. Yeah. Like even if it's a container home, uh unless it's like a readym made container that they can bring bring it off the inventory right away... But if it's like building something from scratch, 3 months is like the bare minimum.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:17:33",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251209b-F03",
+      "category": "pain_point",
+      "subcategory": "inventory units not configured for off-grid — sales dead end",
+      "description": "Morongo inventory units cannot support self-sufficiency (no solar, no battery packs). Any customization to make them off-grid would push the price far past the client's budget. The lead was abandoned.",
+      "verbatim_quote": "we do have some units inventory in Morang Morango Casino uh but they are um uh not built for self-sufficiency and and and with solar um or or whatever or battery packs I guess because solar wouldn't be an option there would be some customizability to that which would drive the price up you know way past their way past their budget.",
+      "speaker": "Robert France",
+      "timestamp": "00:16:23",
+      "client_context": "Francisco",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "engineering_dependency"]
+    },
+    {
+      "id": "T20251209b-F04",
+      "category": "pricing_issue",
+      "subcategory": "all-in project estimate including site prep and craning — Yoshi project",
+      "description": "For Yoshi's project (2 stacked units + 1 ground unit, $370K all-in hard budget), Choco estimated total build at roughly $350K including shipping, design fees, and add-ons, leaving room for foundation prep, craning, and installation at $10K–$15K.",
+      "verbatim_quote": "And that leaves us some for like foundation prep, craning and and all that.",
+      "speaker": "Robert France",
+      "timestamp": "00:48:09",
+      "client_context": "Yoshi",
+      "confidence": "implied",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20251209b-F05",
+      "category": "engineering_dependency",
+      "subcategory": "custom stacking design fee — $30K minimum per connection",
+      "description": "Choco estimated that connecting stacked units and adding an upstairs platform requires approximately $30K per structural element (connection, platform), with the full build around $90K on top of unit costs.",
+      "verbatim_quote": "I am just assuming maybe to like connect everything we need another 30k and then another 30k for like an upstairs platform or something.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:48:09",
+      "client_context": "Yoshi",
+      "confidence": "implied",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251209b-F06",
+      "category": "permitting_uncertainty",
+      "subcategory": "county-specific insulation material requirement — New York State",
+      "description": "Henry Neely's project in Leeds, New York raised the question of which insulation material applies. Choco requested the client's address because insulation material requirements vary by state/county location.",
+      "verbatim_quote": "send me his address and that question because it will play a difference in the insulation material.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:55:48",
+      "client_context": "Henry",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency", "knowledge_gap"]
+    },
+    {
+      "id": "T20251209b-F07",
+      "category": "knowledge_gap",
+      "subcategory": "vent type specifications — technical product question",
+      "description": "Client Henry Neely asked what kind of vents are used in the units. Robert could not answer the question and needed Choco to provide the information.",
+      "verbatim_quote": "The only one on the unit is he wanted to know what kind of vents we use.",
+      "speaker": "Robert France",
+      "timestamp": "00:54:46",
+      "client_context": "Henry",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20251209b-F08",
+      "category": "pain_point",
+      "subcategory": "Dialpad flagged as fraudulent — sales calling tool lost",
+      "description": "Dialpad terminated Nestron's account, flagging it as fraudulent with no customer service pathway available. The team had to switch services and anticipated a one-month ramp-up for a replacement.",
+      "verbatim_quote": "Dialpad is is over. They like they've flagged us as fraudulent and there seems to be uh no no pathway to reaching their customer service to discuss this.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "01:02:05",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    },
+    {
+      "id": "T20251209b-F09",
+      "category": "root_cause",
+      "subcategory": "Dialpad flagged — multiple international ISP logins",
+      "description": "Andrew attributed the Dialpad fraud flag to multiple team members logging in from different international ISPs simultaneously. He proposed a more streamlined setup for any future calling service.",
+      "verbatim_quote": "we had like, you know, four or five different people logging in from all sorts of different international ISPs. I'm sure that was the reason for the flagging. So, try to be a little more streamlined in our setup next time.",
+      "speaker": "Andrew Bushnell",
+      "timestamp": "01:03:43",
+      "client_context": "general",
+      "confidence": "implied",
+      "related_categories": ["pain_point"]
+    }
+  ]
+}

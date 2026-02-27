@@ -1,0 +1,81 @@
+{
+  "transcript_id": "2025-12-19",
+  "transcript_date": "2025-12-19",
+  "transcript_filename": "Daily Client Discussion - 2025_12_19 09_24 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20251219-F01",
+      "category": "permitting_uncertainty",
+      "subcategory": "dual coastal setback requirements unresolved",
+      "description": "The ADU placement for Augustine's Lake Ontario property must account for two potentially overlapping setback rules: the Lake Ontario coastal line setback and a separate New York State coastal rule requirement. The New York State requirement amount is unknown, creating uncertainty about how close to the lake the unit can legally be placed.",
+      "verbatim_quote": "there might be another set of requirement from the New York state coal rule itself. Uh we have to find out how much is that.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:01:36",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "engineering_dependency"]
+    },
+    {
+      "id": "T20251219-F02",
+      "category": "knowledge_gap",
+      "subcategory": "ADU placement distance not yet confirmed",
+      "description": "The team does not yet have a confirmed ADU placement distance for Augustine's site. They are targeting 400–450 ft from the main house as a working estimate, pending resolution of the New York State coastal rule. The client wants the unit as close to the lake as safely possible, but the regulatory floor is unknown.",
+      "verbatim_quote": "So the safest actually is just to place the ADU at a 355 ft area.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:02:38",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20251219-F03",
+      "category": "proposed_fix",
+      "subcategory": "quote range targeting for utility extension",
+      "description": "Robert France proposes getting contractor quotes for the utility run at 400–450 ft from the main house as the working range, rather than waiting for a single confirmed distance. This is offered as a way to move forward on pricing despite unresolved regulatory setback.",
+      "verbatim_quote": "I would say let's get let's get let's get quotes for four, you know, four to Yeah. four to 450 of of extension from the main house.",
+      "speaker": "Robert France",
+      "timestamp": "00:03:36",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue"]
+    },
+    {
+      "id": "T20251219-F04",
+      "category": "root_cause",
+      "subcategory": "contractor site visits required before quotes",
+      "description": "To obtain contractor quotes for Augustine's site prep, multiple rounds of on-site contractor visits are required. This introduces lead time and logistics overhead before pricing can be validated — a structural dependency in the quoting process.",
+      "verbatim_quote": "we probably have to send people over like a few rounds of people over to kind of have a look on site to get the quotes.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:05:52",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point", "knowledge_gap"]
+    },
+    {
+      "id": "T20251219-F05",
+      "category": "pain_point",
+      "subcategory": "site prep cost unknown while deposit is refundable",
+      "description": "Augustine's deposit is technically still refundable if site prep costs come in over budget. The Nestron director raised the idea of beginning architectural drawings to reduce the perceived ease of refund. The team is navigating client commitment risk before contractor quotes are in hand.",
+      "verbatim_quote": "the deposit right now is still technically refundable if we if it like if it's like over budget, right? So the director is asking like should we use some other ways to make it look like it's not refundable or it makes him feel like he doesn't want to refund anymore.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:24:09",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pricing_issue", "root_cause"]
+    },
+    {
+      "id": "T20251219-F06",
+      "category": "pain_point",
+      "subcategory": "site prep unknown resolved by client action",
+      "description": "Augustine unexpectedly cleared most of the trees on his property — a site condition the team had not anticipated would be resolved. This was treated as very good news, implying tree clearing had been an untracked site prep concern.",
+      "verbatim_quote": "one like I think it's a very very good news for us is that he cleared off all the trees in his property which we were not expecting to be honest.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:05:11",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    }
+  ]
+}

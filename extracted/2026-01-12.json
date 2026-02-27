@@ -1,0 +1,81 @@
+{
+  "transcript_id": "2026-01-12",
+  "transcript_date": "2026-01-12",
+  "transcript_filename": "Daily Client Discussion - 2026_01_12 09_54 GMT+08_00 - Notes by Gemini.md",
+  "format": "raw",
+  "participants": ["Robert France", "Andrew Bushnell", "Choco Toh"],
+  "findings": [
+    {
+      "id": "T20260112-F01",
+      "category": "engineering_dependency",
+      "subcategory": "amperage spec confirmation",
+      "description": "The team confirmed the required electrical service size for the Augustine project is 200 amps. Andrew Bushnell acknowledged receiving and transmitting this specification to contractors.",
+      "verbatim_quote": "And you got the ampage, right? 200. 200. Yeah, I saw that. Perfect. Good deal. Transmitted that message.",
+      "speaker": "Multiple",
+      "timestamp": "00:31:00",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": []
+    },
+    {
+      "id": "T20260112-F02",
+      "category": "pain_point",
+      "subcategory": "contractor follow-up discipline",
+      "description": "Choco Toh flagged that after contractors visit a site, the team must actively follow up to confirm whether the visit actually occurred, because contractors do not reliably report back on their own.",
+      "verbatim_quote": "Make sure you follow up closely with all the contractors like after they visit you have to confirm if they drop by.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:31:54",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["proposed_fix"]
+    },
+    {
+      "id": "T20260112-F03",
+      "category": "root_cause",
+      "subcategory": "contractor responsiveness in construction industry",
+      "description": "Robert France observed from his 15 years in construction-adjacent industries that contractors in the US, especially small ones, frequently do not follow up, and the team must take the initiative to chase them.",
+      "verbatim_quote": "Contractors in the Yeah. Yeah. They don't have the best followup in the states for sure, especially in construction.",
+      "speaker": "Robert France",
+      "timestamp": "00:31:54",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260112-F04",
+      "category": "proposed_fix",
+      "subcategory": "proactive contractor follow-up SOP",
+      "description": "Choco Toh proposed that Nestron must take initiative on contractor follow-up rather than waiting for contractors to report back after site visits.",
+      "verbatim_quote": "So we have to take the initiative from our end.",
+      "speaker": "Choco Toh",
+      "timestamp": "00:31:54",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260112-F05",
+      "category": "knowledge_gap",
+      "subcategory": "contractor visit confirmation status",
+      "description": "As of Jan 12, no contractor had yet gone to the Augustine site. Numbers (quotes) were not yet available. Andrew Bushnell had contractors scheduled to go out that week.",
+      "verbatim_quote": "Have anyone gone? Um, it's not no numbers as of today.",
+      "speaker": "Multiple",
+      "timestamp": "00:31:00",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260112-F06",
+      "category": "permitting_uncertainty",
+      "subcategory": "zoning and permitting research for new client",
+      "description": "Choco Toh was working on reviewing Atlanta zip codes for a client (Hermono) to determine ADU zoning and permitting conditions, with the instruction to pick one zip code and provide a brief overview of zoning and permitting.",
+      "verbatim_quote": "just do it for one of those zip codes and and you know just a brief overview of the zoning and permitting like you do and I think that's the next step for them",
+      "speaker": "Robert France",
+      "timestamp": "00:32:52",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap"]
+    }
+  ]
+}

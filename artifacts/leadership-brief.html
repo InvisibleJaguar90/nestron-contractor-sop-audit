@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nestron — Contractor SOP Improvements</title>
+  <style>
+    @page { size: A4 landscape; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #CBD5E1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: #1E293B; }
+
+    /* ── Slide shell ── */
+    .slide { width: 297mm; height: 210mm; overflow: hidden; page-break-after: always; break-after: page;
+      background: #fff; display: flex; flex-direction: column; position: relative; margin: 0 auto 28px; }
+    .slide:last-child { page-break-after: auto; break-after: auto; margin-bottom: 0; }
+    @media print { html, body { background: #fff; margin: 0; padding: 0; } .slide { margin: 0; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+    /* ── Top bars ── */
+    .bar { height: 10mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 12mm; background: #1D5BA0; }
+    .bar.teal  { background: #0D7169; }
+    .bar.amber { background: #B86022; }
+    .bar-brand { font-size: 11px; font-weight: 700; color: rgba(255,255,255,.9); letter-spacing: 1.8px; text-transform: uppercase; }
+    .bar-divider { width: 1px; height: 12px; background: rgba(255,255,255,.2); margin: 0 5mm; }
+    .bar-section { font-size: 9px; color: rgba(255,255,255,.5); letter-spacing: 1px; text-transform: uppercase; }
+    .bar-right { margin-left: auto; font-size: 9px; color: rgba(255,255,255,.3); }
+
+    /* ── Body ── */
+    .body { flex: 1; padding: 7mm 12mm 5mm; display: flex; flex-direction: column; overflow: hidden; }
+
+    /* ── Footer ── */
+    .foot { height: 7mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 12mm;
+      border-top: 1px solid #E2E8F0; background: #F8FAFC; }
+    .foot .fl { font-size: 8px; color: #94A3B8; }
+    .foot .fr { margin-left: auto; font-size: 8px; color: #94A3B8; }
+
+    /* ── Typography ── */
+    .slide-title   { font-size: 21px; font-weight: 700; color: #1E293B; line-height: 1.2; }
+    .slide-sub     { font-size: 12px; color: #64748B; margin-top: 2mm; line-height: 1.5; }
+    .body-text     { font-size: 12.5px; color: #374151; line-height: 1.55; }
+    .label         { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; }
+
+    /* ── Columns ── */
+    .cols   { display: flex; gap: 7mm; flex: 1; margin-top: 4mm; }
+    .col    { flex: 1; display: flex; flex-direction: column; gap: 4mm; }
+    .col-55 { flex: 1.2; }
+    .col-45 { flex: .85; }
+
+    /* ── Callout boxes ── */
+    .box { border-radius: 5px; padding: 4mm 5mm; }
+    .box-blue   { background: #EFF6FF; border: 1.5px solid #BFDBFE; }
+    .box-teal   { background: #F0FDFA; border: 1.5px solid #6EE7E7; }
+    .box-amber  { background: #FFFBEB; border: 1.5px solid #FDE68A; }
+    .box-red    { background: #FEF2F2; border: 1.5px solid #FECACA; }
+    .box-gray   { background: #F8FAFC; border: 1.5px solid #E2E8F0; }
+    .box-green  { background: #F0FDF4; border: 1.5px solid #86EFAC; }
+    .box-navy   { background: #EFF6FF; border: 1.5px solid #93C5FD; }
+    .box-title  { font-size: 10.5px; font-weight: 700; color: #1E293B; margin-bottom: 2mm; text-transform: uppercase; letter-spacing: .5px; }
+    .box-text   { font-size: 12px; color: #374151; line-height: 1.5; }
+
+    /* ── Tables ── */
+    table { width: 100%; border-collapse: collapse; }
+    th  { background: #1D5BA0; color: #fff; padding: 2.5mm 3mm; text-align: left; font-size: 10px; font-weight: 600; letter-spacing: .3px; }
+    td  { padding: 2mm 3mm; font-size: 12px; color: #374151; border-bottom: 1px solid #E2E8F0; vertical-align: top; line-height: 1.45; }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #F8FAFC; }
+    .td-alert { background: #FEF2F2 !important; color: #B91C1C; font-weight: 600; }
+    .td-ok    { color: #166534; font-weight: 600; }
+    .td-bold  { font-weight: 600; color: #1E293B; }
+
+    /* ── Gate rule ── */
+    .gate { background: #FEFCE8; border: 1.5px solid #FDE047; border-radius: 4px; padding: 3mm 4mm; }
+    .gate .label { color: #854D0E; margin-bottom: 1.5mm; display: block; }
+    .gate-text { font-size: 12px; color: #713F12; line-height: 1.5; }
+
+    /* ── Next step ── */
+    .next-step { background: #F0FDFA; border: 1.5px solid #5EEAD4; border-radius: 4px; padding: 3mm 4mm; }
+    .next-step .label { color: #0D6B63; margin-bottom: 1mm; display: block; }
+    .next-step-text { font-size: 12px; color: #134E4A; }
+
+    /* ── Owner bar ── */
+    .owner-bar { background: #F8FAFC; border-left: 3px solid #94A3B8; padding: 2.5mm 3.5mm; border-radius: 0 4px 4px 0; }
+    .owner-bar p { font-size: 11.5px; color: #475569; line-height: 1.4; }
+
+    /* ── Before / After lists ── */
+    .ba-head { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px;
+      padding: 1.5mm 3mm; border-radius: 3px; margin-bottom: 2mm; display: block; }
+    .ba-before { background: #FEF2F2; color: #B91C1C; }
+    .ba-after  { background: #F0FDF4; color: #166534; }
+    .ba-list { list-style: none; display: flex; flex-direction: column; gap: 1.5mm; }
+    .ba-list li { font-size: 12px; color: #374151; padding-left: 4.5mm; position: relative; line-height: 1.45; }
+    .ba-list li::before { content: "•"; position: absolute; left: 0; color: #94A3B8; }
+
+    /* ── Numbered implementation list ── */
+    .impl-list { list-style: none; display: flex; flex-direction: column; gap: 2.5mm; }
+    .impl-list li { display: flex; gap: 3mm; font-size: 12px; color: #374151; line-height: 1.5; }
+    .impl-list li .n { min-width: 5.5mm; height: 5.5mm; background: #1D5BA0; color: #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; font-size: 9.5px; font-weight: 700; flex-shrink: 0; margin-top: 1mm; }
+
+    /* ── Rollout timeline ── */
+    .rollout { display: flex; flex-direction: column; gap: 2.5mm; }
+    .rollout-row { display: flex; gap: 3mm; align-items: flex-start; }
+    .rollout-dot { width: 3mm; height: 3mm; border-radius: 50%; background: #1D5BA0; flex-shrink: 0; margin-top: 2.5mm; }
+    .rollout-text { font-size: 12px; color: #374151; line-height: 1.5; }
+    .rollout-text strong { color: #1D5BA0; }
+
+    /* ── Section break slides ── */
+    .sect-slide { flex-direction: column; }
+    .sect-bar   { height: 10mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 12mm; background: rgba(0,0,0,.15); }
+    .sect-bar span { font-size: 9px; color: rgba(255,255,255,.4); letter-spacing: 1px; text-transform: uppercase; }
+    .sect-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; position: relative; overflow: hidden; padding: 0 20mm; }
+    .ghost { position: absolute; font-size: 130px; font-weight: 900; color: rgba(255,255,255,.05);
+      letter-spacing: -4px; user-select: none; top: 50%; left: 50%; transform: translate(-50%,-50%); white-space: nowrap; }
+    .sect-eyebrow { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; color: rgba(255,255,255,.5); margin-bottom: 4mm; }
+    .sect-title  { font-size: 30px; font-weight: 700; color: #fff; margin-bottom: 5mm; line-height: 1.2; }
+    .sect-desc   { font-size: 13px; color: rgba(255,255,255,.7); line-height: 1.65; max-width: 165mm; margin: 0 auto 6mm; }
+    .sect-chips  { display: flex; gap: 3mm; justify-content: center; flex-wrap: wrap; }
+    .chip { font-size: 9.5px; color: rgba(255,255,255,.65); background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2); border-radius: 20px; padding: 1.5mm 4mm; }
+    .sect-foot { height: 7mm; flex-shrink: 0; display: flex; align-items: center; padding: 0 12mm; background: rgba(0,0,0,.12); }
+    .sect-foot span { font-size: 8px; color: rgba(255,255,255,.25); }
+
+    /* ── Cover ── */
+    .cover-body  { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 14mm; }
+    .cover-title { font-size: 33px; font-weight: 800; color: #1E293B; line-height: 1.15; margin-bottom: 2mm; }
+    .cover-sub   { font-size: 13px; color: #64748B; margin-bottom: 5mm; }
+    .cover-desc  { font-size: 13px; color: #475569; line-height: 1.65; max-width: 210mm; margin-bottom: 7mm; border-left: 3px solid #BFDBFE; padding-left: 4mm; }
+    .stats-row   { display: flex; gap: 5mm; }
+    .stat-box    { background: #EFF6FF; border: 1.5px solid #BFDBFE; border-radius: 6px; padding: 4mm 5mm; flex: 1; }
+    .stat-num    { font-size: 30px; font-weight: 800; color: #1D4ED8; line-height: 1; }
+    .stat-label  { font-size: 11.5px; color: #475569; margin-top: 1.5mm; line-height: 1.4; }
+
+    /* ── Flow diagram (slide 5) ── */
+    .flow-wrap { display: flex; gap: 8mm; flex: 1; margin-top: 3mm; }
+    .flow-col  { flex: 1; display: flex; flex-direction: column; }
+    .flow-step { display: flex; align-items: flex-start; gap: 3mm; padding: 3mm 4mm; border-radius: 5px; }
+    .flow-step.s-blue   { background: #EFF6FF; border-left: 3px solid #60A5FA; }
+    .flow-step.s-orange { background: #FFFBEB; border-left: 3px solid #FBBF24; }
+    .flow-step.s-red    { background: #FEF2F2; border-left: 3px solid #F87171; }
+    .step-circle { min-width: 7mm; height: 7mm; border-radius: 50%; display: flex; align-items: center;
+      justify-content: center; font-size: 11px; font-weight: 800; flex-shrink: 0; margin-top: .5mm; }
+    .s-blue   .step-circle { background: #3B82F6; color: #fff; }
+    .s-orange .step-circle { background: #F59E0B; color: #fff; }
+    .s-red    .step-circle { background: #EF4444; color: #fff; }
+    .step-text { font-size: 12.5px; color: #1E293B; line-height: 1.4; font-weight: 500; }
+    .flow-arr { text-align: center; font-size: 20px; color: #CBD5E1; line-height: 1; padding: 1.5mm 0; }
+    .loop-box { background: #F8FAFC; border: 2px dashed #94A3B8; border-radius: 5px; padding: 3mm 4mm;
+      display: flex; align-items: center; gap: 3mm; margin-top: auto; }
+    .loop-icon { font-size: 22px; color: #64748B; flex-shrink: 0; }
+    .loop-text { font-size: 12px; color: #475569; line-height: 1.5; }
+
+    /* ── Phase table ── */
+    .phase-table th { background: #1E293B; font-size: 10px; }
+    .gate-cell { font-size: 11.5px; font-weight: 600; color: #B45309; }
+
+    /* ── Deadlock banner ── */
+    .banner { border-radius: 5px; padding: 3.5mm 5mm; margin-bottom: 4mm; }
+    .banner-red  { background: #FEF2F2; border: 1.5px solid #FECACA; }
+    .banner-text { font-size: 13px; color: #374151; line-height: 1.55; text-align: center; }
+    .banner-text strong { color: #B91C1C; }
+
+    /* ── Unlock list ── */
+    .unlock-list { display: flex; flex-direction: column; gap: 3.5mm; }
+    .unlock-item { display: flex; gap: 3mm; align-items: flex-start; }
+    .unlock-n { min-width: 6mm; height: 6mm; background: #0D7169; color: #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; flex-shrink: 0; margin-top: .5mm; }
+    .unlock-text { font-size: 12px; color: #374151; line-height: 1.5; }
+    .unlock-text strong { color: #1E293B; }
+
+    /* ── Deferred box ── */
+    .deferred { background: #FFF7ED; border: 1.5px solid #FED7AA; border-radius: 4px; padding: 3mm 4mm; }
+    .deferred .label { color: #9A3412; margin-bottom: 1.5mm; display: block; }
+    .deferred-text { font-size: 11.5px; color: #7C2D12; line-height: 1.45; }
+
+    /* ── Mockup slides ── */
+    .mock-header { background: #1E293B; padding: 4mm 12mm; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
+    .mock-brand  { font-size: 13px; font-weight: 800; color: #fff; letter-spacing: 1.2px; }
+    .mock-brand span { font-weight: 300; color: rgba(255,255,255,.5); margin-left: 3mm; font-size: 11px; }
+    .mock-body   { flex: 1; padding: 5mm 12mm 4mm; display: flex; gap: 7mm; overflow: hidden; }
+    .mock-col    { flex: 1; display: flex; flex-direction: column; gap: 3.5mm; overflow: hidden; }
+    .mock-section-head { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px;
+      color: #fff; background: #334155; padding: 1.5mm 3mm; border-radius: 3px; }
+    .form-table  { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+    .form-table th { background: #F1F5F9; color: #475569; padding: 1.5mm 2.5mm; font-size: 9.5px;
+      font-weight: 600; text-align: left; border-bottom: 1px solid #E2E8F0; }
+    .form-table td { padding: 1.5mm 2.5mm; color: #374151; border-bottom: 1px solid #F1F5F9; vertical-align: middle; }
+    .form-table td.blank { color: #CBD5E1; border-left: 1px solid #F1F5F9; font-style: italic; font-size: 10px; min-width: 22mm; }
+    .form-table tr:last-child td { border-bottom: none; }
+    .mock-foot   { height: 6mm; flex-shrink: 0; background: #F8FAFC; border-top: 1px solid #E2E8F0;
+      display: flex; align-items: center; padding: 0 12mm; gap: 0; }
+    .mock-foot span { font-size: 8px; color: #94A3B8; }
+    .mock-foot span.r { margin-left: auto; }
+    .disclaimer { background: #FFFBEB; border: 1.5px solid #FDE68A; border-radius: 4px; padding: 3mm 4mm;
+      font-size: 11px; color: #78350F; line-height: 1.5; }
+    .disclaimer strong { font-weight: 700; }
+    .ver-strip { display: flex; gap: 8mm; font-size: 10px; color: #94A3B8; }
+    .ver-strip span strong { color: #64748B; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 1 — COVER
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Internal Briefing</span>
+    <span class="bar-right">February 2026</span>
+  </div>
+
+  <div class="cover-body">
+    <p class="cover-sub">ADU Site Preparation · Internal Briefing · February 2026</p>
+    <h1 class="cover-title">Contractor SOP Improvements</h1>
+    <p class="cover-desc">
+      This document summarizes what we learned from reviewing 41 internal meeting recordings recorded between November 2025 and February 2026.
+      It explains why our site preparation process has been creating unexpected costs for clients — and proposes three specific changes to fix this.
+      The changes are practical and ready to implement. They require decisions and a named owner for each.
+    </p>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-num">41</div>
+        <div class="stat-label">Meeting recordings reviewed for this report</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">317</div>
+        <div class="stat-label">Individual issues identified and documented</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Root causes behind most of the problems</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Changes we are recommending to fix them</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Robert France · Andrew Bushnell · Choco Toh</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 2 — WHAT'S BEEN HAPPENING (overview)
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">What's Been Happening</span>
+    <span class="bar-right">2 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">What's Been Happening</h2>
+    <p class="slide-sub">Based on 41 meeting recordings — November 2025 to February 2026</p>
+
+    <div class="cols" style="margin-top:4mm;">
+      <div class="col col-55">
+        <div class="box box-red">
+          <div class="box-title">The cost surprise problem</div>
+          <p class="box-text">
+            When clients ask about site preparation costs, we give them a number — usually $5,000–10,000.
+            This number came from one early project in Florida. But the real cost for most clients has been $30,000–44,000 or more.
+            The client is not told about this gap until contractor quotes arrive — sometimes weeks after the first conversation.
+          </p>
+        </div>
+
+        <div class="box box-amber">
+          <div class="box-title">Why this matters</div>
+          <p class="box-text">
+            When a client receives a quote that is far higher than what we first told them, they feel misled — even when no one intended to mislead them.
+            This has created serious trust problems across multiple projects and generated significant extra work for the team.
+          </p>
+        </div>
+      </div>
+
+      <div class="col col-45">
+        <div style="background:#1D5BA0;padding:2.5mm 4mm;border-radius:4px 4px 0 0;">
+          <p style="font-size:10.5px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.5px;">Why It's Been Happening — 3 Root Causes</p>
+        </div>
+        <div style="border:1.5px solid #BFDBFE;border-top:none;border-radius:0 0 4px 4px;padding:3mm 4mm;display:flex;flex-direction:column;gap:3mm;">
+
+          <div style="display:flex;gap:3mm;align-items:flex-start;">
+            <div style="min-width:6mm;height:6mm;background:#1D5BA0;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0;margin-top:.5mm;">1</div>
+            <div>
+              <p style="font-size:12px;font-weight:700;color:#1E293B;margin-bottom:1mm;">We give estimates before we collect the facts we need</p>
+              <p style="font-size:11.5px;color:#374151;line-height:1.45;">No process exists to collect site information — county requirements, utility distances, site conditions — before any cost figure is shared with a client.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:3mm;align-items:flex-start;">
+            <div style="min-width:6mm;height:6mm;background:#1D5BA0;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0;margin-top:.5mm;">2</div>
+            <div>
+              <p style="font-size:12px;font-weight:700;color:#1E293B;margin-bottom:1mm;">We don't have a specification sheet for each unit model</p>
+              <p style="font-size:11.5px;color:#374151;line-height:1.45;">Contractors ask for unit weight, anchor layouts, and electrical loads. These are product facts that exist for every unit — but they are not documented in a form contractors can use.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:3mm;align-items:flex-start;">
+            <div style="min-width:6mm;height:6mm;background:#1D5BA0;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0;margin-top:.5mm;">3</div>
+            <div>
+              <p style="font-size:12px;font-weight:700;color:#1E293B;margin-bottom:1mm;">We contact contractors one at a time, without a written brief</p>
+              <p style="font-size:11.5px;color:#374151;line-height:1.45;">Electrical was contacted first. Other trades followed weeks later. Each received different information at different times, with no shared description of what was needed.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 3 — WHAT WE'RE PROPOSING
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Three Changes</span>
+    <span class="bar-right">3 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">What We're Proposing</h2>
+    <p class="slide-sub">Three process changes — each with a clear rule, a responsible owner, and an immediate next step.</p>
+
+    <div style="margin-top:4mm;flex:1;display:flex;flex-direction:column;gap:4mm;">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:6%;">#</th>
+            <th style="width:26%;">Change</th>
+            <th style="width:38%;">Rule — when this must happen</th>
+            <th style="width:30%;">Owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-bold" style="text-align:center;font-size:15px;">1</td>
+            <td class="td-bold">Collect site information before giving any cost estimate</td>
+            <td>No estimate — written or spoken — until a site information form is complete and reviewed</td>
+            <td>Coordinator fills the form · Engineering Lead reviews it</td>
+          </tr>
+          <tr>
+            <td class="td-bold" style="text-align:center;font-size:15px;">2</td>
+            <td class="td-bold">Send a written brief to all contractors at the same time</td>
+            <td>No contractor contact until the brief is drafted · All trades receive it in the same week</td>
+            <td>Coordinator assembles · Engineering Lead approves before sending</td>
+          </tr>
+          <tr>
+            <td class="td-bold" style="text-align:center;font-size:15px;">3</td>
+            <td class="td-bold">Create a specification sheet for each unit model</td>
+            <td>No unit model may be sold without a complete specification sheet already on file</td>
+            <td>Engineering produces and maintains · one document per model, not per client</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="height:1px;background:#E2E8F0;margin:1mm 0;"></div>
+
+      <div class="cols" style="margin-top:0;gap:6mm;flex:1;">
+        <div class="col">
+          <div class="box box-blue">
+            <div class="box-title">Decision needed</div>
+            <p class="box-text">Leadership approval to move forward with all three changes, with a named owner assigned to each before rollout begins. Two additional changes from the full review — a cost disclosure form and a contractor database — are recommended but not included here. They require a separate discussion before deployment.</p>
+          </div>
+        </div>
+        <div class="col">
+          <p style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2mm;">Suggested rollout</p>
+          <div class="rollout">
+            <div class="rollout-row"><div class="rollout-dot"></div><div class="rollout-text"><strong>Weeks 1–2:</strong> Engineering identifies all active unit models and begins writing the specification sheet for each</div></div>
+            <div class="rollout-row"><div class="rollout-dot"></div><div class="rollout-text"><strong>Weeks 3–4:</strong> Site information form finalized · contractor brief template drafted · team trained</div></div>
+            <div class="rollout-row"><div class="rollout-dot"></div><div class="rollout-text"><strong>Month 2:</strong> All new client conversations run through the site information form and parallel contractor brief</div></div>
+            <div class="rollout-row"><div class="rollout-dot"></div><div class="rollout-text"><strong>Month 3:</strong> Review the first 3–5 projects through the new process · adjust as needed</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 4 — SECTION BREAK: WHAT'S BEEN HAPPENING
+═══════════════════════════════════════════════════════ -->
+<div class="slide sect-slide" style="background:#1D5BA0;">
+  <div class="sect-bar"><span>Background — How We Got Here</span></div>
+  <div class="sect-body">
+    <div class="ghost">PATTERN</div>
+    <p class="sect-eyebrow">Section 1 of 3</p>
+    <h2 class="sect-title">What's Been Happening</h2>
+    <p class="sect-desc">
+      The same sequence of events appeared across project after project. It is not a people problem — it is a process problem.
+      Understanding how it forms is the first step to making sure it stops.
+    </p>
+    <div class="sect-chips">
+      <span class="chip">How the cycle works</span>
+      <span class="chip">What was missing</span>
+    </div>
+  </div>
+  <div class="sect-foot"><span>Nestron · Contractor SOP Improvements · Feb 2026</span></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 5 — HOW PROJECTS HAVE BEEN RUNNING (flow)
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">What's Been Happening</span>
+    <span class="bar-right">5 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">How Projects Have Been Running</h2>
+    <p class="slide-sub">This is not a mistake by any one person. It happens because the process has no checkpoints to stop it.</p>
+
+    <div class="flow-wrap">
+      <!-- Left column: steps 1–5 -->
+      <div class="flow-col">
+        <div class="flow-step s-blue">
+          <div class="step-circle">1</div>
+          <div class="step-text">Client receives a base price for site preparation</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-orange">
+          <div class="step-circle">2</div>
+          <div class="step-text">No site information was collected before the price was given</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-orange">
+          <div class="step-circle">3</div>
+          <div class="step-text">No unit specification sheet exists to share with contractors</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-orange">
+          <div class="step-circle">4</div>
+          <div class="step-text">One contractor is contacted — informally, without a written brief</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-red">
+          <div class="step-circle">5</div>
+          <div class="step-text">Contractor asks for information the team does not have</div>
+        </div>
+      </div>
+
+      <!-- Right column: steps 6–9 + loop -->
+      <div class="flow-col">
+        <div class="flow-step s-red">
+          <div class="step-circle">6</div>
+          <div class="step-text">Quote arrives weeks later — much higher than the figure already shared with the client</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-red">
+          <div class="step-circle">7</div>
+          <div class="step-text">Client is surprised. Trust is difficult to rebuild.</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="flow-step s-red">
+          <div class="step-circle">8</div>
+          <div class="step-text">The team spends significant time and energy repairing the relationship</div>
+        </div>
+        <div class="flow-arr">▼</div>
+        <div class="loop-box">
+          <div class="loop-icon">↺</div>
+          <div class="loop-text">The next project begins — and the same sequence starts again.
+          <br><strong style="color:#1E293B;">The three changes in this document break this cycle at steps 1, 3, and 4.</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 6 — WHAT WAS MISSING
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">What's Been Happening</span>
+    <span class="bar-right">6 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">What Was Missing</h2>
+    <p class="slide-sub">Before contractors can give a quote, they need this information. In most cases, we didn't have it when we first contacted them.</p>
+
+    <div style="flex:1;display:flex;flex-direction:column;gap:4mm;margin-top:4mm;">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:46%;">What contractors needed from us</th>
+            <th>Was it available at the time of first contact?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-bold">Electrical load for the unit (amps)</td>
+            <td class="td-alert">Not confirmed — confirmed weeks after contractor contact had already started</td>
+          </tr>
+          <tr>
+            <td class="td-bold">Unit weight and anchor point locations</td>
+            <td class="td-alert">Not documented — Nestron had no usable document with this information</td>
+          </tr>
+          <tr>
+            <td>Distance from utilities to the unit placement</td>
+            <td>Estimated only — not measured (a 250–300 ft run was quoted as a $4,000 flat figure)</td>
+          </tr>
+          <tr>
+            <td>Confirmed sewer type — septic or municipal</td>
+            <td>Assumed, not confirmed — on multiple projects</td>
+          </tr>
+          <tr>
+            <td>Engineering drawings or a preliminary specification sheet</td>
+            <td class="td-alert">Did not exist before a client deposit — the core stuck cycle</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cols" style="flex:1;margin-top:0;">
+        <div class="box box-teal" style="flex:1;">
+          <div class="box-title">The key point</div>
+          <p class="box-text">All five items are either product facts about the unit (items 1 and 2) or basic site information about the client's property (items 3–5). Neither type requires specialist engineering. Both should be available before any contractor is contacted.</p>
+        </div>
+        <div class="box box-red" style="flex:1;">
+          <div class="box-title">What contractors told us directly</div>
+          <p class="box-text">Contractors said: <strong>"You are not ready"</strong> and <strong>"You need everything."</strong>
+          The team acknowledged the cost gap internally — referring to it as "the other 30 grand" — but no process change followed at the time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 7 — SECTION BREAK: NEW PROCESS
+═══════════════════════════════════════════════════════ -->
+<div class="slide sect-slide" style="background:#0D7169;">
+  <div class="sect-bar"><span>What Changes</span></div>
+  <div class="sect-body">
+    <div class="ghost">PROCESS</div>
+    <p class="sect-eyebrow">Section 2 of 3</p>
+    <h2 class="sect-title">A Better Way to Work</h2>
+    <p class="sect-desc">
+      Four clear steps — each with a defined starting point, required actions, a rule that cannot be skipped, and a named owner.
+      Rules are the mechanism: a suggestion can be ignored; a rule makes the right behavior automatic.
+    </p>
+    <div class="sect-chips">
+      <span class="chip">Before the Quote</span>
+      <span class="chip">Before the Deposit</span>
+      <span class="chip">After the Deposit</span>
+      <span class="chip">Before Installation</span>
+    </div>
+  </div>
+  <div class="sect-foot"><span>Nestron · Contractor SOP Improvements · Feb 2026</span></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 8 — FOUR STEPS
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar teal">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">A Better Way to Work</span>
+    <span class="bar-right">8 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">A Better Way to Work — Four Steps</h2>
+    <p class="slide-sub">Each step has one clear rule. That rule cannot be skipped.</p>
+
+    <div style="flex:1;display:flex;flex-direction:column;gap:4mm;margin-top:4mm;">
+      <table class="phase-table">
+        <thead>
+          <tr>
+            <th style="width:15%;">Step</th>
+            <th style="width:12%;">When it starts</th>
+            <th style="width:28%;">Key actions</th>
+            <th style="width:28%;">The rule</th>
+            <th style="width:17%;">Owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-bold">1 · Before the Quote</td>
+            <td>Client inquiry</td>
+            <td>Complete the site information form with the client (10–15 min, using public tools: county assessor, Google Maps, FEMA flood maps)</td>
+            <td class="gate-cell">No estimate — spoken or written — until the form is complete and reviewed</td>
+            <td>Coordinator fills · Engineering Lead reviews</td>
+          </tr>
+          <tr>
+            <td class="td-bold">2 · Before the Deposit</td>
+            <td>Form is complete</td>
+            <td>Send a written brief to all four trades at the same time · Share cost range with client before deposit</td>
+            <td class="gate-cell">No contractor contact until the brief is ready · All four trades receive it in the same week</td>
+            <td>Coordinator sends · Engineering Lead approves</td>
+          </tr>
+          <tr>
+            <td class="td-bold">3 · After the Deposit</td>
+            <td>Deposit received</td>
+            <td>Begin formal engineering · Request pre-application meeting with county · Order utility locate (811)</td>
+            <td class="gate-cell">Engineering work begins only after deposit is confirmed</td>
+            <td>Engineering Lead</td>
+          </tr>
+          <tr>
+            <td class="td-bold">4 · Before Installation</td>
+            <td>Engineering complete</td>
+            <td>Confirm final contractor selections · Confirm all permits submitted</td>
+            <td class="gate-cell">Permit submitted only after all trade quotes are confirmed</td>
+            <td>Coordinator</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cols" style="flex:none;margin-top:0;">
+        <div class="deferred" style="flex:1;">
+          <span class="label">Deferred — All-In Cost Disclosure</span>
+          <p class="deferred-text">A formal written cost range disclosure, signed by the client before deposit, is recommended. It directly addresses the surprise cost problem. Deferred from initial rollout — needs a separate team discussion about how to present it to clients.</p>
+        </div>
+        <div class="deferred" style="flex:1;">
+          <span class="label">Deferred — Regional Contractor Database</span>
+          <p class="deferred-text">A simple record of contractors by trade and region — built incrementally from each project — will become important as we scale. No one-time setup needed. Can begin on the first project where the new process is active.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 9 — SECTION BREAK: THREE CHANGES
+═══════════════════════════════════════════════════════ -->
+<div class="slide sect-slide" style="background:#B86022;">
+  <div class="sect-bar"><span>Three Changes Required</span></div>
+  <div class="sect-body">
+    <div class="ghost">CHANGES</div>
+    <p class="sect-eyebrow">Section 3 of 3</p>
+    <h2 class="sect-title">Three Changes</h2>
+    <p class="sect-desc">
+      Each change includes: what it is, what changes day-to-day, who is responsible, how to implement it, and the rule that makes it stick.
+      Change 3 enables Change 1, which feeds Change 2 — they build on each other.
+    </p>
+    <div class="sect-chips">
+      <span class="chip">Change 1 — Site Information Form</span>
+      <span class="chip">Change 2 — Contractor Brief</span>
+      <span class="chip">Change 3 — Unit Specification Sheet</span>
+    </div>
+  </div>
+  <div class="sect-foot"><span>Nestron · Contractor SOP Improvements · Feb 2026</span></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 10 — CHANGE 1: SITE INFORMATION FORM
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar amber">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Change 1</span>
+    <span class="bar-right">10 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">Change 1 — A Site Information Form Before Every Quote</h2>
+    <p class="slide-sub">Collect site and county information from the client before any cost estimate is shared.</p>
+
+    <div class="cols" style="flex:1;">
+      <!-- Left -->
+      <div class="col">
+        <div>
+          <span class="ba-head ba-before">Before this change</span>
+          <ul class="ba-list">
+            <li>Cost estimates were given based on memory or a single earlier project</li>
+            <li>Site information was collected during or after contractor outreach — sometimes not at all</li>
+            <li>County requirements were unknown at the time of the client conversation</li>
+          </ul>
+        </div>
+        <div>
+          <span class="ba-head ba-after">After this change</span>
+          <ul class="ba-list">
+            <li>No estimate is given until a site information form is complete and reviewed</li>
+            <li>Site information is collected before any contractor contact begins</li>
+            <li>County requirements are confirmed as part of the first client conversation</li>
+          </ul>
+        </div>
+        <div class="owner-bar">
+          <p><strong>Owner:</strong> Coordinator completes the form with the client. Engineering Lead reviews it before any estimate is produced.</p>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="col">
+        <p style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2mm;">How to implement</p>
+        <ol class="impl-list">
+          <li><div class="n">1</div><div>Engineering Lead reviews and approves the form fields (see sample on slide 15)</div></li>
+          <li><div class="n">2</div><div>Coordinator trained on how to complete the form during a client call — framed as a standard first step</div></li>
+          <li><div class="n">3</div><div>A completed, reviewed form must be on file before any quote document is created — no exceptions</div></li>
+          <li><div class="n">4</div><div>Applies to all new client conversations from the rollout date forward</div></li>
+        </ol>
+
+        <div class="gate">
+          <span class="label">The Rule</span>
+          <p class="gate-text">No site preparation estimate — spoken or written — may be given to a client until the site information form is fully complete and reviewed by the Engineering Lead.</p>
+        </div>
+
+        <div class="next-step">
+          <span class="label">Immediate next step</span>
+          <p class="next-step-text">Engineering Lead approves the form field list. Coordinator finalizes the template.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 11 — CHANGE 2: CONTRACTOR BRIEF
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar amber">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Change 2</span>
+    <span class="bar-right">11 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">Change 2 — Brief All Contractors at the Same Time</h2>
+    <p class="slide-sub">Replace informal, one-by-one outreach with a single written brief delivered to all four trades in the same week.</p>
+
+    <div class="cols" style="flex:1;">
+      <!-- Left -->
+      <div class="col">
+        <div>
+          <span class="ba-head ba-before">Before this change</span>
+          <ul class="ba-list">
+            <li>Electrical was contacted first · sewer, water, foundation, and crane followed weeks later</li>
+            <li>Outreach was informal — no written brief, no complete information package</li>
+            <li>The team contacted contractors without the data contractors needed to provide a quote</li>
+          </ul>
+        </div>
+        <div>
+          <span class="ba-head ba-after">After this change</span>
+          <ul class="ba-list">
+            <li>All four trades receive a written brief in the same week — no exceptions</li>
+            <li>The brief is built directly from the completed site information form and unit specification sheet</li>
+            <li>Contractors receive all required information before the first contact · a quote deadline is stated upfront</li>
+          </ul>
+        </div>
+        <div class="owner-bar">
+          <p><strong>Owner:</strong> Coordinator assembles the brief. Engineering Lead approves before it is sent. Coordinator sends to all four trades.</p>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="col">
+        <p style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2mm;">How to implement</p>
+        <ol class="impl-list">
+          <li><div class="n">1</div><div>Brief template finalized using site form fields (see sample on slide 16)</div></li>
+          <li><div class="n">2</div><div>The unit specification sheet (Change 3) must exist before any brief can be assembled — Change 3 comes first</div></li>
+          <li><div class="n">3</div><div>All four trades — electrical, plumbing / sewer / water, foundation, crane — receive the brief in the same week</div></li>
+          <li><div class="n">4</div><div>A quote deadline of 10 business days is written into the brief · no open-ended requests</div></li>
+          <li><div class="n">5</div><div>Contacting one trade at a time is not permitted under this rule</div></li>
+        </ol>
+
+        <div class="gate">
+          <span class="label">The Rule</span>
+          <p class="gate-text">No contractor may be contacted — by call or email — until the written brief is drafted and approved. All four trades receive it in the same calendar week. Contacting trades one by one is not permitted.</p>
+        </div>
+
+        <div class="next-step">
+          <span class="label">Immediate next step</span>
+          <p class="next-step-text">Coordinator drafts brief template from site form fields. Engineering Lead reviews.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 12 — CHANGE 3: SPECIFICATION SHEET
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar amber">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Change 3</span>
+    <span class="bar-right">12 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">Change 3 — A Specification Sheet for Each Unit Model</h2>
+    <p class="slide-sub">Engineering produces one document per unit model — once. It is attached to every contractor brief and made available before any client conversation.</p>
+
+    <div class="cols" style="flex:1;">
+      <!-- Left -->
+      <div class="col">
+        <div>
+          <span class="ba-head ba-before">Before this change</span>
+          <ul class="ba-list">
+            <li>Contractors asked for pier load data, electrical loads, and crane points — the team could not answer</li>
+            <li>Clients were asked to pay a deposit before any contractor quotes existed</li>
+            <li>Pre-application meetings with county planning were not possible without documentation</li>
+          </ul>
+        </div>
+        <div>
+          <span class="ba-head ba-after">After this change</span>
+          <ul class="ba-list">
+            <li>Product specifications exist for every active unit model before any client conversation begins</li>
+            <li>Contractors can give cost estimates from product specs — full engineering drawings are not needed at this stage</li>
+            <li>Pre-application meetings with county planning become possible · the stuck cycle is broken</li>
+          </ul>
+        </div>
+        <div class="owner-bar">
+          <p><strong>Owner:</strong> Nestron Engineering produces and maintains one document per unit model. Sales attaches it to every contractor brief as standard.</p>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="col">
+        <p style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2mm;">How to implement</p>
+        <ol class="impl-list">
+          <li><div class="n">1</div><div>Engineering Lead lists all active unit models</div></li>
+          <li><div class="n">2</div><div>Engineering produces one complete specification sheet per model (see samples on slides 17–18)</div></li>
+          <li><div class="n">3</div><div>Each sheet includes a note: <em>"Preliminary — for contractor estimates and county pre-application only. Full site engineering follows after client deposit."</em></div></li>
+          <li><div class="n">4</div><div>Each sheet is dated and updated whenever product specifications change</div></li>
+          <li><div class="n">5</div><div>Attached to every contractor brief — not optional</div></li>
+        </ol>
+
+        <div class="gate">
+          <span class="label">The Rule</span>
+          <p class="gate-text">No unit model may be offered for sale without a complete specification sheet already on file. No contractor brief may be sent without the specification sheet attached.</p>
+        </div>
+
+        <div class="next-step">
+          <span class="label">Immediate next step</span>
+          <p class="next-step-text">Engineering Lead sets a completion deadline for each active unit model's specification sheet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 13 — WHY CHANGE 3 UNLOCKS EVERYTHING
+═══════════════════════════════════════════════════════ -->
+<div class="slide">
+  <div class="bar amber">
+    <span class="bar-brand">Nestron</span>
+    <div class="bar-divider"></div>
+    <span class="bar-section">Change 3 — Why It Matters</span>
+    <span class="bar-right">13 / 18</span>
+  </div>
+
+  <div class="body">
+    <h2 class="slide-title">Why the Specification Sheet Changes Everything</h2>
+
+    <div class="banner banner-red" style="margin-top:4mm;">
+      <p class="banner-text">
+        Contractors need engineering drawings to quote accurately.
+        <strong>But drawings are only created after a client pays a deposit.</strong>
+        And clients want quotes before they pay a deposit.
+        This is a stuck cycle — and it was partly created by our own process assumptions.
+      </p>
+    </div>
+
+    <div class="cols" style="flex:1;margin-top:0;">
+      <!-- Left -->
+      <div class="col">
+        <p style="font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2.5mm;">What was being confused</p>
+
+        <div class="box box-amber" style="margin-bottom:3mm;">
+          <div class="box-title">Product facts vs. project engineering</div>
+          <p class="box-text">Unit weight, anchor point locations, and crane connection points are facts about the product — they are the same for every unit of a given model. They do not require a client deposit to produce. We were treating them as project-specific engineering work when they are actually product documentation.</p>
+        </div>
+
+        <div class="box box-amber">
+          <div class="box-title">What the specification sheet actually is</div>
+          <p class="box-text">The specification sheet is product documentation — not site engineering. Engineering produces it once per unit model, not once per client. The connection to client deposit was a process assumption, not a technical requirement.</p>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="col">
+        <p style="font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#64748B;margin-bottom:2.5mm;">Three things this immediately unlocks</p>
+
+        <div class="unlock-list">
+          <div class="unlock-item">
+            <div class="unlock-n">1</div>
+            <div class="unlock-text">
+              <strong>Contractors can give cost estimates without full engineering drawings</strong><br>
+              The stuck cycle is broken. Clients receive a cost range before they deposit. The surprise quote problem is reduced significantly.
+            </div>
+          </div>
+          <div class="unlock-item">
+            <div class="unlock-n">2</div>
+            <div class="unlock-text">
+              <strong>Pre-application meetings with county planning become possible</strong><br>
+              County planning departments allow early meetings with a specification sheet — before full drawings exist. This resolves permitting uncertainty earlier and at lower cost.
+            </div>
+          </div>
+          <div class="unlock-item">
+            <div class="unlock-n">3</div>
+            <div class="unlock-text">
+              <strong>Dealers and partners receive the documentation they need to commit</strong><br>
+              Dealer partners requesting product documentation before committing to the Nestron network have been unable to receive it. The specification sheet resolves this directly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="fl">Confidential — Internal use only</span>
+    <span class="fr">Nestron · Feb 2026</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 14 — SECTION BREAK: SAMPLE DOCUMENTS
+═══════════════════════════════════════════════════════ -->
+<div class="slide sect-slide" style="background:#2D5FA6;">
+  <div class="sect-bar"><span>Implementation Tools</span></div>
+  <div class="sect-body">
+    <div class="ghost">SAMPLES</div>
+    <p class="sect-eyebrow">Reference</p>
+    <h2 class="sect-title">Sample Documents</h2>
+    <p class="sect-desc">
+      The following pages show what each of the three implementation documents should look like.
+      Field lists are based on what contractors and county offices actually asked for, drawn from the project recordings.
+      Engineering fills in the blank fields; the coordinator uses completed forms day to day.
+    </p>
+    <div class="sect-chips">
+      <span class="chip">Site Information Form</span>
+      <span class="chip">Contractor Brief</span>
+      <span class="chip">Unit Specification Sheet</span>
+    </div>
+  </div>
+  <div class="sect-foot"><span>Nestron · Contractor SOP Improvements · Feb 2026</span></div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 15 — SAMPLE: SITE INFORMATION FORM
+═══════════════════════════════════════════════════════ -->
+<div class="slide" style="background:#F8FAFC;">
+  <div class="mock-header">
+    <div>
+      <div class="mock-brand">NESTRON <span>· Pre-Sales Site Information Form</span></div>
+    </div>
+    <div style="font-size:10px;color:rgba(255,255,255,.4);">Completed with client before any cost estimate is given · approx. 10–15 min · Public tools: county assessor, Google Maps, FEMA flood map</div>
+  </div>
+
+  <div class="mock-body">
+    <!-- Left column -->
+    <div class="mock-col">
+      <div class="mock-section-head">1 · Client &amp; Property</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Response</th></tr></thead>
+        <tbody>
+          <tr><td>Client name</td><td class="blank">—</td></tr>
+          <tr><td>Property address</td><td class="blank">—</td></tr>
+          <tr><td>County / State</td><td class="blank">—</td></tr>
+          <tr><td>Assessor parcel number (APN)</td><td class="blank">—</td></tr>
+          <tr><td>Zoning classification</td><td class="blank">—</td></tr>
+          <tr><td>Existing structure on the lot?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">2 · Utility Connections</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Response</th></tr></thead>
+        <tbody>
+          <tr><td>Sewer type — confirmed, not assumed</td><td class="blank">☐ Municipal &nbsp; ☐ Septic</td></tr>
+          <tr><td>If municipal: distance to nearest sewer connection</td><td class="blank">_____ ft</td></tr>
+          <tr><td>If septic: age / last inspected / rated capacity</td><td class="blank">—</td></tr>
+          <tr><td>Distance: electrical panel → unit location</td><td class="blank">_____ ft</td></tr>
+          <tr><td>Distance: water main → unit location</td><td class="blank">_____ ft</td></tr>
+          <tr><td>Overhead utility lines near placement area?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right column -->
+    <div class="mock-col">
+      <div class="mock-section-head">3 · Site Conditions</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Response</th></tr></thead>
+        <tbody>
+          <tr><td>FEMA flood zone (look up at msc.fema.gov)</td><td class="blank">Zone X / AE / AH / Other</td></tr>
+          <tr><td>Site slope</td><td class="blank">Flat / Gentle / Moderate / Steep</td></tr>
+          <tr><td>Clear crane path from road to placement?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+          <tr><td>Porch, patio, or attachment planned?</td><td class="blank">☐ Yes &nbsp; ☐ No · _____ sq ft</td></tr>
+          <tr><td>Survey or site plan available?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">4 · County Check</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Response</th></tr></thead>
+        <tbody>
+          <tr><td>Minimum livable area required in this county</td><td class="blank">_____ sq ft</td></tr>
+          <tr><td>Selected unit model area</td><td class="blank">_____ sq ft</td></tr>
+          <tr><td>Does the unit meet the county minimum?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+          <tr><td>Known setback or height restrictions?</td><td class="blank">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">5 · Sign-Off</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Response</th></tr></thead>
+        <tbody>
+          <tr><td>Completed by / Date</td><td class="blank">—</td></tr>
+          <tr><td>Engineering Lead review complete</td><td class="blank">☐ Yes · Date: ____</td></tr>
+          <tr><td>Cleared to issue estimate</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="mock-foot">
+    <span>Nestron — Pre-Sales Site Information Form · Confidential</span>
+    <span class="r">Complete before any estimate is given · Engineering Lead must review</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 16 — SAMPLE: CONTRACTOR BRIEF
+═══════════════════════════════════════════════════════ -->
+<div class="slide" style="background:#F8FAFC;">
+  <div class="mock-header">
+    <div>
+      <div class="mock-brand">NESTRON <span>· Contractor Brief</span></div>
+    </div>
+    <div style="font-size:10px;color:rgba(255,255,255,.4);">Sent to all four trades in the same week · Engineering Lead approves before sending · Quote deadline: 10 business days</div>
+  </div>
+
+  <div class="mock-body">
+    <!-- Left column -->
+    <div class="mock-col">
+      <div class="mock-section-head">1 · Project Information</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Project address</td><td class="blank">—</td></tr>
+          <tr><td>County / Permit jurisdiction</td><td class="blank">—</td></tr>
+          <tr><td>Quote requested by</td><td class="blank">—</td></tr>
+          <tr><td>Quote deadline</td><td class="blank">10 business days from date sent</td></tr>
+          <tr><td>Nestron contact</td><td class="blank">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">2 · Unit Specifications <em style="font-size:9px;font-weight:400;color:rgba(255,255,255,.6);">(from attached specification sheet)</em></div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Unit model</td><td class="blank">—</td></tr>
+          <tr><td>Installed dimensions (L × W × H)</td><td class="blank">—</td></tr>
+          <tr><td>Shipping weight / Installed weight</td><td class="blank">—</td></tr>
+          <tr><td>Anchor type + bolt pattern</td><td class="blank">See attached spec sheet</td></tr>
+          <tr><td>Electrical load required (amps)</td><td class="blank">—</td></tr>
+          <tr><td>Utility connection locations</td><td class="blank">See attached spec sheet</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">3 · Site Data <em style="font-size:9px;font-weight:400;color:rgba(255,255,255,.6);">(from completed site form)</em></div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:38%;">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Sewer type</td><td class="blank">☐ Municipal &nbsp; ☐ Septic</td></tr>
+          <tr><td>Distance: sewer connection → unit</td><td class="blank">_____ ft</td></tr>
+          <tr><td>Distance: electrical panel → unit</td><td class="blank">_____ ft</td></tr>
+          <tr><td>Distance: water main → unit</td><td class="blank">_____ ft</td></tr>
+          <tr><td>Crane access clear?</td><td class="blank">☐ Yes &nbsp; ☐ No</td></tr>
+          <tr><td>Utility locate (811) completed?</td><td class="blank">☐ Yes &nbsp; ☐ No &nbsp; ☐ Pending</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right column -->
+    <div class="mock-col">
+      <div class="mock-section-head">4 · What We Are Asking For</div>
+      <table class="form-table">
+        <tbody>
+          <tr><td>☐ &nbsp; An itemized quote for your trade scope</td></tr>
+          <tr><td>☐ &nbsp; A list of any assumptions made in your quote</td></tr>
+          <tr><td>☐ &nbsp; Which line items require permits</td></tr>
+          <tr><td>☐ &nbsp; Any items that need a site visit before you can finalize</td></tr>
+          <tr><td>☐ &nbsp; Availability for a site visit if needed</td></tr>
+        </tbody>
+      </table>
+
+      <div class="mock-section-head">5 · Attachments Included</div>
+      <table class="form-table">
+        <tbody>
+          <tr><td>☐ &nbsp; Nestron Unit Specification Sheet — model: _______</td></tr>
+          <tr><td>☐ &nbsp; Site photos</td></tr>
+          <tr><td>☐ &nbsp; Lot survey or plat (if available)</td></tr>
+        </tbody>
+      </table>
+
+      <div class="disclaimer" style="margin-top:2mm;">
+        <strong>Note to all contractors:</strong> This brief is sent to all four trades at the same time. The specification sheet attached is for preliminary quoting and county pre-application only — it is not stamped engineering. Full site-specific engineering drawings will be produced after client deposit by a licensed engineer in the project jurisdiction.
+      </div>
+    </div>
+  </div>
+
+  <div class="mock-foot">
+    <span>Nestron — Contractor Brief · Confidential</span>
+    <span class="r">Send to all four trades in same week · Engineering Lead approves before sending</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 17 — SAMPLE: UNIT SPECIFICATION SHEET (1/2)
+═══════════════════════════════════════════════════════ -->
+<div class="slide" style="background:#F8FAFC;">
+  <div class="mock-header">
+    <div>
+      <div class="mock-brand">NESTRON <span>· Unit Specification Sheet — Sections 1 &amp; 2</span></div>
+    </div>
+    <div style="font-size:10px;color:rgba(255,255,255,.4);">One document per unit model · Not per client · Produced by Engineering · Attached to every contractor brief</div>
+  </div>
+
+  <div class="mock-body">
+    <!-- Left column -->
+    <div class="mock-col">
+      <div class="mock-section-head">1 · Unit Dimensions &amp; Weight</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:28%;">Value</th><th style="width:28%;">Needed before</th></tr></thead>
+        <tbody>
+          <tr><td>Exterior length — shipping</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Exterior width — shipping</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Exterior height — shipping</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Exterior length — installed (incl. overhangs)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Exterior width — installed (incl. overhangs)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Unit weight — shipping (dry)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Unit weight — estimated installed / furnished</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Centre of gravity — longitudinal</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Crane quote</td></tr>
+          <tr><td>Centre of gravity — lateral</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Crane quote</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right column -->
+    <div class="mock-col">
+      <div class="mock-section-head">2 · Foundation &amp; Anchor Data</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:28%;">Value</th><th style="width:28%;">Needed before</th></tr></thead>
+        <tbody>
+          <tr><td>Anchor / bracket type</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Anchor bolt diameter</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Embedment depth</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Bolt pattern (attach diagram)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Bearing point locations (attach diagram)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Number of bearing points</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Minimum soil bearing capacity required</td><td class="blank">— psf</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Maximum allowable differential settlement</td><td class="blank">— in</td><td style="font-size:10.5px;color:#64748B;">Permit submission</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:auto;padding-top:3mm;">
+        <div class="ver-strip">
+          <span><strong>Unit model:</strong> _________________________</span>
+          <span><strong>Version:</strong> _____</span>
+          <span><strong>Date:</strong> _____</span>
+          <span><strong>Prepared by:</strong> _____</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mock-foot">
+    <span>Nestron — Unit Specification Sheet · Sections 1 &amp; 2 · Preliminary</span>
+    <span class="r">Engineering produces once per unit model · Attach to every contractor brief</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SLIDE 18 — SAMPLE: UNIT SPECIFICATION SHEET (2/2)
+═══════════════════════════════════════════════════════ -->
+<div class="slide" style="background:#F8FAFC;">
+  <div class="mock-header">
+    <div>
+      <div class="mock-brand">NESTRON <span>· Unit Specification Sheet — Sections 3 &amp; 4</span></div>
+    </div>
+    <div style="font-size:10px;color:rgba(255,255,255,.4);">Shared with contractors and county planning for preliminary review · Disclaimer appears at bottom of every copy issued</div>
+  </div>
+
+  <div class="mock-body">
+    <!-- Left column -->
+    <div class="mock-col">
+      <div class="mock-section-head">3 · Crane &amp; Lifting</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:28%;">Value</th><th style="width:28%;">Needed before</th></tr></thead>
+        <tbody>
+          <tr><td>Confirmed lift weight (crane operator reference)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Lift point locations — which faces of the unit</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Lift point height from base</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Lift point connection type</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Built-in crane attachment specification</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Centre of gravity note (for rigging balance)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right column -->
+    <div class="mock-col">
+      <div class="mock-section-head">4 · Utility Connections</div>
+      <table class="form-table">
+        <thead><tr><th>Field</th><th style="width:28%;">Value</th><th style="width:28%;">Needed before</th></tr></thead>
+        <tbody>
+          <tr><td>Electrical panel location (face · height from ground)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Total electrical load (amps)</td><td class="blank">— A</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Sub-panel size (amps)</td><td class="blank">— A</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>HVAC type and electrical draw</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Water supply inlet location (face · height)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Water supply pipe size</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Drain / waste outlet location (face · height)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Drain / waste pipe size</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Fixture count (toilet / sink / shower / tub)</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+          <tr><td>Water heater type / Location</td><td class="blank">—</td><td style="font-size:10.5px;color:#64748B;">Contractor brief</td></tr>
+        </tbody>
+      </table>
+
+      <div class="disclaimer" style="margin-top:auto;padding-top:2mm;">
+        <strong>Important note for contractors and county planning:</strong>
+        This specification sheet is for preliminary contractor estimates and early county review only.
+        It is not a stamped engineering document. Full site-specific engineering, load calculations, and permit drawings will be produced after client deposit by a licensed engineer registered in the project jurisdiction.
+      </div>
+    </div>
+  </div>
+
+  <div class="mock-foot">
+    <span>Nestron — Unit Specification Sheet · Sections 3 &amp; 4 · Preliminary</span>
+    <span class="r">Engineering produces once per unit model · Attach to every contractor brief</span>
+  </div>
+</div>
+
+</body>
+</html>

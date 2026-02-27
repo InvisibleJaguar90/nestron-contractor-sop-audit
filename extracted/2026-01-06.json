@@ -1,0 +1,105 @@
+{
+  "transcript_id": "2026-01-06",
+  "transcript_date": "2026-01-06",
+  "transcript_filename": "Daily Client Discussion - 2026_01_06 09_42 GMT+08_00 - Notes by Gemini.md",
+  "format": "summarized",
+  "participants": ["Choco Toh", "Robert France", "Andrew Bushnell"],
+  "findings": [
+    {
+      "id": "T20260106-F01",
+      "category": "pain_point",
+      "subcategory": "commercial contractors unsuitable for residential site prep",
+      "description": "Choco Toh had initially identified contractors for Augustine's project but found them to be commercially focused, which meant incorrect pricing and busier backlogs. She swapped them out for residential contractors, expecting better pricing and faster availability. This represents a systemic gap in contractor vetting for residential site prep work.",
+      "verbatim_quote": "Choco Toh had swapped out commercial-focused contractors for residential ones, expecting different pricing and less busy backlogs.",
+      "speaker": "Choco Toh",
+      "timestamp": "Contractors for Augustine's Project",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause", "pricing_issue"]
+    },
+    {
+      "id": "T20260106-F02",
+      "category": "pain_point",
+      "subcategory": "urgency of utility extension quotes not yet resolved",
+      "description": "Despite Augustine's unit not arriving until late May or early June, Robert France emphasized the need to obtain accurate utility extension quotes as soon as possible. Andrew Bushnell planned to reach out to contractors the following day to gather rough estimates. The quotes were still outstanding at the time of this meeting.",
+      "verbatim_quote": "Robert France emphasized the need for accurate quotes for utility extensions as soon as possible.",
+      "speaker": "Robert France",
+      "timestamp": "Augustine Project Timeline and Utility Extension Concerns",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "engineering_dependency"]
+    },
+    {
+      "id": "T20260106-F03",
+      "category": "proposed_fix",
+      "subcategory": "requesting rough ballpark estimates from contractors",
+      "description": "Andrew Bushnell planned to ask contractors for rough ballpark estimates based on images and the ADU's planned placement, rather than waiting for a formal site visit. This was discussed as a way to give Augustine a solid update quickly.",
+      "verbatim_quote": "Choco Toh suggested asking for estimates based on images and the ADU's placement.",
+      "speaker": "Choco Toh",
+      "timestamp": "Contractors for Augustine's Project",
+      "client_context": "Augustine",
+      "confidence": "confirmed",
+      "related_categories": ["pain_point"]
+    },
+    {
+      "id": "T20260106-F04",
+      "category": "permitting_uncertainty",
+      "subcategory": "shed size threshold for permit avoidance",
+      "description": "During discussion of a client's shed project, it was confirmed that keeping a structure below 120 square feet avoids triggering permitting requirements. This threshold was treated as a key planning constraint for sizing the product.",
+      "verbatim_quote": "Choco Toh added that below 120 square feet avoids permitting issues.",
+      "speaker": "Choco Toh",
+      "timestamp": "Vun's Shed Project Requirements",
+      "client_context": "Vun",
+      "confidence": "confirmed",
+      "related_categories": ["engineering_dependency"]
+    },
+    {
+      "id": "T20260106-F05",
+      "category": "permitting_uncertainty",
+      "subcategory": "land zoning incompatibility for community development",
+      "description": "Choco Toh identified that the specific land James Perry was considering for his North Carolina pocket community development was located in a single-family home neighborhood, which would restrict the number of homes allowed per lot and make it unsuitable for a business investment. The satellite image analysis revealed this zoning conflict.",
+      "verbatim_quote": "Choco Toh advised against the specific land James was considering because it is in a neighborhood and the satellite image suggests a limitation on the number of homes allowed per lot, which would not be suitable for a business investment.",
+      "speaker": "Choco Toh",
+      "timestamp": "North Carolina Community Development Land Selection",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["knowledge_gap", "pain_point"]
+    },
+    {
+      "id": "T20260106-F06",
+      "category": "knowledge_gap",
+      "subcategory": "pocket community vs ADU regulatory distinction",
+      "description": "The team clarified that James Perry's project should be categorized as 'pocket community development' rather than ADUs, and that applicable laws differ accordingly. Choco Toh noted this terminology may be specific to North Carolina, indicating a gap in regulatory knowledge for community-scale projects versus single ADU placements.",
+      "verbatim_quote": "Choco Toh clarified that James Perry's project focuses on 'pocket community development' rather than ADUs (Accessory Dwelling Units). Robert France confirmed this new terminology, which Choco Toh noted might be specific to North Carolina.",
+      "speaker": "Choco Toh",
+      "timestamp": "Clarifying Project Terminology",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty"]
+    },
+    {
+      "id": "T20260106-F07",
+      "category": "knowledge_gap",
+      "subcategory": "HCD permitting process familiarity",
+      "description": "During discussion of the upcoming call with Steve (a California builder), Choco Toh flagged the importance of asking Steve about his familiarity with California inspectors and the HCD (Housing and Community Development) permitting process. This was framed as a key qualification question, implying HCD permitting is a known gap area for California deployments.",
+      "verbatim_quote": "Choco Toh emphasized asking Steve questions related to the industry, such as familiarity with California inspectors and HCD permitting processes.",
+      "speaker": "Choco Toh",
+      "timestamp": "Steve's Seriousness and Potential Partnership",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["permitting_uncertainty", "engineering_dependency"]
+    },
+    {
+      "id": "T20260106-F08",
+      "category": "pain_point",
+      "subcategory": "new reimbursement and dealer visit process undefined",
+      "description": "The team acknowledged that sending a team member to a dealer site was a new process with no established reimbursement procedure. Both Choco Toh and Robert France treated it as a trial-and-error situation, indicating no formal SOP existed for field visits.",
+      "verbatim_quote": "Choco Toh acknowledged the email and promised a response later that day, noting that this operation—sending someone to a dealer—was also new to their team, suggesting a trial-and-error approach.",
+      "speaker": "Choco Toh",
+      "timestamp": "Flight Tickets and Reimbursement Process",
+      "client_context": "general",
+      "confidence": "confirmed",
+      "related_categories": ["root_cause"]
+    }
+  ]
+}
